@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-08T16:10:38Z",
+ "generated_utc": "2026-12-08T16:47:47Z",
  "date": "2026-12-09",
  "note": "Raw candidates. Not prayer items. Write prayer lines in our own words; never copy source text.",
  "credits": {
@@ -9,22 +9,22 @@
  },
  "errors": {},
  "gdelt": {
-  "window_end_utc": "2026-12-08T16:15:00Z",
-  "files_read": 96,
-  "events_read": 115117,
+  "window_end_utc": "2026-12-08T16:45:00Z",
+  "files_read": 95,
+  "events_read": 114025,
   "countries": [
    {
     "fips": "US",
     "country": "United States",
-    "num_sources": 7041,
-    "num_mentions": 29167,
-    "num_events": 6740,
+    "num_sources": 6884,
+    "num_mentions": 28659,
+    "num_events": 6600,
     "cameo_roots": {
-     "19": 2265,
-     "04": 848,
-     "01": 671,
-     "18": 575,
-     "05": 347
+     "19": 2224,
+     "04": 817,
+     "01": 656,
+     "18": 572,
+     "05": 340
     },
     "top_places": [
      "New York, United States",
@@ -37,44 +37,44 @@
      "attack",
      "county",
      "trump",
-     "pearl",
-     "harbor",
      "killed",
+     "pearl",
      "shooting",
-     "police",
+     "harbor",
      "murder",
      "subway",
+     "police",
      "crime",
-     "shutdown",
      "ukraine",
+     "shutdown",
      "iran",
      "woman",
      "warns",
      "school",
-     "charged",
      "texas",
-     "assault"
+     "assault",
+     "death"
     ],
     "sample_urls": [
      "https://dominicanrepublicpost.com/us-shutdown-threat-can-trump-pull-troops-globally-cut-ukraine-aid/",
-     "https://www.dailynews.com/2026/12/07/socal-world-war-ii-veterans-travel-to-pearl-harbor-to-honor-and-never-forget/",
      "https://www.thv11.com/article/news/nation-world/texas-sikh-thanksgiving-assault-hospital-rally-justice/507-161ab817-d711-4405-b1a3-1984fd85bd91",
      "https://www.clevelandjewishnews.com/news/local_news/kraus-receives-statewide-award-for-advancing-solon-parks-trails/article_a6297a6a-68ba-4e5d-9cce-c616f2fb37bf.html",
-     "https://www.newsweek.com/howard-lutnick-nvidia-testimony-china-chip-diversion-megaspeed-12802519"
+     "https://www.newsweek.com/howard-lutnick-nvidia-testimony-china-chip-diversion-megaspeed-12802519",
+     "https://www.sungazette.com/news/top-news/2026/12/remembering-the-pennsylvanians-caught-in-attack-on-pearl-harbor/"
     ]
    },
    {
     "fips": "PK",
     "country": "Pakistan",
-    "num_sources": 1675,
-    "num_mentions": 6621,
-    "num_events": 1567,
+    "num_sources": 1669,
+    "num_mentions": 6556,
+    "num_events": 1561,
     "cameo_roots": {
-     "19": 392,
-     "01": 321,
-     "11": 215,
-     "04": 169,
-     "18": 102
+     "19": 393,
+     "01": 328,
+     "11": 211,
+     "04": 159,
+     "18": 106
     },
     "top_places": [
      "Balochistan, Balochistan, Pakistan",
@@ -85,23 +85,23 @@
     ],
     "keywords": [
      "attack",
-     "reko",
      "pakistan",
+     "reko",
      "mine",
      "killed",
      "afghanistan",
      "india",
      "south",
      "justice",
-     "security",
      "pakistans",
-     "naqvi",
      "pakistani",
      "against",
      "terrorism",
      "involvement",
      "condemns",
      "shehbaz",
+     "security",
+     "naqvi",
      "balochistan",
      "albanese"
     ],
@@ -116,19 +116,19 @@
    {
     "fips": "UK",
     "country": "United Kingdom",
-    "num_sources": 1540,
-    "num_mentions": 6384,
-    "num_events": 1230,
+    "num_sources": 1402,
+    "num_mentions": 5835,
+    "num_events": 1195,
     "cameo_roots": {
-     "04": 257,
-     "19": 248,
-     "01": 155,
+     "19": 251,
+     "04": 248,
+     "01": 149,
      "05": 95,
-     "18": 92
+     "18": 89
     },
     "top_places": [
-     "United Kingdom",
      "London, London, City of, United Kingdom",
+     "United Kingdom",
      "Northern Ireland, Craigavon, United Kingdom",
      "Didcot, Oxfordshire, United Kingdom",
      "Upper Bann, Craigavon, United Kingdom"
@@ -136,73 +136,73 @@
     "keywords": [
      "bomb",
      "letter",
-     "stormont",
-     "facing",
-     "critical",
-     "week",
-     "revised",
-     "budget",
-     "oneill",
      "ukraine",
-     "offer",
-     "imminent",
      "oxfordshire",
      "suspected",
-     "warns",
      "attack",
+     "warns",
      "barracks",
      "postal",
      "responsible",
-     "concern"
+     "concern",
+     "voiced",
+     "bombs",
+     "follow",
+     "business",
+     "warning",
+     "shadow",
+     "zelensky",
+     "russia",
+     "storm"
     ],
     "sample_urls": [
-     "https://www.newhamrecorder.co.uk/news/national/26796304.stormont-facing-critical-week-revised-budget-offer-imminent---oneill/",
      "https://www.thenorthernecho.co.uk/news/national/26796548.concern-voiced-postal-bombs-may-follow/",
      "https://www.hackneygazette.co.uk/news/national/26796952.new-ira-suspected-responsible-letter-bomb-oxfordshire-barracks/",
      "https://www.tivysideadvertiser.co.uk/news/national/26796952.new-ira-suspected-responsible-letter-bomb-oxfordshire-barracks/",
-     "https://www.ft.lk/business/Ariyaseela-Wickramanayake-wins-AsiaOne-Global-Business-Champions-Leader-award-in-London/34-801167"
+     "https://www.ft.lk/business/Ariyaseela-Wickramanayake-wins-AsiaOne-Global-Business-Champions-Leader-award-in-London/34-801167",
+     "https://www.rutland-times.co.uk/national/eu-deal-bill-a-trojan-horse-to-rejoin-bloc-warns-kemi-badenoch-175240/"
     ]
    },
    {
     "fips": "IN",
     "country": "India",
-    "num_sources": 1026,
-    "num_mentions": 4609,
-    "num_events": 1006,
+    "num_sources": 1034,
+    "num_mentions": 4604,
+    "num_events": 1014,
     "cameo_roots": {
-     "19": 231,
-     "04": 150,
-     "01": 112,
-     "14": 92,
-     "11": 69
+     "19": 226,
+     "04": 156,
+     "01": 109,
+     "14": 96,
+     "18": 72
     },
     "top_places": [
      "New Delhi, Delhi, India",
      "India",
-     "Delhi, Delhi, India",
      "Mumbai, Maharashtra, India",
+     "Delhi, Delhi, India",
      "Bombay, Maharashtra, India"
     ],
     "keywords": [
      "india",
      "attack",
      "articleshow",
-     "indias",
      "mumbai",
+     "reko",
+     "indias",
+     "court",
+     "against",
      "pakistan",
      "city",
-     "reko",
-     "court",
      "delhi",
      "leader",
      "bombay",
      "pawar",
      "high",
-     "against",
+     "case",
      "indian",
      "three",
      "mine",
-     "case",
      "imran"
     ],
     "sample_urls": [
@@ -216,14 +216,14 @@
    {
     "fips": "UP",
     "country": "Ukraine",
-    "num_sources": 907,
-    "num_mentions": 3190,
-    "num_events": 825,
+    "num_sources": 923,
+    "num_mentions": 3243,
+    "num_events": 841,
     "cameo_roots": {
      "04": 136,
-     "19": 113,
+     "19": 119,
      "03": 86,
-     "07": 72,
+     "07": 73,
      "05": 71
     },
     "top_places": [
@@ -239,15 +239,15 @@
      "russia",
      "shutdown",
      "zelensky",
+     "troops",
      "attacks",
      "zelenskyy",
-     "troops",
      "threatens",
-     "pressure",
      "warns",
+     "pressure",
      "halt",
-     "government",
      "nato",
+     "government",
      "missiles",
      "threat",
      "pull",
@@ -266,13 +266,13 @@
    {
     "fips": "IS",
     "country": "Israel",
-    "num_sources": 903,
-    "num_mentions": 3244,
-    "num_events": 859,
+    "num_sources": 902,
+    "num_mentions": 3226,
+    "num_events": 858,
     "cameo_roots": {
-     "19": 256,
-     "18": 97,
-     "01": 92,
+     "19": 253,
+     "18": 96,
+     "01": 89,
      "11": 76,
      "04": 56
     },
@@ -295,12 +295,12 @@
      "attacks",
      "settlers",
      "palestinian",
+     "mideast",
      "detail",
      "threat",
      "church",
      "holy",
      "christians",
-     "mideast",
      "naples",
      "mobilising",
      "italys"
@@ -316,15 +316,15 @@
    {
     "fips": "NI",
     "country": "Nigeria",
-    "num_sources": 847,
-    "num_mentions": 4018,
-    "num_events": 846,
+    "num_sources": 797,
+    "num_mentions": 3627,
+    "num_events": 796,
     "cameo_roots": {
-     "19": 173,
-     "04": 125,
-     "01": 119,
-     "11": 63,
-     "13": 60
+     "19": 161,
+     "04": 114,
+     "01": 110,
+     "11": 65,
+     "13": 59
     },
     "top_places": [
      "Abuja, Abuja Federal Capital Territory, Nigeria",
@@ -335,24 +335,24 @@
     ],
     "keywords": [
      "attacks",
-     "nigeria",
      "plateau",
+     "nigeria",
      "against",
      "warns",
      "state",
-     "tinubu",
      "nigerias",
+     "tinubu",
      "dead",
      "massacre",
      "reports",
-     "gunmen",
      "deadly",
-     "ebola",
      "killings",
-     "sani",
+     "gunmen",
+     "borno",
+     "ebola",
      "free",
      "kill",
-     "borno",
+     "wont",
      "homes"
     ],
     "sample_urls": [
@@ -366,13 +366,13 @@
    {
     "fips": "RS",
     "country": "Russia",
-    "num_sources": 708,
-    "num_mentions": 2529,
-    "num_events": 664,
+    "num_sources": 721,
+    "num_mentions": 2624,
+    "num_events": 677,
     "cameo_roots": {
-     "19": 142,
-     "04": 95,
-     "01": 75,
+     "19": 152,
+     "04": 93,
+     "01": 77,
      "03": 66,
      "11": 48
     },
@@ -388,22 +388,22 @@
      "ukraine",
      "attacks",
      "trump",
-     "zelensky",
      "warns",
+     "zelensky",
+     "nato",
      "russian",
      "zelenskyy",
-     "nato",
+     "against",
      "must",
      "pressure",
      "nation",
-     "against",
      "nieuws",
      "wake",
      "risks",
      "threatens",
+     "missiles",
      "moscow",
-     "hybrid",
-     "usaid"
+     "hybrid"
     ],
     "sample_urls": [
      "https://www.nrc.nl/nieuws/2026/12/07/the-world-must-wake-up-to-the-risks-of-ai-and-war-a4943049",
@@ -416,15 +416,15 @@
    {
     "fips": "IR",
     "country": "Iran",
-    "num_sources": 640,
-    "num_mentions": 2483,
-    "num_events": 608,
+    "num_sources": 625,
+    "num_mentions": 2447,
+    "num_events": 593,
     "cameo_roots": {
-     "19": 118,
+     "19": 114,
      "04": 86,
-     "01": 82,
+     "01": 79,
      "05": 43,
-     "18": 37
+     "18": 35
     },
     "top_places": [
      "Iran",
@@ -436,20 +436,20 @@
     "keywords": [
      "iran",
      "trump",
-     "shutdown",
      "ukraine",
-     "attacks",
+     "shutdown",
      "democrats",
+     "attacks",
      "government",
      "araghchi",
      "iranian",
      "warns",
      "israeli",
-     "hormuz",
      "other",
      "mideast",
      "detail",
      "change",
+     "hormuz",
      "settlers",
      "west",
      "bank",
@@ -464,17 +464,67 @@
     ]
    },
    {
+    "fips": "CH",
+    "country": "China",
+    "num_sources": 559,
+    "num_mentions": 2209,
+    "num_events": 538,
+    "cameo_roots": {
+     "19": 128,
+     "04": 91,
+     "01": 55,
+     "14": 42,
+     "18": 34
+    },
+    "top_places": [
+     "China",
+     "Beijing, Beijing, China",
+     "Guangdong, Jilin, China",
+     "Shanghai, Shanghai, China",
+     "Tibet, Xizang, China"
+    ],
+    "keywords": [
+     "china",
+     "subway",
+     "liang",
+     "attack",
+     "chef",
+     "trump",
+     "nvidia",
+     "ukraine",
+     "jacky",
+     "howard",
+     "murder",
+     "chinese",
+     "russia",
+     "warns",
+     "show",
+     "lutnick",
+     "weapons",
+     "fuels",
+     "arms",
+     "displays"
+    ],
+    "sample_urls": [
+     "https://www.arabnews.com/world/russia-displays-weapons-upgraded-helicopter-at-china-air-show-as-ukraine-war-fuels-arms-growth-3015616",
+     "https://www.newsweek.com/howard-lutnick-nvidia-testimony-china-chip-diversion-megaspeed-12802519",
+     "https://www.newsweek.com/howard-lutnicks-odds-of-being-removed-as-republican-scrutiny-intensifies-12802198",
+     "https://www.nyasatimes.com/tembo-warns-illegal-miners-honeymoon-is-over-as-lida-mining-is-evicted/",
+     "https://www.theepochtimes.com/article/epoch-times-wins-ethnic-press-media-award-in-canada-1480328"
+    ]
+   },
+   {
     "fips": "CA",
     "country": "Canada",
-    "num_sources": 568,
-    "num_mentions": 2631,
-    "num_events": 527,
+    "num_sources": 550,
+    "num_mentions": 2550,
+    "num_events": 509,
     "cameo_roots": {
-     "19": 160,
-     "04": 111,
-     "01": 47,
-     "03": 34,
-     "02": 29
+     "19": 155,
+     "04": 109,
+     "01": 46,
+     "03": 33,
+     "02": 26
     },
     "top_places": [
      "Canada",
@@ -514,64 +564,14 @@
     ]
    },
    {
-    "fips": "CH",
-    "country": "China",
-    "num_sources": 557,
-    "num_mentions": 2213,
-    "num_events": 536,
-    "cameo_roots": {
-     "19": 129,
-     "04": 88,
-     "01": 55,
-     "14": 42,
-     "18": 35
-    },
-    "top_places": [
-     "China",
-     "Beijing, Beijing, China",
-     "Guangdong, Jilin, China",
-     "Shanghai, Shanghai, China",
-     "Tibet, Xizang, China"
-    ],
-    "keywords": [
-     "china",
-     "subway",
-     "liang",
-     "attack",
-     "chef",
-     "nvidia",
-     "trump",
-     "jacky",
-     "howard",
-     "murder",
-     "chinese",
-     "ukraine",
-     "warns",
-     "russia",
-     "show",
-     "lutnick",
-     "weapons",
-     "fuels",
-     "arms",
-     "displays"
-    ],
-    "sample_urls": [
-     "https://www.arabnews.com/world/russia-displays-weapons-upgraded-helicopter-at-china-air-show-as-ukraine-war-fuels-arms-growth-3015616",
-     "https://www.newsweek.com/howard-lutnick-nvidia-testimony-china-chip-diversion-megaspeed-12802519",
-     "https://www.newsweek.com/howard-lutnicks-odds-of-being-removed-as-republican-scrutiny-intensifies-12802198",
-     "https://www.nyasatimes.com/tembo-warns-illegal-miners-honeymoon-is-over-as-lida-mining-is-evicted/",
-     "https://www.theepochtimes.com/article/epoch-times-wins-ethnic-press-media-award-in-canada-1480328"
-    ]
-   },
-   {
     "fips": "AS",
     "country": "Australia",
     "num_sources": 494,
-    "num_mentions": 2156,
+    "num_mentions": 2168,
     "num_events": 449,
     "cameo_roots": {
-     "19": 123,
-     "04": 96,
+     "19": 121,
+     "04": 97,
      "01": 57,
      "05": 44,
      "11": 29
@@ -596,13 +596,13 @@
      "death",
      "killed",
      "crash",
+     "court",
      "attackers",
      "shehbaz",
      "murder",
      "vows",
      "speaks",
      "against",
-     "court",
      "call"
     ],
     "sample_urls": [
@@ -617,12 +617,12 @@
     "fips": "SF",
     "country": "South Africa",
     "num_sources": 395,
-    "num_mentions": 1343,
+    "num_mentions": 1321,
     "num_events": 388,
     "cameo_roots": {
-     "19": 89,
-     "04": 86,
-     "01": 60,
+     "19": 93,
+     "04": 82,
+     "01": 61,
      "05": 27,
      "11": 27
     },
@@ -652,8 +652,8 @@
      "phone",
      "cyberattack",
      "victims",
-     "australian",
-     "assures"
+     "killed",
+     "australian"
     ],
     "sample_urls": [
      "https://asianews.network/pakistan-pm-shehbaz-vows-to-bring-mine-attackers-to-justice-condoles-deaths-in-phone-call-with-south-african-president/",
@@ -664,65 +664,15 @@
     ]
    },
    {
-    "fips": "JA",
-    "country": "Japan",
-    "num_sources": 341,
-    "num_mentions": 1457,
-    "num_events": 309,
-    "cameo_roots": {
-     "19": 118,
-     "04": 56,
-     "01": 30,
-     "05": 26,
-     "18": 14
-    },
-    "top_places": [
-     "Japan",
-     "Iwo Jima, Japan (general), Japan",
-     "Tokyo, Tokyo, Japan",
-     "Nagasaki, Yamagata, Japan",
-     "Hiroshima, Hiroshima, Japan"
-    ],
-    "keywords": [
-     "pearl",
-     "harbor",
-     "attack",
-     "japan",
-     "code",
-     "anniversary",
-     "navajo",
-     "last",
-     "thomas",
-     "begay",
-     "veterans",
-     "talkers",
-     "americans",
-     "infamy",
-     "never",
-     "forget",
-     "socal",
-     "travel",
-     "honor",
-     "majhis"
-    ],
-    "sample_urls": [
-     "https://www.dailynews.com/2026/12/07/socal-world-war-ii-veterans-travel-to-pearl-harbor-to-honor-and-never-forget/",
-     "https://www.historyextra.com/period/second-world-war/pearl-harbor-facts-date-live-infamy-franklin-roosevelt-japan-surprise-attack-americans/",
-     "https://www.orissapost.com/bjd-questions-cm-majhis-foreign-visit-amid-simulia-hooch-tragedy-ganjam-floods/",
-     "http://www.chinanationalnews.com/news/279491124/opinion-lessons-of-pearl-harbor-beware-japan-slide-into-new-prewar-state",
-     "https://www.ksl.com:443/article/51650261/thomas-begay-one-of-the-last-surviving-navajo-code-talkers-from-world-war-ii-has-died"
-    ]
-   },
-   {
     "fips": "AF",
     "country": "Afghanistan",
-    "num_sources": 298,
-    "num_mentions": 1148,
-    "num_events": 266,
+    "num_sources": 308,
+    "num_mentions": 1167,
+    "num_events": 270,
     "cameo_roots": {
      "19": 96,
-     "01": 42,
-     "11": 36,
+     "01": 43,
+     "11": 37,
      "18": 30,
      "05": 15
     },
@@ -751,9 +701,9 @@
      "airstrikes",
      "launches",
      "india",
+     "terrorists",
      "kills",
-     "indian",
-     "strike"
+     "four"
     ],
     "sample_urls": [
      "http://www.bignewsnetwork.com/news/279490663/pakistan-strikes-afghanistan-after-deadly-mine-attack",
@@ -761,6 +711,56 @@
      "https://www.eurasiareview.com/07122026-the-iccs-taliban-warrants-test-the-credibility-of-international-justice-oped/",
      "https://www.moneycontrol.com/world/blast-rocks-afghanistan-s-nimroz-overnight-is-pakistan-striking-back-after-reko-diq-mine-attack-article-14098511.html",
      "https://tribune.com.pk/story/2644397/naqvi-says-indian-involvement-in-reko-diq-attack-very-clear-calls-for-united-front-against-terrorism"
+    ]
+   },
+   {
+    "fips": "JA",
+    "country": "Japan",
+    "num_sources": 306,
+    "num_mentions": 1353,
+    "num_events": 286,
+    "cameo_roots": {
+     "19": 106,
+     "04": 52,
+     "01": 29,
+     "05": 26,
+     "02": 12
+    },
+    "top_places": [
+     "Japan",
+     "Iwo Jima, Japan (general), Japan",
+     "Tokyo, Tokyo, Japan",
+     "Nagasaki, Yamagata, Japan",
+     "Hiroshima, Hiroshima, Japan"
+    ],
+    "keywords": [
+     "pearl",
+     "harbor",
+     "attack",
+     "japan",
+     "code",
+     "anniversary",
+     "navajo",
+     "thomas",
+     "begay",
+     "last",
+     "talkers",
+     "americans",
+     "infamy",
+     "majhis",
+     "honors",
+     "beware",
+     "died",
+     "dies",
+     "period",
+     "second"
+    ],
+    "sample_urls": [
+     "https://www.historyextra.com/period/second-world-war/pearl-harbor-facts-date-live-infamy-franklin-roosevelt-japan-surprise-attack-americans/",
+     "https://www.orissapost.com/bjd-questions-cm-majhis-foreign-visit-amid-simulia-hooch-tragedy-ganjam-floods/",
+     "http://www.chinanationalnews.com/news/279491124/opinion-lessons-of-pearl-harbor-beware-japan-slide-into-new-prewar-state",
+     "https://www.ksl.com:443/article/51650261/thomas-begay-one-of-the-last-surviving-navajo-code-talkers-from-world-war-ii-has-died",
+     "https://aleteia.org/2026/12/08/japanese-a-bomb-survivor-asks-what-is-the-path-to-peace/"
     ]
    }
   ]
