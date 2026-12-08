@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "updated": null,
+  "credits": [
+    {"source": "GDELT", "text": "Event selection: The GDELT Project", "url": "https://www.gdeltproject.org/"},
+    {"source": "GDACS", "text": "Global Disaster Alert and Coordination System, GDACS", "url": "https://www.gdacs.org/"},
+    {"source": "USGS", "text": "U.S. Geological Survey", "url": "https://earthquake.usgs.gov/"}
+  ],
+  "items": []
+}

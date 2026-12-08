@@ -1,0 +1,782 @@
+{
+ "generated_utc": "2026-12-08T16:10:38Z",
+ "date": "2026-12-09",
+ "note": "Raw candidates. Not prayer items. Write prayer lines in our own words; never copy source text.",
+ "credits": {
+  "gdelt": "The GDELT Project (https://www.gdeltproject.org/)",
+  "gdacs": "Global Disaster Alert and Coordination System, GDACS",
+  "usgs": "U.S. Geological Survey"
+ },
+ "errors": {},
+ "gdelt": {
+  "window_end_utc": "2026-12-08T16:15:00Z",
+  "files_read": 96,
+  "events_read": 115117,
+  "countries": [
+   {
+    "fips": "US",
+    "country": "United States",
+    "num_sources": 7041,
+    "num_mentions": 29167,
+    "num_events": 6740,
+    "cameo_roots": {
+     "19": 2265,
+     "04": 848,
+     "01": 671,
+     "18": 575,
+     "05": 347
+    },
+    "top_places": [
+     "New York, United States",
+     "Washington, District of Columbia, United States",
+     "United States",
+     "Texas, United States",
+     "California, United States"
+    ],
+    "keywords": [
+     "attack",
+     "county",
+     "trump",
+     "pearl",
+     "harbor",
+     "killed",
+     "shooting",
+     "police",
+     "murder",
+     "subway",
+     "crime",
+     "shutdown",
+     "ukraine",
+     "iran",
+     "woman",
+     "warns",
+     "school",
+     "charged",
+     "texas",
+     "assault"
+    ],
+    "sample_urls": [
+     "https://dominicanrepublicpost.com/us-shutdown-threat-can-trump-pull-troops-globally-cut-ukraine-aid/",
+     "https://www.dailynews.com/2026/12/07/socal-world-war-ii-veterans-travel-to-pearl-harbor-to-honor-and-never-forget/",
+     "https://www.thv11.com/article/news/nation-world/texas-sikh-thanksgiving-assault-hospital-rally-justice/507-161ab817-d711-4405-b1a3-1984fd85bd91",
+     "https://www.clevelandjewishnews.com/news/local_news/kraus-receives-statewide-award-for-advancing-solon-parks-trails/article_a6297a6a-68ba-4e5d-9cce-c616f2fb37bf.html",
+     "https://www.newsweek.com/howard-lutnick-nvidia-testimony-china-chip-diversion-megaspeed-12802519"
+    ]
+   },
+   {
+    "fips": "PK",
+    "country": "Pakistan",
+    "num_sources": 1675,
+    "num_mentions": 6621,
+    "num_events": 1567,
+    "cameo_roots": {
+     "19": 392,
+     "01": 321,
+     "11": 215,
+     "04": 169,
+     "18": 102
+    },
+    "top_places": [
+     "Balochistan, Balochistan, Pakistan",
+     "Reko Diq, Balochistan, Pakistan",
+     "Islamabad, Islamabad, Pakistan",
+     "Pakistan",
+     "Bannu, Punjab, Pakistan"
+    ],
+    "keywords": [
+     "attack",
+     "reko",
+     "pakistan",
+     "mine",
+     "killed",
+     "afghanistan",
+     "india",
+     "south",
+     "justice",
+     "security",
+     "pakistans",
+     "naqvi",
+     "pakistani",
+     "against",
+     "terrorism",
+     "involvement",
+     "condemns",
+     "shehbaz",
+     "balochistan",
+     "albanese"
+    ],
+    "sample_urls": [
+     "https://www.manningrivertimes.com.au/story/9405573/albanese-speaks-to-pakistan-pm-after-mine-attack-death/",
+     "https://www.dawn.com/news/2049835/un-security-council-condemns-reko-diq-attack-as-heinous-and-cowardly",
+     "https://thefrontierpost.com/naqvi-alleges-indias-involvement-in-reko-diq-attack-urges-national-unity-against-terrorism/",
+     "https://www.pakistantoday.com.pk/2026/12/07/shehbaz-assures-south-african-president-of-justice-for-reko-diq-attack-victims",
+     "https://tribune.com.pk/story/2644397/naqvi-says-indian-involvement-in-reko-diq-attack-very-clear-calls-for-united-front-against-terrorism"
+    ]
+   },
+   {
+    "fips": "UK",
+    "country": "United Kingdom",
+    "num_sources": 1540,
+    "num_mentions": 6384,
+    "num_events": 1230,
+    "cameo_roots": {
+     "04": 257,
+     "19": 248,
+     "01": 155,
+     "05": 95,
+     "18": 92
+    },
+    "top_places": [
+     "United Kingdom",
+     "London, London, City of, United Kingdom",
+     "Northern Ireland, Craigavon, United Kingdom",
+     "Didcot, Oxfordshire, United Kingdom",
+     "Upper Bann, Craigavon, United Kingdom"
+    ],
+    "keywords": [
+     "bomb",
+     "letter",
+     "stormont",
+     "facing",
+     "critical",
+     "week",
+     "revised",
+     "budget",
+     "oneill",
+     "ukraine",
+     "offer",
+     "imminent",
+     "oxfordshire",
+     "suspected",
+     "warns",
+     "attack",
+     "barracks",
+     "postal",
+     "responsible",
+     "concern"
+    ],
+    "sample_urls": [
+     "https://www.newhamrecorder.co.uk/news/national/26796304.stormont-facing-critical-week-revised-budget-offer-imminent---oneill/",
+     "https://www.thenorthernecho.co.uk/news/national/26796548.concern-voiced-postal-bombs-may-follow/",
+     "https://www.hackneygazette.co.uk/news/national/26796952.new-ira-suspected-responsible-letter-bomb-oxfordshire-barracks/",
+     "https://www.tivysideadvertiser.co.uk/news/national/26796952.new-ira-suspected-responsible-letter-bomb-oxfordshire-barracks/",
+     "https://www.ft.lk/business/Ariyaseela-Wickramanayake-wins-AsiaOne-Global-Business-Champions-Leader-award-in-London/34-801167"
+    ]
+   },
+   {
+    "fips": "IN",
+    "country": "India",
+    "num_sources": 1026,
+    "num_mentions": 4609,
+    "num_events": 1006,
+    "cameo_roots": {
+     "19": 231,
+     "04": 150,
+     "01": 112,
+     "14": 92,
+     "11": 69
+    },
+    "top_places": [
+     "New Delhi, Delhi, India",
+     "India",
+     "Delhi, Delhi, India",
+     "Mumbai, Maharashtra, India",
+     "Bombay, Maharashtra, India"
+    ],
+    "keywords": [
+     "india",
+     "attack",
+     "articleshow",
+     "indias",
+     "mumbai",
+     "pakistan",
+     "city",
+     "reko",
+     "court",
+     "delhi",
+     "leader",
+     "bombay",
+     "pawar",
+     "high",
+     "against",
+     "indian",
+     "three",
+     "mine",
+     "case",
+     "imran"
+    ],
+    "sample_urls": [
+     "https://www.christiandaily.com/news/tallest-leader-of-northeast-indias-church-thomas-menamparampil",
+     "https://www.eurasiareview.com/08122026-india-punjabs-incomplete-wars-analysis/",
+     "https://www.thehindu.com/news/national/karnataka/three-bjp-mlas-three-controversies-and-a-stormy-session-in-karnataka/article71790426.ece",
+     "https://www.freepressjournal.in/mumbai/maharashtra-assembly-winter-session-mva-protests-against-fadnavis-government-demands-1-lakh-per-hectare-aid-for-drought-hit-farmers",
+     "https://www.lankanewspapers.com/2026/12/08/bjp-calls-rahul-gandhi-a-traitor-over-deaths-of-eelam-tamils-stirring-fresh-political-storm"
+    ]
+   },
+   {
+    "fips": "UP",
+    "country": "Ukraine",
+    "num_sources": 907,
+    "num_mentions": 3190,
+    "num_events": 825,
+    "cameo_roots": {
+     "04": 136,
+     "19": 113,
+     "03": 86,
+     "07": 72,
+     "05": 71
+    },
+    "top_places": [
+     "Kyiv, Kyyiv, Misto, Ukraine",
+     "Ukraine",
+     "Crimea, Krym, Avtonomna Respublika, Ukraine",
+     "Kharkiv, Kharkivs'ka Oblast', Ukraine",
+     "Kiev, Ukraine (general), Ukraine"
+    ],
+    "keywords": [
+     "ukraine",
+     "trump",
+     "russia",
+     "shutdown",
+     "zelensky",
+     "attacks",
+     "zelenskyy",
+     "troops",
+     "threatens",
+     "pressure",
+     "warns",
+     "halt",
+     "government",
+     "nato",
+     "missiles",
+     "threat",
+     "pull",
+     "storm",
+     "shadow",
+     "urges"
+    ],
+    "sample_urls": [
+     "https://cbn.com/news/world/russia-threatens-nato-nation-un-its-attacks-spill-europe",
+     "https://www.andoveradvertiser.co.uk/news/national/26799342.zelensky-urges-pressure-russia-trump-threat-cut-us-aid-ukraine/",
+     "https://www.cbc.ca/news/world/us-defence-memo-shutdown-ukraine-war-9.7452167",
+     "https://www.dailymirror.lk/breaking-news/UK-to-provide-more-Storm-Shadow-missiles-to-Ukraine-as-Zelensky-meets-PM-and-Prince-William/108-356675",
+     "https://www.oneindia.com/international/ukraine-zelenskyy-says-us-pressure-on-russia-can-stop-the-war-8282805.html"
+    ]
+   },
+   {
+    "fips": "IS",
+    "country": "Israel",
+    "num_sources": 903,
+    "num_mentions": 3244,
+    "num_events": 859,
+    "cameo_roots": {
+     "19": 256,
+     "18": 97,
+     "01": 92,
+     "11": 76,
+     "04": 56
+    },
+    "top_places": [
+     "Gaza, Israel (general), Israel",
+     "Israel",
+     "Jerusalem, Israel (general), Israel",
+     "Tel Aviv, Tel Aviv, Israel",
+     "Gaza City, Israel (general), Israel"
+    ],
+    "keywords": [
+     "gaza",
+     "israeli",
+     "israel",
+     "west",
+     "bank",
+     "iran",
+     "eisenkot",
+     "palestine",
+     "attacks",
+     "settlers",
+     "palestinian",
+     "detail",
+     "threat",
+     "church",
+     "holy",
+     "christians",
+     "mideast",
+     "naples",
+     "mobilising",
+     "italys"
+    ],
+    "sample_urls": [
+     "https://www.middleeasteye.net/news/naples-gaza-how-palestine-mobilising-italys-catholic-church",
+     "https://countercurrents.org/2026/12/israeli-extremism-a-threat-to-christians-and-muslims-in-the-holy-land/",
+     "https://dominicanrepublicpost.com/more-than-100-states-pledge-to-uphold-rules-of-war-at-jordan-conference/",
+     "https://www.journal-advocate.com/2026/12/08/huckabee-israeli-settlers-west-bank-attacks-mideast-news/",
+     "https://www.presstv.co.uk/Detail/2026/12/07/782598/araghchi-iran-will-not-accept-deal-that-allows-us-to-launch-another-war"
+    ]
+   },
+   {
+    "fips": "NI",
+    "country": "Nigeria",
+    "num_sources": 847,
+    "num_mentions": 4018,
+    "num_events": 846,
+    "cameo_roots": {
+     "19": 173,
+     "04": 125,
+     "01": 119,
+     "11": 63,
+     "13": 60
+    },
+    "top_places": [
+     "Abuja, Abuja Federal Capital Territory, Nigeria",
+     "Plateau State, Plateau, Nigeria",
+     "Nigeria",
+     "Kafi, Kano, Nigeria",
+     "Fulani, Zamfara, Nigeria"
+    ],
+    "keywords": [
+     "attacks",
+     "nigeria",
+     "plateau",
+     "against",
+     "warns",
+     "state",
+     "tinubu",
+     "nigerias",
+     "dead",
+     "massacre",
+     "reports",
+     "gunmen",
+     "deadly",
+     "ebola",
+     "killings",
+     "sani",
+     "free",
+     "kill",
+     "borno",
+     "homes"
+    ],
+    "sample_urls": [
+     "https://www.eurasiareview.com/08122026-amid-reports-of-deadly-attacks-in-nigerias-plateau-state-jos-archbishop-awaits-assessment/",
+     "https://www.aol.co.uk/articles/plateau-attacks-leave-scores-dead-131250000.html",
+     "https://www.africanews.com/2026/12/08/attacks-kill-dozens-displace-thousands-in-nigerias-plateau-state/",
+     "https://punchng.com/2027-outsiders-wont-decide-kwaras-future-abdulrazaq-replies-wike/",
+     "https://www.breitbart.com/national-security/2026/12/07/christmastime-massacre-98-dead-2000-homes-destroyed-in-nigeria-fulani-terrorist-gunmen-attacks/"
+    ]
+   },
+   {
+    "fips": "RS",
+    "country": "Russia",
+    "num_sources": 708,
+    "num_mentions": 2529,
+    "num_events": 664,
+    "cameo_roots": {
+     "19": 142,
+     "04": 95,
+     "01": 75,
+     "03": 66,
+     "11": 48
+    },
+    "top_places": [
+     "Moscow, Moskva, Russia",
+     "Russia",
+     "Kremlin, Moskva, Russia",
+     "Petersburg, Sankt-Peterburg, Russia",
+     "Kaliningrad, Kaliningradskaya Oblast', Russia"
+    ],
+    "keywords": [
+     "russia",
+     "ukraine",
+     "attacks",
+     "trump",
+     "zelensky",
+     "warns",
+     "russian",
+     "zelenskyy",
+     "nato",
+     "must",
+     "pressure",
+     "nation",
+     "against",
+     "nieuws",
+     "wake",
+     "risks",
+     "threatens",
+     "moscow",
+     "hybrid",
+     "usaid"
+    ],
+    "sample_urls": [
+     "https://www.nrc.nl/nieuws/2026/12/07/the-world-must-wake-up-to-the-risks-of-ai-and-war-a4943049",
+     "https://cbn.com/news/world/russia-threatens-nato-nation-un-its-attacks-spill-europe",
+     "https://www.westhawaiitoday.com/2026/12/08/nation-world-news/after-us-arrests-russian-journalist-moscow-warns-of-payback/",
+     "http://www.bignewsnetwork.com/news/279490663/pakistan-strikes-afghanistan-after-deadly-mine-attack",
+     "https://www.andoveradvertiser.co.uk/news/national/26799342.zelensky-urges-pressure-russia-trump-threat-cut-us-aid-ukraine/"
+    ]
+   },
+   {
+    "fips": "IR",
+    "country": "Iran",
+    "num_sources": 640,
+    "num_mentions": 2483,
+    "num_events": 608,
+    "cameo_roots": {
+     "19": 118,
+     "04": 86,
+     "01": 82,
+     "05": 43,
+     "18": 37
+    },
+    "top_places": [
+     "Iran",
+     "Tehran, Tehran, Iran",
+     "Bandar Abbas, Hormozgan, Iran",
+     "Qeshm, Kordestan, Iran",
+     "Minab, Sistan va Baluchestan, Iran"
+    ],
+    "keywords": [
+     "iran",
+     "trump",
+     "shutdown",
+     "ukraine",
+     "attacks",
+     "democrats",
+     "government",
+     "araghchi",
+     "iranian",
+     "warns",
+     "israeli",
+     "hormuz",
+     "other",
+     "mideast",
+     "detail",
+     "change",
+     "settlers",
+     "west",
+     "bank",
+     "threatens"
+    ],
+    "sample_urls": [
+     "https://www.moneycontrol.com/world/iran-s-message-to-trump-no-change-in-nuclear-doctrine-us-bases-will-be-targeted-if-attacked-article-14098428.html",
+     "https://www.aljazeera.com/news/2026/12/7/trump-threatens-ukraine-aid-military-shift-over-budget-row-with-democrats",
+     "https://www.presstv.co.uk/Detail/2026/12/07/782598/araghchi-iran-will-not-accept-deal-that-allows-us-to-launch-another-war",
+     "https://dailycaller.com/2026/12/07/global-war-on-terror-ghost-iran-war/",
+     "https://timesca.com/eco-summit-in-tehran-why-regional-trade-remains-hostage-to-politics/"
+    ]
+   },
+   {
+    "fips": "CA",
+    "country": "Canada",
+    "num_sources": 568,
+    "num_mentions": 2631,
+    "num_events": 527,
+    "cameo_roots": {
+     "19": 160,
+     "04": 111,
+     "01": 47,
+     "03": 34,
+     "02": 29
+    },
+    "top_places": [
+     "Canada",
+     "Toronto, Ontario, Canada",
+     "Ottawa, Ontario, Canada",
+     "Quebec, Quebec, Canada",
+     "Vancouver, British Columbia, Canada"
+    ],
+    "keywords": [
+     "canada",
+     "canadian",
+     "attack",
+     "toronto",
+     "press",
+     "churchill",
+     "releases",
+     "prince",
+     "edward",
+     "newswire",
+     "seeks",
+     "pakistan",
+     "mine",
+     "charges",
+     "county",
+     "deal",
+     "death",
+     "leads",
+     "troops",
+     "carney"
+    ],
+    "sample_urls": [
+     "https://www.intelligencer.ca/news/domestic-violence-leads-to-multiple-charges-in-prince-edward-county/",
+     "https://thelinkpaper.ca/us-plans-to-exclude-canadian-troops-from-military-exercises-war-games/",
+     "https://www.manningrivertimes.com.au/story/9405573/albanese-speaks-to-pakistan-pm-after-mine-attack-death/",
+     "https://www.brandonsun.com/national/2026/12/08/churchill-portrait-thief-seeks-community-sentence-not-jail-in-supreme-court-hearing",
+     "https://www.cbc.ca/news/canada/newfoundland-labrador/new-churchill-power-deal-does-not-overcome-shortfalls-of-2024-says-committee-that-reviewed-old-deal-9.7451730"
+    ]
+   },
+   {
+    "fips": "CH",
+    "country": "China",
+    "num_sources": 557,
+    "num_mentions": 2213,
+    "num_events": 536,
+    "cameo_roots": {
+     "19": 129,
+     "04": 88,
+     "01": 55,
+     "14": 42,
+     "18": 35
+    },
+    "top_places": [
+     "China",
+     "Beijing, Beijing, China",
+     "Guangdong, Jilin, China",
+     "Shanghai, Shanghai, China",
+     "Tibet, Xizang, China"
+    ],
+    "keywords": [
+     "china",
+     "subway",
+     "liang",
+     "attack",
+     "chef",
+     "nvidia",
+     "trump",
+     "jacky",
+     "howard",
+     "murder",
+     "chinese",
+     "ukraine",
+     "warns",
+     "russia",
+     "show",
+     "lutnick",
+     "weapons",
+     "fuels",
+     "arms",
+     "displays"
+    ],
+    "sample_urls": [
+     "https://www.arabnews.com/world/russia-displays-weapons-upgraded-helicopter-at-china-air-show-as-ukraine-war-fuels-arms-growth-3015616",
+     "https://www.newsweek.com/howard-lutnick-nvidia-testimony-china-chip-diversion-megaspeed-12802519",
+     "https://www.newsweek.com/howard-lutnicks-odds-of-being-removed-as-republican-scrutiny-intensifies-12802198",
+     "https://www.nyasatimes.com/tembo-warns-illegal-miners-honeymoon-is-over-as-lida-mining-is-evicted/",
+     "https://www.theepochtimes.com/article/epoch-times-wins-ethnic-press-media-award-in-canada-1480328"
+    ]
+   },
+   {
+    "fips": "AS",
+    "country": "Australia",
+    "num_sources": 494,
+    "num_mentions": 2156,
+    "num_events": 449,
+    "cameo_roots": {
+     "19": 123,
+     "04": 96,
+     "01": 57,
+     "05": 44,
+     "11": 29
+    },
+    "top_places": [
+     "Australia",
+     "Perth, Western Australia, Australia",
+     "Sydney, New South Wales, Australia",
+     "Melbourne, Victoria, Australia",
+     "Bondi Beach, New South Wales, Australia"
+    ],
+    "keywords": [
+     "attack",
+     "pakistan",
+     "reko",
+     "australian",
+     "australia",
+     "mine",
+     "albanese",
+     "justice",
+     "bring",
+     "death",
+     "killed",
+     "crash",
+     "attackers",
+     "shehbaz",
+     "murder",
+     "vows",
+     "speaks",
+     "against",
+     "court",
+     "call"
+    ],
+    "sample_urls": [
+     "https://www.manningrivertimes.com.au/story/9405573/albanese-speaks-to-pakistan-pm-after-mine-attack-death/",
+     "http://www.austinglobe.com/news/279490423/beware-of-nato-in-asia-pacific-russian-envoy",
+     "https://www.illawarramercury.com.au/story/9405259/media-boss-to-plead-guilty-in-deal-to-drop-seven-charges/",
+     "https://tribune.com.pk/story/2644517/pm-vows-to-bring-reko-diq-attackers-facilitators-to-justice-in-call-with-australian-counterpart",
+     "https://www.braidwoodtimes.com.au/story/9405236/queanbeyan-court-hears-victim-statements-over-fatal-kings-highway-crash/"
+    ]
+   },
+   {
+    "fips": "SF",
+    "country": "South Africa",
+    "num_sources": 395,
+    "num_mentions": 1343,
+    "num_events": 388,
+    "cameo_roots": {
+     "19": 89,
+     "04": 86,
+     "01": 60,
+     "05": 27,
+     "11": 27
+    },
+    "top_places": [
+     "South Africa",
+     "Durban, KwaZulu-Natal, South Africa",
+     "Johannesburg, Gauteng, South Africa",
+     "Lebombo, Mpumalanga, South Africa",
+     "Cape Town, Western Cape, South Africa"
+    ],
+    "keywords": [
+     "south",
+     "reko",
+     "attack",
+     "justice",
+     "pakistan",
+     "african",
+     "shehbaz",
+     "president",
+     "bring",
+     "attackers",
+     "vows",
+     "call",
+     "condoles",
+     "deaths",
+     "mine",
+     "phone",
+     "cyberattack",
+     "victims",
+     "australian",
+     "assures"
+    ],
+    "sample_urls": [
+     "https://asianews.network/pakistan-pm-shehbaz-vows-to-bring-mine-attackers-to-justice-condoles-deaths-in-phone-call-with-south-african-president/",
+     "https://www.timeslive.co.za/news/south-africa/2026-12-08-christmas-clothes-family-homes-and-dreams-go-up-in-flames-as-2000-displaced/",
+     "https://mg.co.za/politics/2026-12-08-lamola-calls-for-unhindered-aid-to-gaza-and-sudan/",
+     "https://www.pakistantoday.com.pk/2026/12/07/shehbaz-assures-south-african-president-of-justice-for-reko-diq-attack-victims",
+     "https://www.dailymaverick.co.za/article/2026-12-07-report-demands-the-catholic-church-face-abuse-but-it-needs-to-act-on-it/"
+    ]
+   },
+   {
+    "fips": "JA",
+    "country": "Japan",
+    "num_sources": 341,
+    "num_mentions": 1457,
+    "num_events": 309,
+    "cameo_roots": {
+     "19": 118,
+     "04": 56,
+     "01": 30,
+     "05": 26,
+     "18": 14
+    },
+    "top_places": [
+     "Japan",
+     "Iwo Jima, Japan (general), Japan",
+     "Tokyo, Tokyo, Japan",
+     "Nagasaki, Yamagata, Japan",
+     "Hiroshima, Hiroshima, Japan"
+    ],
+    "keywords": [
+     "pearl",
+     "harbor",
+     "attack",
+     "japan",
+     "code",
+     "anniversary",
+     "navajo",
+     "last",
+     "thomas",
+     "begay",
+     "veterans",
+     "talkers",
+     "americans",
+     "infamy",
+     "never",
+     "forget",
+     "socal",
+     "travel",
+     "honor",
+     "majhis"
+    ],
+    "sample_urls": [
+     "https://www.dailynews.com/2026/12/07/socal-world-war-ii-veterans-travel-to-pearl-harbor-to-honor-and-never-forget/",
+     "https://www.historyextra.com/period/second-world-war/pearl-harbor-facts-date-live-infamy-franklin-roosevelt-japan-surprise-attack-americans/",
+     "https://www.orissapost.com/bjd-questions-cm-majhis-foreign-visit-amid-simulia-hooch-tragedy-ganjam-floods/",
+     "http://www.chinanationalnews.com/news/279491124/opinion-lessons-of-pearl-harbor-beware-japan-slide-into-new-prewar-state",
+     "https://www.ksl.com:443/article/51650261/thomas-begay-one-of-the-last-surviving-navajo-code-talkers-from-world-war-ii-has-died"
+    ]
+   },
+   {
+    "fips": "AF",
+    "country": "Afghanistan",
+    "num_sources": 298,
+    "num_mentions": 1148,
+    "num_events": 266,
+    "cameo_roots": {
+     "19": 96,
+     "01": 42,
+     "11": 36,
+     "18": 30,
+     "05": 15
+    },
+    "top_places": [
+     "Nimroz, Nimruz, Afghanistan",
+     "Kabul, Kabol, Afghanistan",
+     "Afghanistan",
+     "Habibullah, Kandahar, Afghanistan",
+     "Paktika, Paktika, Afghanistan"
+    ],
+    "keywords": [
+     "attack",
+     "pakistan",
+     "afghanistan",
+     "killed",
+     "reko",
+     "mine",
+     "three",
+     "strikes",
+     "airstrike",
+     "afghan",
+     "taliban",
+     "deadly",
+     "pakistani",
+     "nimroz",
+     "airstrikes",
+     "launches",
+     "india",
+     "kills",
+     "indian",
+     "strike"
+    ],
+    "sample_urls": [
+     "http://www.bignewsnetwork.com/news/279490663/pakistan-strikes-afghanistan-after-deadly-mine-attack",
+     "https://www.moneycontrol.com/world/pakistan-launches-airstrikes-in-afghanistan-after-reko-diq-attack-three-killed-is-the-ceasefire-unravelling-article-14098571.html",
+     "https://www.eurasiareview.com/07122026-the-iccs-taliban-warrants-test-the-credibility-of-international-justice-oped/",
+     "https://www.moneycontrol.com/world/blast-rocks-afghanistan-s-nimroz-overnight-is-pakistan-striking-back-after-reko-diq-mine-attack-article-14098511.html",
+     "https://tribune.com.pk/story/2644397/naqvi-says-indian-involvement-in-reko-diq-attack-very-clear-calls-for-united-front-against-terrorism"
+    ]
+   }
+  ]
+ },
+ "gdacs": [
+  {
+   "event_type": "DR",
+   "event_id": 1023877,
+   "alert_level": "Orange",
+   "name": "Drought in Aruba, , Brazil, Colombia, Costa Rica, , French Guiana, Guyana, Panama, Suriname, Venezuela",
+   "country": "Aruba, , Brazil, Colombia, Costa Rica, , French Guiana, Guyana, Panama, Suriname, Venezuela",
+   "from_date": "2022-09-21",
+   "to_date": "2026-12-06",
+   "severity": "Medium impact for agricultural drought in 1683760 km2",
+   "url": "https://www.gdacs.org/report.aspx?eventid=1023877&episodeid=15&eventtype=DR"
+  }
+ ],
+ "usgs": []
+}
