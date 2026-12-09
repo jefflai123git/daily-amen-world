@@ -1,10 +1,299 @@
 {
-  "version": 1,
-  "updated": null,
-  "credits": [
-    {"source": "GDELT", "text": "Event selection: The GDELT Project", "url": "https://www.gdeltproject.org/"},
-    {"source": "GDACS", "text": "Global Disaster Alert and Coordination System, GDACS", "url": "https://www.gdacs.org/"},
-    {"source": "USGS", "text": "U.S. Geological Survey", "url": "https://earthquake.usgs.gov/"}
-  ],
-  "items": []
+ "version": 1,
+ "updated": "2026-12-09T13:00:00+08:00",
+ "credits": [
+  {
+   "source": "GDELT",
+   "text": "Event selection: The GDELT Project",
+   "url": "https://www.gdeltproject.org/"
+  },
+  {
+   "source": "GDACS",
+   "text": "Global Disaster Alert and Coordination System, GDACS",
+   "url": "https://www.gdacs.org/"
+  },
+  {
+   "source": "USGS",
+   "text": "U.S. Geological Survey",
+   "url": "https://earthquake.usgs.gov/"
+  },
+  {
+   "source": "Wikipedia",
+   "text": "Wikipedia (CC BY-SA 4.0)",
+   "url": "https://en.wikipedia.org/wiki/Portal:Current_events"
+  },
+  {
+   "source": "Morning Star News",
+   "text": "Morning Star News",
+   "url": "https://morningstarnews.org/"
+  }
+ ],
+ "items": [
+  {
+   "id": "w-20261209-01",
+   "date": "2026-12-09",
+   "tag": "crisis",
+   "who": "others",
+   "kind": "req",
+   "title": {
+    "en": "Riots in Western New Guinea",
+    "zh": "西新几内亚骚乱",
+    "zht": "西新幾內亞騷亂",
+    "es": "Disturbios en Nueva Guinea Occidental",
+    "pt": "Tumultos na Nova Guiné Ocidental",
+    "ko": "서뉴기니 폭동",
+    "fr": "Émeutes en Nouvelle-Guinée occidentale",
+    "fil": "Kaguluhan sa Kanlurang New Guinea",
+    "de": "Unruhen in Westneuguinea",
+    "pl": "Zamieszki w Nowej Gwinei Zachodniej",
+    "it": "Disordini in Nuova Guinea Occidentale",
+    "ro": "Revolte în Noua Guinee de Vest"
+   },
+   "text": {
+    "en": "Lord, comfort the families of the 62 people killed in the riots, stop the violence, and bring justice and peace to Papua.",
+    "zh": "主啊，求你安慰在骚乱中丧生的62人的家属，止息暴力，将公义与平安带给巴布亚。",
+    "zht": "主啊，求你安慰在騷亂中喪生的62人的家屬，止息暴力，將公義與平安帶給巴布亞。",
+    "es": "Señor, consuela a las familias de las 62 personas que murieron en los disturbios, detén la violencia y trae justicia y paz a Papúa.",
+    "pt": "Senhor, consola as famílias das 62 pessoas mortas nos tumultos, faz cessar a violência e traz justiça e paz a Papua.",
+    "ko": "주님, 폭동으로 목숨을 잃은 62명의 가족을 위로해 주시고, 폭력을 멈추시며, 파푸아에 정의와 평화를 주세요.",
+    "fr": "Seigneur, console les familles des 62 personnes tuées dans les émeutes, arrête la violence et donne justice et paix à la Papouasie.",
+    "fil": "Panginoon, aliwin Mo ang mga pamilya ng 62 taong nasawi sa kaguluhan, patigilin Mo ang karahasan, at dalhin Mo ang katarungan at kapayapaan sa Papua.",
+    "de": "Herr, tröste die Familien der 62 Menschen, die bei den Unruhen getötet wurden, beende die Gewalt und schenke Papua Gerechtigkeit und Frieden.",
+    "pl": "Panie, pociesz rodziny 62 osób zabitych w zamieszkach, powstrzymaj przemoc i daj Papui sprawiedliwość i pokój.",
+    "it": "Signore, consola le famiglie delle 62 persone uccise nei disordini, ferma la violenza e porta giustizia e pace in Papua.",
+    "ro": "Doamne, mângâie familiile celor 62 de oameni uciși în revolte, oprește violența și adu dreptate și pace în Papua."
+   },
+   "source": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/2026_Papua_riots",
+   "credit": "Wikipedia (CC BY-SA 4.0)"
+  },
+  {
+   "id": "w-20261209-02",
+   "date": "2026-12-09",
+   "tag": "crisis",
+   "who": "others",
+   "kind": "req",
+   "title": {
+    "en": "Attacks in Plateau State, Nigeria",
+    "zh": "尼日利亚高原州遭袭",
+    "zht": "奈及利亞高原州遇襲",
+    "es": "Ataques en el estado de Plateau, Nigeria",
+    "pt": "Ataques no estado de Plateau, Nigéria",
+    "ko": "나이지리아 플래토주 공격",
+    "fr": "Attaques dans l’État du Plateau, au Nigeria",
+    "fil": "Mga pag-atake sa Plateau State, Nigeria",
+    "de": "Angriffe im Bundesstaat Plateau, Nigeria",
+    "pl": "Ataki w stanie Plateau w Nigerii",
+    "it": "Attacchi nello Stato di Plateau, Nigeria",
+    "ro": "Atacuri în statul Plateau, Nigeria"
+   },
+   "text": {
+    "en": "Father, be near the families mourning loved ones after deadly attacks in Plateau State, shelter the thousands who lost their homes, and stop the killing.",
+    "zh": "天父，求你亲近在高原州致命袭击后为亲人哀伤的家庭，庇护数千名失去家园的人，并止住杀戮。",
+    "zht": "天父，求你親近在高原州致命襲擊後為親人哀傷的家庭，庇護數千名失去家園的人，並止住殺戮。",
+    "es": "Padre, acompaña a las familias que lloran a sus seres queridos tras los ataques mortales en Plateau, da refugio a los miles que perdieron su hogar y detén las matanzas.",
+    "pt": "Pai, fica perto das famílias que choram seus queridos após os ataques mortais em Plateau, abriga os milhares que perderam suas casas e faz cessar as mortes.",
+    "ko": "아버지, 플래토주의 끔찍한 공격으로 사랑하는 이를 잃고 슬퍼하는 가족들 곁에 계셔 주세요. 집을 잃은 수천 명을 보호해 주시고 살육을 멈춰 주세요.",
+    "fr": "Père, sois près des familles qui pleurent leurs proches après les attaques meurtrières dans l’État du Plateau, abrite les milliers de personnes qui ont perdu leur maison et arrête les tueries.",
+    "fil": "Ama, samahan Mo ang mga pamilyang nagdadalamhati matapos ang mga madugong pag-atake sa Plateau State, kanlungin Mo ang libu-libong nawalan ng tahanan, at patigilin Mo ang pagpatay.",
+    "de": "Vater, sei den Familien nahe, die nach tödlichen Angriffen in Plateau um ihre Angehörigen trauern, gib den Tausenden Obdach, die ihr Zuhause verloren haben, und beende das Töten.",
+    "pl": "Ojcze, bądź blisko rodzin opłakujących bliskich po śmiertelnych atakach w stanie Plateau, daj schronienie tysiącom, którzy stracili domy, i powstrzymaj zabijanie.",
+    "it": "Padre, sii vicino alle famiglie che piangono i loro cari dopo gli attacchi mortali nello Stato di Plateau, dai riparo alle migliaia di persone rimaste senza casa e ferma le uccisioni.",
+    "ro": "Tată, fii aproape de familiile care își plâng cei dragi după atacurile ucigașe din Plateau, adăpostește-i pe miile de oameni rămași fără case și oprește uciderile."
+   },
+   "source": "GDELT",
+   "url": null,
+   "credit": "The GDELT Project"
+  },
+  {
+   "id": "w-20261209-03",
+   "date": "2026-12-09",
+   "tag": "persecution",
+   "who": "others",
+   "kind": "req",
+   "title": {
+    "en": "A new believer in Somalia",
+    "zh": "索马里的一位初信者",
+    "zht": "索馬利亞的一位初信者",
+    "es": "Un nuevo creyente en Somalia",
+    "pt": "Um novo cristão na Somália",
+    "ko": "소말리아의 새 신자",
+    "fr": "Un nouveau croyant en Somalie",
+    "fil": "Isang bagong mananampalataya sa Somalia",
+    "de": "Ein neuer Christ in Somalia",
+    "pl": "Nowy wierzący w Somalii",
+    "it": "Un nuovo credente in Somalia",
+    "ro": "Un nou credincios în Somalia"
+   },
+   "text": {
+    "en": "Lord Jesus, hold close the new Christian in Somalia who lost his wife, children and home for following you, and give him brothers and sisters to stand with him.",
+    "zh": "主耶稣，求你紧紧抱住索马里那位因跟随你而失去妻儿和家园的初信者，赐他弟兄姊妹与他同行。",
+    "zht": "主耶穌，求你緊緊抱住索馬利亞那位因跟隨你而失去妻兒和家園的初信者，賜他弟兄姊妹與他同行。",
+    "es": "Señor Jesús, abraza al nuevo cristiano en Somalia que perdió a su esposa, a sus hijos y su hogar por seguirte, y dale hermanos y hermanas que lo acompañen.",
+    "pt": "Senhor Jesus, abraça o novo cristão na Somália que perdeu a esposa, os filhos e a casa por te seguir, e dá-lhe irmãos e irmãs que estejam ao seu lado.",
+    "ko": "주 예수님, 주님을 따른다는 이유로 아내와 자녀와 집을 잃은 소말리아의 새 신자를 꼭 붙들어 주시고, 함께할 형제자매를 보내 주세요.",
+    "fr": "Seigneur Jésus, garde tout près de toi le nouveau chrétien de Somalie qui a perdu sa femme, ses enfants et sa maison parce qu’il te suit, et donne-lui des frères et sœurs pour l’entourer.",
+    "fil": "Panginoong Hesus, yakapin Mo ang bagong Kristiyano sa Somalia na nawalan ng asawa, mga anak at tahanan dahil sa pagsunod sa Iyo, at bigyan Mo siya ng mga kapatid na sasamahan siya.",
+    "de": "Herr Jesus, halte den neuen Christen in Somalia fest, der seine Frau, seine Kinder und sein Zuhause verloren hat, weil er dir folgt, und schenke ihm Geschwister, die zu ihm stehen.",
+    "pl": "Panie Jezu, przytul nowego chrześcijanina w Somalii, który za pójście za Tobą stracił żonę, dzieci i dom, i daj mu braci i siostry, którzy przy nim staną.",
+    "it": "Signore Gesù, tieni stretto a te il nuovo cristiano in Somalia che ha perso moglie, figli e casa per averti seguito, e dagli fratelli e sorelle che gli stiano accanto.",
+    "ro": "Doamne Isuse, ține-l aproape pe noul creștin din Somalia care și-a pierdut soția, copiii și casa pentru că te urmează, și dă-i frați și surori care să-i stea alături."
+   },
+   "source": "Morning Star News",
+   "url": "https://morningstarnews.org/2026/12/new-christian-in-somalia-loses-family-home/",
+   "credit": "Morning Star News"
+  },
+  {
+   "id": "w-20261209-04",
+   "date": "2026-12-09",
+   "tag": "persecution",
+   "who": "others",
+   "kind": "req",
+   "title": {
+    "en": "A Christian mother threatened in Uganda",
+    "zh": "在乌干达受威胁的基督徒母亲",
+    "zht": "在烏干達受威脅的基督徒母親",
+    "es": "Una madre cristiana amenazada en Uganda",
+    "pt": "Uma mãe cristã ameaçada em Uganda",
+    "ko": "우간다에서 위협받는 그리스도인 어머니",
+    "fr": "Une mère chrétienne menacée en Ouganda",
+    "fil": "Isang Kristiyanong ina na binabantaan sa Uganda",
+    "de": "Eine bedrohte christliche Mutter in Uganda",
+    "pl": "Chrześcijańska matka zagrożona w Ugandzie",
+    "it": "Una madre cristiana minacciata in Uganda",
+    "ro": "O mamă creștină amenințată în Uganda"
+   },
+   "text": {
+    "en": "God our refuge, protect the Sudanese Christian mother who was attacked in Uganda, heal her body and her fear, and keep her family safe.",
+    "zh": "神是我们的避难所，求你保护在乌干达遭袭击的苏丹基督徒母亲，医治她的身体和恐惧，保守她一家平安。",
+    "zht": "神是我們的避難所，求你保護在烏干達遭襲擊的蘇丹基督徒母親，醫治她的身體和恐懼，保守她一家平安。",
+    "es": "Dios, refugio nuestro, protege a la madre cristiana sudanesa que fue atacada en Uganda, sana su cuerpo y su miedo, y guarda a su familia.",
+    "pt": "Deus, nosso refúgio, protege a mãe cristã sudanesa que foi atacada em Uganda, cura seu corpo e seu medo e guarda sua família.",
+    "ko": "우리의 피난처이신 하나님, 우간다에서 공격당한 수단 출신 그리스도인 어머니를 지켜 주시고, 몸과 두려움을 치유하시며, 가족을 안전하게 지켜 주세요.",
+    "fr": "Dieu notre refuge, protège la mère chrétienne soudanaise attaquée en Ouganda, guéris son corps et sa peur, et garde sa famille en sécurité.",
+    "fil": "Diyos na aming kanlungan, ingatan Mo ang Kristiyanong ina mula Sudan na inatake sa Uganda, pagalingin Mo ang kanyang katawan at takot, at panatilihin Mong ligtas ang kanyang pamilya.",
+    "de": "Gott, unsere Zuflucht, beschütze die sudanesische christliche Mutter, die in Uganda angegriffen wurde, heile ihren Körper und ihre Angst und bewahre ihre Familie.",
+    "pl": "Boże, nasza ucieczko, chroń sudańską chrześcijańską matkę zaatakowaną w Ugandzie, ulecz jej ciało i lęk i strzeż jej rodziny.",
+    "it": "Dio, nostro rifugio, proteggi la madre cristiana sudanese aggredita in Uganda, guarisci il suo corpo e la sua paura e custodisci la sua famiglia.",
+    "ro": "Dumnezeule, adăpostul nostru, ocrotește-o pe mama creștină sudaneză atacată în Uganda, vindecă-i trupul și frica și păzește-i familia."
+   },
+   "source": "Morning Star News",
+   "url": "https://morningstarnews.org/2026/12/sudanese-christian-mother-in-uganda-attacked-threatened/",
+   "credit": "Morning Star News"
+  },
+  {
+   "id": "w-20261209-05",
+   "date": "2026-12-09",
+   "tag": "grief",
+   "who": "others",
+   "kind": "req",
+   "title": {
+    "en": "Boat accident in Bihar, India",
+    "zh": "印度比哈尔邦翻船事故",
+    "zht": "印度比哈爾邦翻船事故",
+    "es": "Naufragio en Bihar, India",
+    "pt": "Naufrágio em Bihar, Índia",
+    "ko": "인도 비하르주 보트 사고",
+    "fr": "Naufrage au Bihar, en Inde",
+    "fil": "Paglubog ng bangka sa Bihar, India",
+    "de": "Bootsunglück in Bihar, Indien",
+    "pl": "Wypadek łodzi w Biharze w Indiach",
+    "it": "Naufragio in Bihar, India",
+    "ro": "Naufragiu în Bihar, India"
+   },
+   "text": {
+    "en": "Merciful God, comfort the families in Bihar who lost nine loved ones, five of them children, when their boat overturned.",
+    "zh": "慈悲的神，求你安慰比哈尔邦失去九位亲人的家庭，其中五位是孩子，他们的船翻覆了。",
+    "zht": "慈悲的神，求你安慰比哈爾邦失去九位親人的家庭，其中五位是孩子，他們的船翻覆了。",
+    "es": "Dios misericordioso, consuela a las familias de Bihar que perdieron a nueve seres queridos, cinco de ellos niños, cuando su barca volcó.",
+    "pt": "Deus misericordioso, consola as famílias de Bihar que perderam nove pessoas queridas, cinco delas crianças, quando o barco virou.",
+    "ko": "자비로우신 하나님, 배가 뒤집혀 다섯 아이를 포함해 사랑하는 아홉 명을 잃은 비하르의 가족들을 위로해 주세요.",
+    "fr": "Dieu de miséricorde, console les familles du Bihar qui ont perdu neuf proches, dont cinq enfants, quand leur bateau s’est renversé.",
+    "fil": "Mahabaging Diyos, aliwin Mo ang mga pamilya sa Bihar na nawalan ng siyam na mahal sa buhay, lima rito ay mga bata, nang tumaob ang kanilang bangka.",
+    "de": "Barmherziger Gott, tröste die Familien in Bihar, die neun Angehörige verloren haben, darunter fünf Kinder, als ihr Boot kenterte.",
+    "pl": "Miłosierny Boże, pociesz rodziny w Biharze, które straciły dziewięcioro bliskich, w tym pięcioro dzieci, gdy wywróciła się ich łódź.",
+    "it": "Dio misericordioso, consola le famiglie del Bihar che hanno perso nove persone care, tra cui cinque bambini, quando la loro barca si è rovesciata.",
+    "ro": "Dumnezeule îndurător, mângâie familiile din Bihar care și-au pierdut nouă oameni dragi, dintre care cinci copii, când barca lor s-a răsturnat."
+   },
+   "source": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_8",
+   "credit": "Wikipedia (CC BY-SA 4.0)"
+  },
+  {
+   "id": "w-20261209-06",
+   "date": "2026-12-09",
+   "tag": "crisis",
+   "who": "others",
+   "kind": "req",
+   "title": {
+    "en": "Pakistan and Afghanistan",
+    "zh": "巴基斯坦与阿富汗",
+    "zht": "巴基斯坦與阿富汗",
+    "es": "Pakistán y Afganistán",
+    "pt": "Paquistão e Afeganistão",
+    "ko": "파키스탄과 아프가니스탄",
+    "fr": "Le Pakistan et l’Afghanistan",
+    "fil": "Pakistan at Afghanistan",
+    "de": "Pakistan und Afghanistan",
+    "pl": "Pakistan i Afganistan",
+    "it": "Pakistan e Afghanistan",
+    "ro": "Pakistan și Afganistan"
+   },
+   "text": {
+    "en": "Prince of Peace, after the deadly attack on a mine in Balochistan and the airstrikes that followed, calm the anger between Pakistan and Afghanistan and protect ordinary families.",
+    "zh": "和平的君王，在俾路支省矿场的致命袭击和随后的空袭之后，求你平息巴基斯坦与阿富汗之间的怒气，保护普通家庭。",
+    "zht": "和平的君王，在俾路支省礦場的致命襲擊和隨後的空襲之後，求你平息巴基斯坦與阿富汗之間的怒氣，保護普通家庭。",
+    "es": "Príncipe de Paz, tras el ataque mortal contra una mina en Baluchistán y los bombardeos que siguieron, calma la ira entre Pakistán y Afganistán y protege a las familias.",
+    "pt": "Príncipe da Paz, depois do ataque mortal a uma mina no Baluchistão e dos bombardeios que se seguiram, acalma a ira entre o Paquistão e o Afeganistão e protege as famílias.",
+    "ko": "평화의 왕이신 주님, 발루치스탄 광산에 대한 끔찍한 공격과 뒤이은 공습 이후 파키스탄과 아프가니스탄 사이의 분노를 가라앉혀 주시고 평범한 가정들을 지켜 주세요.",
+    "fr": "Prince de la paix, après l’attaque meurtrière contre une mine au Baloutchistan et les frappes aériennes qui ont suivi, apaise la colère entre le Pakistan et l’Afghanistan et protège les familles.",
+    "fil": "Prinsipe ng Kapayapaan, matapos ang madugong pag-atake sa isang minahan sa Balochistan at ang mga airstrike na sumunod, payapain Mo ang galit sa pagitan ng Pakistan at Afghanistan at ingatan ang mga karaniwang pamilya.",
+    "de": "Friedefürst, nach dem tödlichen Angriff auf ein Bergwerk in Belutschistan und den folgenden Luftangriffen besänftige den Zorn zwischen Pakistan und Afghanistan und beschütze die Familien.",
+    "pl": "Książę Pokoju, po śmiercionośnym ataku na kopalnię w Beludżystanie i nalotach, które nastąpiły, uśmierz gniew między Pakistanem a Afganistanem i chroń zwykłe rodziny.",
+    "it": "Principe della pace, dopo l’attacco mortale a una miniera nel Belucistan e i raid aerei che sono seguiti, placa la rabbia tra Pakistan e Afghanistan e proteggi le famiglie.",
+    "ro": "Domn al păcii, după atacul ucigaș asupra unei mine din Balucistan și bombardamentele care au urmat, potolește mânia dintre Pakistan și Afganistan și ocrotește familiile."
+   },
+   "source": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/2026_Afghanistan%E2%80%93Pakistan_war",
+   "credit": "Wikipedia (CC BY-SA 4.0)"
+  },
+  {
+   "id": "w-20261209-07",
+   "date": "2026-12-09",
+   "tag": "disaster",
+   "who": "others",
+   "kind": "req",
+   "title": {
+    "en": "Drought in northern South America",
+    "zh": "南美洲北部干旱",
+    "zht": "南美洲北部乾旱",
+    "es": "Sequía en el norte de Sudamérica",
+    "pt": "Seca no norte da América do Sul",
+    "ko": "남아메리카 북부 가뭄",
+    "fr": "Sécheresse dans le nord de l’Amérique du Sud",
+    "fil": "Tagtuyot sa hilagang Timog Amerika",
+    "de": "Dürre im Norden Südamerikas",
+    "pl": "Susza na północy Ameryki Południowej",
+    "it": "Siccità nel nord del Sud America",
+    "ro": "Secetă în nordul Americii de Sud"
+   },
+   "text": {
+    "en": "Lord of the harvest, send rain to the farmers of northern South America whose crops are failing in a long drought, and provide for families who are going hungry.",
+    "zh": "掌管庄稼的主，求你降雨给南美洲北部因长期干旱而歉收的农民，供应正在挨饿的家庭。",
+    "zht": "掌管莊稼的主，求你降雨給南美洲北部因長期乾旱而歉收的農民，供應正在挨餓的家庭。",
+    "es": "Señor de la cosecha, envía lluvia a los agricultores del norte de Sudamérica cuyas cosechas se pierden por una larga sequía, y provee para las familias que pasan hambre.",
+    "pt": "Senhor da colheita, envia chuva aos agricultores do norte da América do Sul cujas lavouras se perdem numa longa seca, e supre as famílias que passam fome.",
+    "ko": "추수의 주님, 오랜 가뭄으로 농작물을 잃어 가는 남아메리카 북부의 농부들에게 비를 내려 주시고 굶주리는 가정들을 채워 주세요.",
+    "fr": "Seigneur de la moisson, envoie la pluie aux agriculteurs du nord de l’Amérique du Sud dont les récoltes échouent à cause d’une longue sécheresse, et pourvois aux familles qui ont faim.",
+    "fil": "Panginoon ng ani, padalhan Mo ng ulan ang mga magsasaka sa hilagang Timog Amerika na nasisira ang pananim dahil sa mahabang tagtuyot, at tustusan Mo ang mga pamilyang nagugutom.",
+    "de": "Herr der Ernte, schick Regen zu den Bauern im Norden Südamerikas, deren Ernten in einer langen Dürre verdorren, und versorge die Familien, die Hunger leiden.",
+    "pl": "Panie żniwa, ześlij deszcz rolnikom na północy Ameryki Południowej, których plony giną w długiej suszy, i zaopatrz głodujące rodziny.",
+    "it": "Signore della messe, manda la pioggia agli agricoltori del nord del Sud America i cui raccolti si perdono per una lunga siccità, e provvedi alle famiglie che soffrono la fame.",
+    "ro": "Doamne al secerișului, trimite ploaie fermierilor din nordul Americii de Sud ale căror recolte se pierd într-o secetă lungă și poartă de grijă familiilor care flămânzesc."
+   },
+   "source": "GDACS",
+   "url": "https://www.gdacs.org/report.aspx?eventid=1023877&episodeid=15&eventtype=DR",
+   "credit": "Global Disaster Alert and Coordination System, GDACS"
+  }
+ ]
 }

@@ -5,10 +5,10 @@ Collects today's important world events from five open sources every morning, so
 ## How it works
 
 1. **05:00 Malaysia time:** a GitHub Action runs `collect.py`. It saves raw candidates to `data/candidates/YYYY-MM-DD.json` and `latest.json`, and keeps 14 days.
-2. **About 06:00 (not set up yet):** a daily Claude task reads `latest.json`, picks 5 to 8 events, writes prayer lines in 12 languages in our own words, and updates `docs/world.json`.
+2. **06:30 Malaysia time:** a daily Claude task reads `latest.json`, picks 5 to 8 events, writes prayer lines in 12 languages in our own words, updates `docs/world.json`, and copies it into the Daily Amen prototype. See [DAILY-TASK.md](DAILY-TASK.md).
 3. **GitHub Pages** serves `docs/`. The app downloads `world.json` once a day.
 
-Until the Claude task is added, `docs/world.json` has an empty `items` list.
+The first list was written on 9 Dec 2026.
 
 ## Sources (all free to use; terms checked 8–9 Dec 2026)
 

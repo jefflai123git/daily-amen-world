@@ -1,0 +1,94 @@
+# Daily Claude task: write today's world prayers
+
+Runs every morning at 06:30 Malaysia time (UTC+8) as a scheduled task in the Claude desktop app on the owner's Mac, after the collector Action (05:00) has saved `data/candidates/latest.json`. If the Mac is off or the app is closed at 06:30, it runs the next time the app opens.
+
+The task prompt is below. The copy the app actually runs is in `~/.claude/scheduled-tasks/daily-world-prayers/SKILL.md`; keep the two in step.
+
+---
+
+You are writing today's "Pray for the world" list for the Daily Amen prayer app.
+
+## 1. Get the repo
+
+Run in a shell:
+
+```bash
+export PATH="$HOME/.local/bin:$PATH"
+R="$HOME/Documents/Daily Amen/.world-repo"
+if [ -d "$R/.git" ]; then git -C "$R" pull --ff-only -q; else gh repo clone jefflai123git/daily-amen-world "$R" -- -q; fi
+TZ=Asia/Kuala_Lumpur date +%F
+```
+
+`gh` is already signed in as jefflai123git. Never print or store a token.
+
+## 2. Check the inputs
+
+- Today = the Malaysia date printed above.
+- Read `data/candidates/latest.json`. If its `date` is not today, the collector has not run: stop, change nothing, and report that.
+- Read `docs/world.json`. If it already has items dated today, skip to step 5 (the list is written; only the app copy may need updating).
+
+## 3. Choose 5 to 8 items
+
+From the candidates (GDELT countries, GDACS alerts, USGS quakes, Wikipedia `in_the_news` and `current_events`, Morning Star News reports), choose the 5 to 8 world needs most worth praying for today.
+
+- Prefer events with human suffering or need: deadly conflict and attacks, disasters, displacement, hunger, disease outbreaks, persecution of Christians, grief after deadly accidents.
+- Wikipedia `in_the_news` marks the biggest stories. GDELT `num_sources` shows how widely an event is reported.
+- Include Morning Star News reports from the last 3 days when there are any (tag `persecution`), at most 2.
+- Skip celebrity deaths, elections and government formation, sport, business and crime stories unless there is clear wide human need.
+- Skip any event already in `docs/world.json` in the last 14 days, unless something major is new (then say what is new).
+- Mix places and topics; don't let one country take more than 2 items.
+- Tags (exactly one each): disaster, crisis, persecution, unreached, mission, leaders, justice, grief.
+
+## 4. Write the items
+
+For each item write a short `title` (2 to 6 words, a place and what happened) and a `text` that is ONE prayer sentence of 20 to 35 words, addressed to God, in our own words.
+
+- Never copy or closely paraphrase headlines, summaries or article text, including Wikipedia's wording.
+- Use only facts the sources state. Use a number only if a source gives it. For Morning Star News, never add names or places the report leaves out.
+- Pray for people; never blame a religion, ethnic group or nation. No political sides, no health or safety advice.
+- Write both fields in all 12 languages: en, zh (Simplified), zht (Traditional), es, pt (Brazilian), ko, fr, fil, de, pl, it, ro. Natural, warm prayer language in each, not word-for-word.
+
+Each item:
+
+```json
+{"id":"w-YYYYMMDD-NN","date":"YYYY-MM-DD","tag":"crisis","who":"others","kind":"req",
+ "title":{"en":"…","zh":"…","zht":"…","es":"…","pt":"…","ko":"…","fr":"…","fil":"…","de":"…","pl":"…","it":"…","ro":"…"},
+ "text":{ same 12 keys },
+ "source":"Wikipedia|Morning Star News|GDACS|USGS|GDELT",
+ "url":"link to the source page, or null for GDELT",
+ "credit":"Wikipedia (CC BY-SA 4.0) | Morning Star News | Global Disaster Alert and Coordination System, GDACS | U.S. Geological Survey | The GDELT Project"}
+```
+
+URLs: Wikipedia = the linked article (`https://en.wikipedia.org/wiki/<Title_with_underscores>`) or the day's Current events page; Morning Star News, GDACS and USGS = their own `url` from the candidates; GDELT = `null` (never link to GDELT's sample news URLs).
+
+Then rewrite `docs/world.json`:
+
+- `version`: 1. `updated`: now, ISO 8601 with `+08:00`.
+- `credits`: keep the five entries (GDELT, GDACS, USGS, Wikipedia, Morning Star News).
+- `items`: today's items first, then earlier items from the last 14 days; drop anything older.
+
+Check it with Python: it parses as JSON, every item has all 12 languages in `title` and `text`, ids are unique, today has 5 to 8 items. Fix and recheck until it passes.
+
+Commit and push only `docs/world.json`:
+
+```bash
+cd "$R"
+git add docs/world.json
+git -c user.name=jefflai123git -c user.email=jefflai123git@users.noreply.github.com commit -q -m "World prayers for YYYY-MM-DD
+
+Co-Authored-By: Claude <noreply@anthropic.com>"
+git push -q origin main
+```
+
+## 5. Update the app's copy
+
+The app page is a claude.ai artifact, which can't download from GitHub, so it reads its own copy of `world.json`.
+
+1. Call `get_artifact` (claude-artifacts) with slug `48bcb671-0d05-4047-bd41-8d29fc5cb14f`. Note `version` and `read`.
+2. Call `list_files` for that slug.
+3. Call `publish_files` with that slug, `base_version` = the version, `shared_live` = the `read` value, `artifact_title` = "Daily Amen", and only `files: [{"as": "world.json", "path": "<R>/docs/world.json"}]` (default patch mode, so the page itself is kept). Change nothing else.
+4. If the publish is refused for a version conflict, read the artifact again and retry once.
+
+## 6. Report
+
+Reply with today's date, the English titles with their tags, the commit SHA, and whether the app copy was updated. If anything failed, say exactly which step and why.
