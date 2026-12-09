@@ -25,7 +25,7 @@ Rules for the published list:
 - GDACS and USGS items may link to their own event pages.
 - No logos. No health or safety advice.
 
-Sources waiting for permission (Joshua Project, SEND International, Open Doors, ReliefWeb, BBC, IFRC GO, WHO) will be added only after they agree.
+Sources waiting for permission (Joshua Project, SEND International, Open Doors, BBC, IFRC GO, WHO) will be added only after they agree. ReliefWeb declined (9 Dec 2026).
 
 ## `docs/world.json`
 
