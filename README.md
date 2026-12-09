@@ -1,6 +1,6 @@
 # Daily Amen · World prayer feed
 
-Collects today's important world events from three open sources every morning, so the Daily Amen app can show a "Pray for the world" list.
+Collects today's important world events from five open sources every morning, so the Daily Amen app can show a "Pray for the world" list.
 
 ## How it works
 
@@ -10,19 +10,24 @@ Collects today's important world events from three open sources every morning, s
 
 Until the Claude task is added, `docs/world.json` has an empty `items` list.
 
-## Sources (all free to use; terms checked 8 Dec 2026)
+## Sources (all free to use; terms checked 8–9 Dec 2026)
 
 | Source | What we take | Terms |
 |---|---|---|
 | [GDELT](https://www.gdeltproject.org/) raw event files | Last 24 h of events. Conflict, protest and disaster events are grouped by country and ranked by how many news sources report them. | Free for any use, including commercial. Any use must cite the GDELT Project with a link to gdeltproject.org. |
 | [GDACS](https://www.gdacs.org/) | Orange and Red disaster alerts, last 7 days | Free. Acknowledge "Global Disaster Alert and Coordination System, GDACS". Not to be presented as official alerts. |
 | [USGS](https://earthquake.usgs.gov/) | Quakes with an orange or red alert, M6.5+, or "significant" quakes of M5.5+, last 24 h | US public domain. Credit "U.S. Geological Survey". |
+| [Wikipedia](https://en.wikipedia.org/wiki/Portal:Current_events) Current events and In the news | Current events items for yesterday and today, in sections such as conflicts, disasters, health, crime, politics and religion (sport, arts and science skipped). The In the news box marks the biggest stories; they stay up for several days. | CC BY-SA 4.0, commercial use allowed. Credit Wikipedia with a link to the article. |
+| [Morning Star News](https://morningstarnews.org/) | Reports on persecuted Christians, last 7 days | "Articles/photos may be reprinted with credit to Morning Star News." Credit Morning Star News with a link. |
 
 Rules for the published list:
 
 - Write every prayer line in our own words. Never copy headlines, summaries or article text.
 - GDELT items have **no link**. The app shows one GDELT credit with a link to gdeltproject.org.
 - GDACS and USGS items may link to their own event pages.
+- Wikipedia items link to the Wikipedia article. Never copy Wikipedia's wording, so the share-alike rule doesn't apply to our lines.
+- Morning Star News items credit Morning Star News and link to the report. Never add names or places the report leaves out.
+- Skip a story already used in the last 14 days, since In the news stories stay up for several days.
 - No logos. No health or safety advice.
 
 Sources waiting for permission (Joshua Project, SEND International, Open Doors, BBC, IFRC GO, WHO) will be added only after they agree. ReliefWeb declined (9 Dec 2026).
