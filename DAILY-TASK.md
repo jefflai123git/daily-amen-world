@@ -6,7 +6,7 @@ The task prompt is below. The copy the app actually runs is in `~/.claude/schedu
 
 ---
 
-You are writing today's "Pray for the world" list for the Daily Amen prayer app.
+You are writing today's "Pray for the world" list for the AmenGrow prayer app.
 
 ## 1. Get the repo
 
@@ -86,7 +86,7 @@ The app page is a claude.ai artifact, which can't download from GitHub, so it re
 
 1. Call `get_artifact` (claude-artifacts) with slug `48bcb671-0d05-4047-bd41-8d29fc5cb14f`. Note `version` and `read`.
 2. Call `list_files` for that slug.
-3. Call `publish_files` with that slug, `base_version` = the version, `shared_live` = the `read` value, `artifact_title` = "Daily Amen", and only `files: [{"as": "world.json", "path": "<R>/docs/world.json"}]` (default patch mode, so the page itself is kept). Change nothing else.
+3. Call `publish_files` with that slug, `base_version` = the version, `shared_live` = the `read` value, `artifact_title` = "AmenGrow", and only `files: [{"as": "world.json", "path": "<R>/docs/world.json"}]` (default patch mode, so the page itself is kept). Change nothing else.
 4. If the publish is refused for a version conflict, read the artifact again and retry once.
 
 ## 6. Report

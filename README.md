@@ -1,11 +1,11 @@
-# Daily Amen · World prayer feed
+# AmenGrow · World prayer feed
 
-Collects today's important world events from five open sources every morning, so the Daily Amen app can show a "Pray for the world" list.
+Collects today's important world events from five open sources every morning, so the AmenGrow app can show a "Pray for the world" list.
 
 ## How it works
 
 1. **05:00 Malaysia time:** a GitHub Action runs `collect.py`. It saves raw candidates to `data/candidates/YYYY-MM-DD.json` and `latest.json`, and keeps 14 days.
-2. **06:30 Malaysia time:** a daily Claude task reads `latest.json`, picks 5 to 8 events, writes prayer lines in 12 languages in our own words, updates `docs/world.json`, and copies it into the Daily Amen prototype. See [DAILY-TASK.md](DAILY-TASK.md).
+2. **06:30 Malaysia time:** a daily Claude task reads `latest.json`, picks 5 to 8 events, writes prayer lines in 12 languages in our own words, updates `docs/world.json`, and copies it into the AmenGrow prototype. See [DAILY-TASK.md](DAILY-TASK.md).
 3. **GitHub Pages** serves `docs/`. The app downloads `world.json` once a day.
 
 The first list was written on 9 Dec 2026.

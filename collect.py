@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Daily Amen world feed: collect today's candidate events from five open sources.
+"""AmenGrow world feed: collect today's candidate events from five open sources.
 
 Sources (all free to use; see README for terms):
   1. GDELT raw event files  - which world events are most widely reported (last 24 h)
@@ -36,7 +36,7 @@ from urllib.parse import urlparse
 UA = "Mozilla/5.0 (compatible; daily-amen-world-collector/1.0)"
 HERE = os.path.dirname(os.path.abspath(__file__))
 KEEP_DAYS = 14
-MYT = dt.timezone(dt.timedelta(hours=8))  # Daily Amen's "day" is Malaysia time
+MYT = dt.timezone(dt.timedelta(hours=8))  # AmenGrow's "day" is Malaysia time
 
 # GDELT CAMEO root codes that signal crisis: 14 protest, 18 assault, 19 fight, 20 mass violence
 CRISIS_ROOTS = {"14", "18", "19", "20"}
