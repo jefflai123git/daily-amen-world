@@ -84,9 +84,9 @@ git push -q origin main
 
 The app page is a claude.ai artifact, which can't download from GitHub, so it reads its own copy of `world.json`.
 
-1. Call `get_artifact` (claude-artifacts) with slug `48bcb671-0d05-4047-bd41-8d29fc5cb14f`. Note `version` and `read`.
+1. Call `get_artifact` (claude-artifacts) with slug `48bcb671-0d05-4047-bd41-8d29fc5cb14f`. Note `version`, `read` and `artifact_title` (now "AmenGrow").
 2. Call `list_files` for that slug.
-3. Call `publish_files` with that slug, `base_version` = the version, `shared_live` = the `read` value, `artifact_title` = "AmenGrow", and only `files: [{"as": "world.json", "path": "<R>/docs/world.json"}]` (default patch mode, so the page itself is kept). Change nothing else.
+3. Call `publish_files` with that slug, `base_version` = the version, `shared_live` = the `read` value, `artifact_title` = the title from get_artifact ("AmenGrow"), and only `files: [{"as": "world.json", "path": "<R>/docs/world.json"}]` (default patch mode, so the page itself is kept). Change nothing else.
 4. If the publish is refused for a version conflict, read the artifact again and retry once.
 
 ## 6. Report
