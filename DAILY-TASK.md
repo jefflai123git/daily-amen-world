@@ -27,9 +27,9 @@ TZ=Asia/Kuala_Lumpur date +%F
 - Read `data/candidates/latest.json`. If its `date` is not today, the collector has not run: stop, change nothing, and report that.
 - Read `docs/world.json`. If it already has items dated today, skip to step 5 (the list is written; only the app copy may need updating).
 
-## 3. Choose 5 to 8 items
+## 3. Choose 7 items
 
-From the candidates (GDELT countries, GDACS alerts, USGS quakes, Wikipedia `in_the_news` and `current_events`, Morning Star News reports), choose the 5 to 8 world needs most worth praying for today.
+From the candidates (GDELT countries, GDACS alerts, USGS quakes, Wikipedia `in_the_news` and `current_events`, Morning Star News reports), choose the 7 world needs most worth praying for today. The app shows 7 a day; only if fewer than 7 real needs qualify, write 5 or 6 rather than padding with weak items.
 
 - Prefer events with human suffering or need: deadly conflict and attacks, disasters, displacement, hunger, disease outbreaks, persecution of Christians, grief after deadly accidents.
 - Wikipedia `in_the_news` marks the biggest stories. GDELT `num_sources` shows how widely an event is reported.
@@ -67,7 +67,7 @@ Then rewrite `docs/world.json`:
 - `credits`: keep the five entries (GDELT, GDACS, USGS, Wikipedia, Morning Star News).
 - `items`: today's items first, then earlier items from the last 14 days; drop anything older.
 
-Check it with Python: it parses as JSON, every item has all 12 languages in `title` and `text`, ids are unique, today has 5 to 8 items. Fix and recheck until it passes.
+Check it with Python: it parses as JSON, every item has all 12 languages in `title` and `text`, ids are unique, today has 7 items (5 or 6 only when there were not enough real needs). Fix and recheck until it passes.
 
 Commit and push only `docs/world.json`:
 
