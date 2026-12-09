@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-09T04:40:30Z",
+ "generated_utc": "2026-12-09T05:20:43Z",
  "date": "2026-12-09",
  "note": "Raw candidates. Not prayer items. Write prayer lines in our own words; never copy source text.",
  "credits": {
@@ -11,22 +11,22 @@
  },
  "errors": {},
  "gdelt": {
-  "window_end_utc": "2026-12-09T04:45:00Z",
-  "files_read": 96,
-  "events_read": 116511,
+  "window_end_utc": "2026-12-09T05:30:00Z",
+  "files_read": 94,
+  "events_read": 114502,
   "countries": [
    {
     "fips": "US",
     "country": "United States",
-    "num_sources": 6425,
-    "num_mentions": 26948,
-    "num_events": 6138,
+    "num_sources": 6250,
+    "num_mentions": 26195,
+    "num_events": 5963,
     "cameo_roots": {
-     "19": 2154,
-     "04": 685,
-     "18": 628,
-     "01": 563,
-     "02": 287
+     "19": 2100,
+     "04": 671,
+     "18": 610,
+     "01": 537,
+     "02": 274
     },
     "top_places": [
      "New York, United States",
@@ -36,8 +36,8 @@
      "White House, District of Columbia, United States"
     ],
     "keywords": [
-     "killed",
      "shooting",
+     "killed",
      "trump",
      "attack",
      "county",
@@ -45,38 +45,88 @@
      "murder",
      "subway",
      "death",
-     "woman",
      "school",
      "ukraine",
+     "woman",
      "shot",
      "charged",
      "warns",
-     "crime",
-     "fire",
-     "liang",
      "court",
-     "shutdown"
+     "liang",
+     "crime",
+     "shutdown",
+     "jacky"
     ],
     "sample_urls": [
      "https://dominicanrepublicpost.com/us-shutdown-threat-can-trump-pull-troops-globally-cut-ukraine-aid/",
-     "https://www.newsweek.com/howard-lutnick-nvidia-testimony-china-chip-diversion-megaspeed-12802519",
      "https://www.pilotonline.com/2026/12/08/man-killed-smithfield-hospital-lawsuit/",
      "https://www.sungazette.com/news/top-news/2026/12/remembering-the-pennsylvanians-caught-in-attack-on-pearl-harbor/",
-     "https://www.military.com/marine-veteran-deputy-shot-and-killed-responding-to-texas-rv-park-disturbance"
+     "https://www.military.com/marine-veteran-deputy-shot-and-killed-responding-to-texas-rv-park-disturbance",
+     "https://www.samaa.tv/2087361745-us-govt-shutdown-risk-grows-as-iran-war-funding-dispute-deepens"
+    ]
+   },
+   {
+    "fips": "PK",
+    "country": "Pakistan",
+    "num_sources": 1531,
+    "num_mentions": 6113,
+    "num_events": 1422,
+    "cameo_roots": {
+     "19": 432,
+     "01": 276,
+     "11": 199,
+     "04": 155,
+     "18": 89
+    },
+    "top_places": [
+     "Balochistan, Balochistan, Pakistan",
+     "Reko Diq, Balochistan, Pakistan",
+     "Islamabad, Islamabad, Pakistan",
+     "Pakistan",
+     "Karachi, Sindh, Pakistan"
+    ],
+    "keywords": [
+     "pakistan",
+     "attack",
+     "reko",
+     "afghanistan",
+     "killed",
+     "mine",
+     "strikes",
+     "afghan",
+     "nimroz",
+     "condemns",
+     "terrorists",
+     "three",
+     "strike",
+     "death",
+     "albanese",
+     "india",
+     "airstrikes",
+     "security",
+     "airstrike",
+     "balochistan"
+    ],
+    "sample_urls": [
+     "https://www.manningrivertimes.com.au/story/9405573/albanese-speaks-to-pakistan-pm-after-mine-attack-death/",
+     "https://www.dawn.com/news/2049835/un-security-council-condemns-reko-diq-attack-as-heinous-and-cowardly",
+     "https://www.ecr.co.za/news/news/dirco-to-repatriate-bodies-of-south-africans-killed-in/",
+     "https://www.csmonitor.com/World/Middle-East/2026/1208/iran-war-doha-forum-pessimism",
+     "http://www.bignewsnetwork.com/news/279490663/pakistan-strikes-afghanistan-after-deadly-mine-attack"
     ]
    },
    {
     "fips": "UK",
     "country": "United Kingdom",
-    "num_sources": 1524,
-    "num_mentions": 6308,
-    "num_events": 1263,
+    "num_sources": 1523,
+    "num_mentions": 6296,
+    "num_events": 1262,
     "cameo_roots": {
      "04": 285,
      "19": 259,
      "01": 157,
      "18": 84,
-     "02": 82
+     "02": 81
     },
     "top_places": [
      "United Kingdom",
@@ -116,96 +166,46 @@
     ]
    },
    {
-    "fips": "PK",
-    "country": "Pakistan",
-    "num_sources": 1492,
-    "num_mentions": 5994,
-    "num_events": 1383,
-    "cameo_roots": {
-     "19": 417,
-     "01": 277,
-     "11": 186,
-     "04": 156,
-     "18": 83
-    },
-    "top_places": [
-     "Balochistan, Balochistan, Pakistan",
-     "Reko Diq, Balochistan, Pakistan",
-     "Islamabad, Islamabad, Pakistan",
-     "Pakistan",
-     "Karachi, Sindh, Pakistan"
-    ],
-    "keywords": [
-     "pakistan",
-     "attack",
-     "reko",
-     "killed",
-     "afghanistan",
-     "mine",
-     "strikes",
-     "afghan",
-     "condemns",
-     "nimroz",
-     "terrorists",
-     "three",
-     "strike",
-     "death",
-     "albanese",
-     "airstrikes",
-     "security",
-     "balochistan",
-     "pakistani",
-     "airstrike"
-    ],
-    "sample_urls": [
-     "https://www.manningrivertimes.com.au/story/9405573/albanese-speaks-to-pakistan-pm-after-mine-attack-death/",
-     "https://www.dawn.com/news/2049835/un-security-council-condemns-reko-diq-attack-as-heinous-and-cowardly",
-     "https://www.ecr.co.za/news/news/dirco-to-repatriate-bodies-of-south-africans-killed-in/",
-     "https://www.csmonitor.com/World/Middle-East/2026/1208/iran-war-doha-forum-pessimism",
-     "http://www.bignewsnetwork.com/news/279490663/pakistan-strikes-afghanistan-after-deadly-mine-attack"
-    ]
-   },
-   {
     "fips": "IN",
     "country": "India",
-    "num_sources": 1050,
-    "num_mentions": 4914,
-    "num_events": 1019,
+    "num_sources": 1040,
+    "num_mentions": 4839,
+    "num_events": 1009,
     "cameo_roots": {
-     "19": 242,
-     "04": 154,
-     "01": 120,
-     "14": 89,
-     "11": 79
+     "19": 240,
+     "04": 152,
+     "01": 112,
+     "14": 93,
+     "11": 86
     },
     "top_places": [
      "New Delhi, Delhi, India",
      "India",
      "Mumbai, Maharashtra, India",
      "Delhi, Delhi, India",
-     "Pune, Maharashtra, India"
+     "Kerala, Kerala, India"
     ],
     "keywords": [
      "india",
+     "attack",
      "articleshow",
      "mumbai",
-     "attack",
-     "city",
      "killed",
+     "city",
      "court",
      "pakistan",
      "against",
+     "afghanistan",
      "delhi",
      "three",
-     "leader",
      "indias",
      "church",
-     "afghanistan",
      "reko",
      "case",
+     "leader",
      "karnataka",
      "bombay",
-     "pawar"
+     "tallest"
     ],
     "sample_urls": [
      "https://www.christiandaily.com/news/tallest-leader-of-northeast-indias-church-thomas-menamparampil",
@@ -218,15 +218,15 @@
    {
     "fips": "NI",
     "country": "Nigeria",
-    "num_sources": 1007,
-    "num_mentions": 4193,
-    "num_events": 1000,
+    "num_sources": 1004,
+    "num_mentions": 4176,
+    "num_events": 997,
     "cameo_roots": {
-     "19": 240,
+     "19": 239,
      "01": 135,
      "04": 125,
      "11": 106,
-     "18": 60
+     "18": 59
     },
     "top_places": [
      "Plateau State, Plateau, Nigeria",
@@ -244,8 +244,8 @@
      "attack",
      "tinubu",
      "warns",
-     "killings",
      "police",
+     "killings",
      "christians",
      "must",
      "displaced",
@@ -268,19 +268,19 @@
    {
     "fips": "UP",
     "country": "Ukraine",
-    "num_sources": 822,
-    "num_mentions": 2755,
-    "num_events": 753,
+    "num_sources": 808,
+    "num_mentions": 2695,
+    "num_events": 739,
     "cameo_roots": {
-     "19": 118,
+     "19": 116,
      "04": 94,
-     "11": 70,
-     "01": 66,
-     "03": 65
+     "11": 69,
+     "01": 64,
+     "03": 61
     },
     "top_places": [
-     "Ukraine",
      "Kyiv, Kyyiv, Misto, Ukraine",
+     "Ukraine",
      "Chernihiv, Chernihivs'ka Oblast', Ukraine",
      "Kharkiv, Kharkivs'ka Oblast', Ukraine",
      "Crimea, Krym, Avtonomna Respublika, Ukraine"
@@ -294,8 +294,8 @@
      "troops",
      "nato",
      "threatens",
-     "government",
      "pressure",
+     "government",
      "zelenskyy",
      "attacks",
      "threat",
@@ -304,8 +304,8 @@
      "memo",
      "nation",
      "hegseth",
-     "halt",
-     "pentagon"
+     "pentagon",
+     "halt"
     ],
     "sample_urls": [
      "https://cbn.com/news/world/russia-threatens-nato-nation-un-its-attacks-spill-europe",
@@ -318,15 +318,15 @@
    {
     "fips": "IS",
     "country": "Israel",
-    "num_sources": 791,
-    "num_mentions": 2803,
-    "num_events": 765,
+    "num_sources": 766,
+    "num_mentions": 2706,
+    "num_events": 740,
     "cameo_roots": {
-     "19": 258,
-     "01": 78,
-     "11": 71,
-     "18": 57,
-     "05": 50
+     "19": 255,
+     "01": 74,
+     "11": 63,
+     "18": 56,
+     "05": 46
     },
     "top_places": [
      "Gaza, Israel (general), Israel",
@@ -344,18 +344,18 @@
      "attacks",
      "palestine",
      "settlers",
-     "eisenkot",
      "church",
+     "eisenkot",
      "mideast",
-     "iran",
      "must",
      "ambassador",
-     "netanyahu",
      "accountable",
      "hold",
      "naples",
      "mobilising",
-     "italys"
+     "italys",
+     "catholic",
+     "iran"
     ],
     "sample_urls": [
      "https://www.middleeasteye.net/news/naples-gaza-how-palestine-mobilising-italys-catholic-church",
@@ -368,13 +368,13 @@
    {
     "fips": "RS",
     "country": "Russia",
-    "num_sources": 703,
-    "num_mentions": 2448,
-    "num_events": 672,
+    "num_sources": 697,
+    "num_mentions": 2431,
+    "num_events": 666,
     "cameo_roots": {
-     "19": 132,
+     "19": 126,
      "04": 100,
-     "01": 89,
+     "01": 90,
      "11": 55,
      "13": 49
     },
@@ -418,13 +418,13 @@
    {
     "fips": "AS",
     "country": "Australia",
-    "num_sources": 669,
-    "num_mentions": 3177,
-    "num_events": 584,
+    "num_sources": 655,
+    "num_mentions": 3112,
+    "num_events": 570,
     "cameo_roots": {
-     "19": 139,
      "04": 137,
-     "01": 96,
+     "19": 129,
+     "01": 91,
      "05": 41,
      "18": 30
     },
@@ -437,8 +437,8 @@
     ],
     "keywords": [
      "attack",
-     "reko",
      "pakistan",
+     "reko",
      "australia",
      "culture",
      "cyber",
@@ -448,12 +448,12 @@
      "bring",
      "wars",
      "australian",
+     "mine",
      "woolworths",
-     "crash",
      "liberals",
      "focus",
-     "mine",
      "killed",
+     "afghanistan",
      "attacks",
      "vows"
     ],
@@ -468,31 +468,31 @@
    {
     "fips": "IR",
     "country": "Iran",
-    "num_sources": 626,
-    "num_mentions": 2450,
-    "num_events": 602,
+    "num_sources": 613,
+    "num_mentions": 2390,
+    "num_events": 589,
     "cameo_roots": {
-     "19": 114,
-     "04": 91,
-     "01": 81,
-     "05": 43,
-     "11": 42
+     "19": 127,
+     "04": 84,
+     "01": 78,
+     "05": 41,
+     "11": 39
     },
     "top_places": [
      "Iran",
      "Tehran, Tehran, Iran",
      "Bandar Abbas, Hormozgan, Iran",
-     "Shahid Beheshti, Yazd, Iran",
-     "Talal, Kermanshah, Iran"
+     "Baluchestan, Sistan va Baluchestan, Iran",
+     "Shahid Beheshti, Yazd, Iran"
     ],
     "keywords": [
      "iran",
-     "trump",
      "attacks",
+     "attack",
+     "trump",
      "warns",
      "shutdown",
      "ukraine",
-     "attack",
      "iranian",
      "government",
      "settlers",
@@ -504,29 +504,29 @@
      "house",
      "tanker",
      "democrats",
-     "hormuz",
-     "strike"
+     "saudi",
+     "hormuz"
     ],
     "sample_urls": [
      "https://www.csmonitor.com/World/Middle-East/2026/1208/iran-war-doha-forum-pessimism",
+     "https://www.hngn.com/articles/274080/20261208/afghanistan-hits-back-pakistan-after-mine-attack-strikes.htm",
      "https://timesca.com/eco-summit-in-tehran-why-regional-trade-remains-hostage-to-politics/",
      "https://www.adn.com/nation-world/2026/12/08/democrats-say-theyre-close-to-deal-with-white-house-to-stop-funding-iran-war/",
-     "https://www.bankingnews.gr/diethni/articles/915728/bombshell-claim-us-plotted-to-split-iran-into-5-states-and-seize-uranium-irgc-says",
-     "https://www.siasat.com/dont-want-war-araghchi-questions-mixed-signals-from-white-house-3596187/"
+     "https://www.bankingnews.gr/diethni/articles/915728/bombshell-claim-us-plotted-to-split-iran-into-5-states-and-seize-uranium-irgc-says"
     ]
    },
    {
     "fips": "CA",
     "country": "Canada",
-    "num_sources": 568,
-    "num_mentions": 2627,
-    "num_events": 516,
+    "num_sources": 555,
+    "num_mentions": 2568,
+    "num_events": 503,
     "cameo_roots": {
-     "19": 154,
-     "04": 96,
+     "19": 152,
+     "04": 89,
      "01": 54,
-     "02": 37,
-     "14": 28
+     "02": 36,
+     "14": 27
     },
     "top_places": [
      "Canada",
@@ -548,14 +548,14 @@
      "portrait",
      "supreme",
      "military",
-     "games",
      "seeks",
+     "games",
      "school",
      "shooter",
      "chatgpt",
      "toronto",
-     "troops",
-     "violence"
+     "violence",
+     "charges"
     ],
     "sample_urls": [
      "https://www.intelligencer.ca/news/domestic-violence-leads-to-multiple-charges-in-prince-edward-county/",
@@ -568,14 +568,14 @@
    {
     "fips": "CH",
     "country": "China",
-    "num_sources": 537,
-    "num_mentions": 2246,
-    "num_events": 516,
+    "num_sources": 513,
+    "num_mentions": 2190,
+    "num_events": 492,
     "cameo_roots": {
      "19": 117,
-     "04": 72,
-     "01": 58,
-     "11": 45,
+     "04": 70,
+     "01": 53,
+     "11": 43,
      "18": 43
     },
     "top_places": [
@@ -594,7 +594,6 @@
      "jacky",
      "chef",
      "ukraine",
-     "nvidia",
      "russia",
      "trump",
      "nail",
@@ -602,17 +601,18 @@
      "huang",
      "show",
      "weapons",
-     "megaspeed",
      "displays",
      "upgraded",
-     "helicopter"
+     "helicopter",
+     "fuels",
+     "arms"
     ],
     "sample_urls": [
      "https://www.arabnews.com/world/russia-displays-weapons-upgraded-helicopter-at-china-air-show-as-ukraine-war-fuels-arms-growth-3015616",
-     "https://www.newsweek.com/howard-lutnick-nvidia-testimony-china-chip-diversion-megaspeed-12802519",
      "https://chinaaid.org/news/chinese-pastor-huang-yizi-sentenced-to-over-6-years-in-prison-for-distributing-bible-audio-players/",
      "https://www.smh.com.au/business/the-economy/the-biggest-loser-trump-s-war-on-the-world-is-not-going-to-plan-20261209-p61kxb.html",
-     "https://asianews.network/more-countries-raise-concern-after-chinas-water-cannon-attacks-against-philippine-vessel/"
+     "https://asianews.network/more-countries-raise-concern-after-chinas-water-cannon-attacks-against-philippine-vessel/",
+     "https://www.dailymail.com/news/article-16354931/nail-salon-owner-attacked-jacky-liang-nyc-subway.html"
     ]
    },
    {
@@ -622,35 +622,35 @@
     "num_mentions": 1586,
     "num_events": 374,
     "cameo_roots": {
-     "19": 174,
-     "01": 57,
-     "11": 49,
+     "19": 167,
+     "01": 58,
+     "11": 52,
      "18": 25,
-     "04": 16
+     "13": 16
     },
     "top_places": [
      "Nimroz, Nimruz, Afghanistan",
      "Kabul, Kabol, Afghanistan",
      "Afghanistan",
      "Zaranj, Nimruz, Afghanistan",
-     "Paktika, Paktika, Afghanistan"
+     "Helmand, Helmand, Afghanistan"
     ],
     "keywords": [
-     "pakistan",
      "afghanistan",
+     "pakistan",
      "attack",
      "killed",
-     "reko",
-     "airstrikes",
      "mine",
-     "nimroz",
+     "reko",
      "strikes",
+     "airstrikes",
+     "nimroz",
      "afghan",
-     "three",
      "pakistani",
      "launches",
      "deadly",
      "strike",
+     "three",
      "airstrike",
      "terrorists",
      "taliban",
@@ -668,15 +668,15 @@
    {
     "fips": "GM",
     "country": "Germany",
-    "num_sources": 353,
-    "num_mentions": 1504,
-    "num_events": 343,
+    "num_sources": 405,
+    "num_mentions": 1675,
+    "num_events": 395,
     "cameo_roots": {
-     "14": 76,
+     "14": 74,
      "19": 71,
-     "01": 36,
-     "03": 31,
-     "04": 26
+     "04": 57,
+     "01": 39,
+     "03": 31
     },
     "top_places": [
      "Germany",
@@ -686,20 +686,20 @@
      "Leipzig, Sachsen, Germany"
     ],
     "keywords": [
-     "right",
      "state",
      "first",
      "since",
+     "right",
+     "germanys",
+     "wins",
      "german",
+     "government",
      "time",
      "germany",
-     "germanys",
      "party",
      "lead",
-     "wins",
      "power",
      "paid",
-     "government",
      "forms",
      "nazi",
      "takes",
@@ -708,32 +708,32 @@
      "govt"
     ],
     "sample_urls": [
+     "https://www.hngn.com/articles/274079/20261208/germanys-afd-wins-first-state-government-since-world-war-ii.htm",
      "https://fpif.org/paid-in-jet-fuel/",
      "https://www.standardmedia.co.ke/world/article/2001563900/afd-forms-germanys-first-far-right-state-govt-since-world-war-ii",
      "https://kvia.com/news/us-world/cnn-world/2026/12/08/far-right-politician-elected-to-lead-german-state-for-first-time-since-world-war-ii/",
-     "https://www.bostonglobe.com/2026/12/08/business/far-right-party-takes-power-german-state-first-time-since-world-war-ii/",
-     "https://slguardian.org/falling-birth-rates-will-not-solve-germanys-childcare-crisis-study-warns/"
+     "https://www.bostonglobe.com/2026/12/08/business/far-right-party-takes-power-german-state-first-time-since-world-war-ii/"
     ]
    },
    {
     "fips": "SF",
     "country": "South Africa",
-    "num_sources": 331,
-    "num_mentions": 1107,
-    "num_events": 326,
+    "num_sources": 306,
+    "num_mentions": 1041,
+    "num_events": 301,
     "cameo_roots": {
-     "19": 101,
-     "04": 63,
-     "01": 53,
+     "19": 103,
+     "04": 55,
+     "01": 42,
      "18": 23,
-     "05": 22
+     "05": 19
     },
     "top_places": [
      "South Africa",
-     "Cape Town, Western Cape, South Africa",
      "Johannesburg, Gauteng, South Africa",
      "Lebombo, Mpumalanga, South Africa",
-     "Durban, KwaZulu-Natal, South Africa"
+     "Durban, KwaZulu-Natal, South Africa",
+     "Cape Town, Western Cape, South Africa"
     ],
     "keywords": [
      "reko",
@@ -748,21 +748,21 @@
      "strikes",
      "calls",
      "lamola",
-     "christmas",
-     "clothes",
-     "family",
-     "homes",
-     "dreams",
-     "flames",
-     "displaced",
-     "killed"
+     "killed",
+     "perpetrators",
+     "unhindered",
+     "gaza",
+     "sudan",
+     "courts",
+     "kirsten",
+     "kluyts"
     ],
     "sample_urls": [
-     "https://www.timeslive.co.za/news/south-africa/2026-12-08-christmas-clothes-family-homes-and-dreams-go-up-in-flames-as-2000-displaced/",
      "https://arynews.tv/pakistan-vows-to-bring-reko-diq-attack-perpetrators-to-justice-pm-says",
      "https://mg.co.za/politics/2026-12-08-lamola-calls-for-unhindered-aid-to-gaza-and-sudan/",
      "https://www.citizen.co.za/news/south-africa/courts/kirsten-kluyts-killers-victim-impact-report/",
-     "https://www.ibtimes.co.uk/pakistan-afghanistan-air-strikes-reko-diq-attack-1837537"
+     "https://www.ibtimes.co.uk/pakistan-afghanistan-air-strikes-reko-diq-attack-1837537",
+     "https://www.timeslive.co.za/news/south-africa/2026-12-08-lebombo-queues-aim-is-to-clear-truck-in-under-a-minute-eventually/"
     ]
    }
   ]
@@ -775,7 +775,7 @@
    "name": "Drought in Aruba, , Brazil, Colombia, Costa Rica, , French Guiana, Guyana, Panama, Suriname, Venezuela",
    "country": "Aruba, , Brazil, Colombia, Costa Rica, , French Guiana, Guyana, Panama, Suriname, Venezuela",
    "from_date": "2022-09-21",
-   "to_date": "2026-12-06",
+   "to_date": "2026-12-07",
    "severity": "Medium impact for agricultural drought in 1683760 km2",
    "url": "https://www.gdacs.org/report.aspx?eventid=1023877&episodeid=15&eventtype=DR"
   }
@@ -982,11 +982,11 @@
    "summary": "JUBA, South Sudan (Morning Star News) – A Sudanese convert from Islam resident in Uganda was attacked on Nov. 27 after receiving escalating threats from Muslims from her country and from Somalia. Safaa Abdalla Yousif, who fled Sudan in 2016 due to persecution and conflict in the country, was at an outdoor market in Kampala when […] The post Sudanese Christian Mother in Uganda Attacked, Threatened ",
    "categories": [
     "Breaking News",
-    "Christianity",
     "religious freedom",
     "apostasy",
     "persecution",
-    "islam"
+    "islam",
+    "Christianity"
    ],
    "url": "https://morningstarnews.org/2026/12/sudanese-christian-mother-in-uganda-attacked-threatened/"
   },
@@ -996,11 +996,11 @@
    "summary": "NAIROBI, Kenya (Morning Star News) – A new Christian in Somalia lost his wife, five children and home after area Muslims learned last month that he had accepted Christ, sources said. Abdul Mohammed, 40, put his faith in Christ on Nov. 2 in Dhobley, Lower Juba Region. “I have lost everything, including my family, but I […] The post New Christian in Somalia Loses Family, Home appeared first on Morni",
    "categories": [
     "Breaking News",
-    "Christianity",
-    "religious freedom",
     "apostasy",
     "evangelism",
-    "persecution"
+    "persecution",
+    "islam",
+    "Christianity"
    ],
    "url": "https://morningstarnews.org/2026/12/new-christian-in-somalia-loses-family-home/"
   }
