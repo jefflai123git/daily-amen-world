@@ -2,7 +2,10 @@ name: Collect world candidates
 
 on:
   schedule:
-    - cron: "0 21 * * *"   # 21:00 UTC = 05:00 Malaysia time (MYT, UTC+8)
+    # GitHub may delay or skip scheduled runs, most often on the hour, so run at odd minutes
+    # and once more as a backup. A run only commits when the candidates changed.
+    - cron: "17 20 * * *"  # 20:17 UTC = 04:17 Malaysia time (MYT, UTC+8)
+    - cron: "43 21 * * *"  # 21:43 UTC = 05:43 MYT, backup in case the first run was skipped
   workflow_dispatch: {}    # also lets you run it by hand from the Actions tab
 
 permissions:
