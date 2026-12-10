@@ -1,5 +1,8 @@
 # Daily Claude task: write today's world prayers
 
+> **Since 10 Dec 2026:** a Claude **cloud** scheduled task ("AmenGrow: daily world prayers (cloud)", 06:05 Malaysia time, no Mac needed) runs these steps 1 to 4 in the cloud, running `collect.py` itself if today's candidates are missing, and pushes `docs/world.json`. The task on the Mac (07:00, or when the Claude app next opens) then only copies `world.json` into the AmenGrow prototype (step 5), and writes the list itself only if the cloud task has not. The GitHub collector runs at 04:17 and 05:43 MYT.
+
+
 Runs every morning at 06:30 Malaysia time (UTC+8) as a scheduled task in the Claude desktop app on the owner's Mac, after the collector Action (05:00) has saved `data/candidates/latest.json`. If the Mac is off or the app is closed at 06:30, it runs the next time the app opens.
 
 The task prompt is below. The copy the app actually runs is in `~/.claude/scheduled-tasks/daily-world-prayers/SKILL.md`; keep the two in step.
