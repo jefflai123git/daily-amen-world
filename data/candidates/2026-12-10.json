@@ -1,0 +1,1020 @@
+{
+ "generated_utc": "2026-12-10T05:45:27Z",
+ "date": "2026-12-10",
+ "note": "Raw candidates. Not prayer items. Write prayer lines in our own words; never copy source text.",
+ "credits": {
+  "gdelt": "The GDELT Project (https://www.gdeltproject.org/)",
+  "gdacs": "Global Disaster Alert and Coordination System, GDACS",
+  "usgs": "U.S. Geological Survey",
+  "wikipedia": "Wikipedia, Portal:Current events and In the news (CC BY-SA 4.0)",
+  "morning_star": "Morning Star News (https://morningstarnews.org)"
+ },
+ "errors": {},
+ "gdelt": {
+  "window_end_utc": "2026-12-10T05:45:00Z",
+  "files_read": 96,
+  "events_read": 113193,
+  "countries": [
+   {
+    "fips": "US",
+    "country": "United States",
+    "num_sources": 6488,
+    "num_mentions": 27670,
+    "num_events": 6234,
+    "cameo_roots": {
+     "19": 1998,
+     "04": 724,
+     "01": 643,
+     "18": 546,
+     "02": 344
+    },
+    "top_places": [
+     "New York, United States",
+     "Washington, District of Columbia, United States",
+     "United States",
+     "California, United States",
+     "Texas, United States"
+    ],
+    "keywords": [
+     "killed",
+     "police",
+     "shooting",
+     "attack",
+     "county",
+     "trump",
+     "school",
+     "subway",
+     "murder",
+     "crime",
+     "chief",
+     "nation",
+     "state",
+     "minnesota",
+     "health",
+     "death",
+     "ohio",
+     "york",
+     "chef",
+     "girls"
+    ],
+    "sample_urls": [
+     "https://www.dailymail.com/news/article-16357957/gofundme-liang-jacky-jie-cai-nyc-subway-deadly-attack.html",
+     "https://fox17.com/news/nation-world/dc-washington-student-assault-attack-mckinley-tech-high-school-concussion-injuries-beating-bullying-teachers-faculty-mpd-police-attorney-unconscious-complaint-lawsuit",
+     "https://www.newsweek.com/trump-blames-sanctuary-policy-police-chief-killed-what-data-shows-12806263",
+     "https://www.dailymail.com/news/us-politics/article-16357365/AOCs-Senate-bombshell-sparks-frantic-left-wing-scramble-allies-beg-Mamdani-loophole-White-House-run.html",
+     "https://www.newsweek.com/young-men-returning-to-christianity-not-for-reasons-you-might-think-12801973"
+    ]
+   },
+   {
+    "fips": "UK",
+    "country": "United Kingdom",
+    "num_sources": 1438,
+    "num_mentions": 6582,
+    "num_events": 1288,
+    "cameo_roots": {
+     "19": 289,
+     "04": 233,
+     "01": 194,
+     "18": 97,
+     "11": 84
+    },
+    "top_places": [
+     "United Kingdom",
+     "London, London, City of, United Kingdom",
+     "Northern Ireland, Craigavon, United Kingdom",
+     "Manchester, Manchester, United Kingdom",
+     "Edinburgh, Edinburgh, City of, United Kingdom"
+    ],
+    "keywords": [
+     "attack",
+     "iran",
+     "british",
+     "cyberattack",
+     "government",
+     "bomb",
+     "offer",
+     "budget",
+     "awards",
+     "ireland",
+     "russia",
+     "cyber",
+     "attacks",
+     "minister",
+     "criticises",
+     "insulting",
+     "conditions",
+     "stormont",
+     "odowd",
+     "warns"
+    ],
+    "sample_urls": [
+     "https://www.denbighshirefreepress.co.uk/news/national/26804165.odowd-criticises-insulting-conditions-government-offer-stormont-budget/",
+     "https://www.propertyweek.com/insight/student-accommodation-awards-winners-gold-stars",
+     "https://www.dissexpress.co.uk/national/northern-ireland-devices-may-be-linked-to-oxfordshire-letter-bomb-psni-says-175365/",
+     "https://www.dawn.com/news/2050065/naqvi-bugti-visit-hospital-to-meet-injured-reko-diq-attack-victims",
+     "https://www.penarthtimes.co.uk/news/national/26802044.uk-show-actions-consequences-boosting-cyber-attack-capability/"
+    ]
+   },
+   {
+    "fips": "IN",
+    "country": "India",
+    "num_sources": 785,
+    "num_mentions": 3939,
+    "num_events": 772,
+    "cameo_roots": {
+     "19": 231,
+     "04": 104,
+     "18": 86,
+     "14": 59,
+     "01": 54
+    },
+    "top_places": [
+     "New Delhi, Delhi, India",
+     "India",
+     "Mumbai, Maharashtra, India",
+     "Indore, Madhya Pradesh, India",
+     "Delhi, Delhi, India"
+    ],
+    "keywords": [
+     "india",
+     "articleshow",
+     "court",
+     "city",
+     "report",
+     "high",
+     "mumbai",
+     "police",
+     "govt",
+     "delhi",
+     "indore",
+     "woman",
+     "arrested",
+     "bombay",
+     "farmers",
+     "tiger",
+     "murder",
+     "maharashtra",
+     "case",
+     "killed"
+    ],
+    "sample_urls": [
+     "https://www.rediff.com/news/report/rohit-pawar-led-farmers-tractor-morcha-called-off-after-govt-assurance/20261210.htm",
+     "http://www.bignewsnetwork.com/news/279493685/delhi-police-dismiss-message-barring-south-african-tenants-in-dwarka-as-misleading-and-baseless",
+     "https://www.thehindu.com/news/national/maharashtra/bombay-high-court-stays-bjp-mla-mahesh-baldis-conviction-in-2010-assault-case/article71794313.ece",
+     "https://www.newsx.com/regionals/she-went-to-meet-a-facebook-friend-was-threatened-at-gunpoint-and-gang-raped-kolkata-police-raid-same-field-and-find-another-woman-being-assaulted-297874/",
+     "http://www.philippinetimes.com/news/279494186/india-anti-christian-violence-on-the-rise"
+    ]
+   },
+   {
+    "fips": "IS",
+    "country": "Israel",
+    "num_sources": 761,
+    "num_mentions": 3059,
+    "num_events": 729,
+    "cameo_roots": {
+     "19": 283,
+     "14": 102,
+     "18": 67,
+     "01": 57,
+     "04": 53
+    },
+    "top_places": [
+     "Gaza, Israel (general), Israel",
+     "Israel",
+     "Jerusalem, Israel (general), Israel",
+     "Hebron, Israel (general), Israel",
+     "Tel Aviv, Tel Aviv, Israel"
+    ],
+    "keywords": [
+     "israel",
+     "israeli",
+     "gaza",
+     "eisenkot",
+     "kills",
+     "government",
+     "attack",
+     "iran",
+     "killed",
+     "israels",
+     "opinion",
+     "gadi",
+     "catholic",
+     "netanyahu",
+     "defense",
+     "warns",
+     "drone",
+     "girl",
+     "journalists",
+     "strikes"
+    ],
+    "sample_urls": [
+     "https://www.thenationalnews.com/news/mena/2026/12/10/how-might-a-gadi-eisenkot-government-handle-israels-wars/",
+     "https://crisismagazine.com/opinion/as-catholic-churches-burn-in-the-holy-land-israel-runs-multimillion-dollar-outreach-using-catholic-influencers",
+     "https://news.antiwar.com/2026/12/09/israeli-drone-attack-kills-six-year-old-girl-in-gaza/",
+     "https://dominicanrepublicpost.com/child-among-two-killed-in-israeli-drone-attack-on-northern-gaza/",
+     "https://slguardian.org/sri-lankas-quiet-drift-towards-the-us-and-israel/"
+    ]
+   },
+   {
+    "fips": "NI",
+    "country": "Nigeria",
+    "num_sources": 753,
+    "num_mentions": 3449,
+    "num_events": 742,
+    "cameo_roots": {
+     "19": 188,
+     "01": 98,
+     "18": 93,
+     "04": 71,
+     "05": 52
+    },
+    "top_places": [
+     "Plateau State, Plateau, Nigeria",
+     "Abuja, Abuja Federal Capital Territory, Nigeria",
+     "Kogi, Nigeria (general), Nigeria",
+     "Lagos, Lagos, Nigeria",
+     "Nigeria"
+    ],
+    "keywords": [
+     "nigeria",
+     "police",
+     "teacher",
+     "students",
+     "kill",
+     "attacks",
+     "plateau",
+     "gunmen",
+     "school",
+     "attack",
+     "kogi",
+     "warns",
+     "against",
+     "state",
+     "kidnap",
+     "killed",
+     "central",
+     "regional",
+     "north",
+     "christian"
+    ],
+    "sample_urls": [
+     "https://www.opinionnigeria.com/plateau-attacks-death-toll-rises-to-106-over-10000-displaced-as-us-lawmaker-urges-trump-to-retain-nigeria-on-cpc-list/",
+     "https://www.premiumtimesng.com/regional/north-central/931273-bandits-kill-teacher-abduct-students-in-kogi-school-attack.html",
+     "https://thesun.ng/kogi-school-abduction-of-students-confirmed-by-police-teacher-killed/",
+     "https://www.theadvocate.com.au/story/9406434/gunmen-in-nigeria-kidnap-25-students-kill-teacher/",
+     "https://thesun.ng/cleric-warns-against-protests-over-nnamdi-kanus-release-backs-tinubus-state-police-move/"
+    ]
+   },
+   {
+    "fips": "AS",
+    "country": "Australia",
+    "num_sources": 684,
+    "num_mentions": 4053,
+    "num_events": 518,
+    "cameo_roots": {
+     "19": 122,
+     "01": 103,
+     "04": 51,
+     "18": 39,
+     "02": 36
+    },
+    "top_places": [
+     "Australia",
+     "Monash, South Australia, Australia",
+     "Sydney, New South Wales, Australia",
+     "Melbourne, Victoria, Australia",
+     "Perth, Western Australia, Australia"
+    ],
+    "keywords": [
+     "cyber",
+     "attack",
+     "warning",
+     "australia",
+     "defences",
+     "raid",
+     "wifes",
+     "against",
+     "threats",
+     "four",
+     "letter",
+     "cfmeu",
+     "boss",
+     "during",
+     "room",
+     "shore",
+     "woolworths",
+     "warns",
+     "appeal",
+     "cyberattacks"
+    ],
+    "sample_urls": [
+     "https://www.batemansbaypost.com.au/story/9406755/wifes-four-letter-warning-to-ex-cfmeu-boss-during-raid/",
+     "https://www.macleayargus.com.au/story/9406405/war-room-to-shore-up-defences-against-cyber-threats/",
+     "https://www.illawarramercury.com.au/story/9406502/antony-catalano-pleads-guilty-to-unlawfully-imprisoning-wife/",
+     "https://www.theadvocate.com.au/story/9406405/artificial-intelligence-swarms-attack-company-defences/",
+     "https://www.insurancebusinessmag.com/au/news/cyber/government-weighs-executive-penalties-after-cyberattacks-600484.aspx"
+    ]
+   },
+   {
+    "fips": "RS",
+    "country": "Russia",
+    "num_sources": 663,
+    "num_mentions": 2361,
+    "num_events": 628,
+    "cameo_roots": {
+     "19": 192,
+     "04": 109,
+     "01": 67,
+     "05": 40,
+     "11": 34
+    },
+    "top_places": [
+     "Moscow, Moskva, Russia",
+     "Russia",
+     "Kremlin, Moskva, Russia",
+     "Rostov, Rostovskaya Oblast', Russia",
+     "Petersburg, Sankt-Peterburg, Russia"
+    ],
+    "keywords": [
+     "russia",
+     "ukraine",
+     "trump",
+     "putin",
+     "ukrainian",
+     "zelensky",
+     "city",
+     "warns",
+     "moscow",
+     "toward",
+     "rubio",
+     "ships",
+     "russian",
+     "drag",
+     "zaporizhzhia",
+     "evolving",
+     "relations",
+     "bilateralism",
+     "attack",
+     "nato"
+    ],
+    "sample_urls": [
+     "https://pakobserver.net/evolving-pak-russia-relations-toward-new-bilateralism/",
+     "https://www.odnako.org/g20-in-miami-the-frost-with-trump-and-zelenskys-move-excluded-from-the-summit-while-moscow-enters-seeks-support-in-the-uk-and-raises-the-question-of-ships-and-aid/",
+     "https://pakobserver.net/the-mystery-behind-russia-pakistan-warmth/",
+     "https://www.monitor.co.me/mundane-days-drag-on-trump-is-waiting-putin-is-saber-rattling-the-war-lingers-on/",
+     "https://www.wmnf.org/st-petersburg-tenants-to-be-displaced-by-chick-fil-a-blame-city-council-landlord-and-chamber-of-commerce-2/"
+    ]
+   },
+   {
+    "fips": "PK",
+    "country": "Pakistan",
+    "num_sources": 646,
+    "num_mentions": 2656,
+    "num_events": 639,
+    "cameo_roots": {
+     "19": 179,
+     "01": 134,
+     "04": 79,
+     "11": 56,
+     "18": 35
+    },
+    "top_places": [
+     "Reko Diq, Balochistan, Pakistan",
+     "Islamabad, Islamabad, Pakistan",
+     "Balochistan, Balochistan, Pakistan",
+     "Pakistan",
+     "Reko, Balochistan, Pakistan"
+    ],
+    "keywords": [
+     "attack",
+     "reko",
+     "pakistan",
+     "afghanistan",
+     "south",
+     "killed",
+     "victims",
+     "naqvi",
+     "strikes",
+     "bugti",
+     "mine",
+     "visit",
+     "hospital",
+     "meet",
+     "injured",
+     "africans",
+     "balochistan",
+     "involved",
+     "working",
+     "condemns"
+    ],
+    "sample_urls": [
+     "https://www.dawn.com/news/2050065/naqvi-bugti-visit-hospital-to-meet-injured-reko-diq-attack-victims",
+     "https://www.eurasiareview.com/10122026-pakistan-what-does-the-reko-diq-attack-mean-for-the-various-parties-involved-analysis/",
+     "https://www.sanews.gov.za/south-africa/dirco-working-repatriate-remains-two-south-africans-killed-pakistan",
+     "https://www.geo.tv/latest/694451-initial-probe-points-to-afghanistan-based-terrorists-involvement-in-reko-diq-attack-pm-tells-us-diplomat",
+     "https://www.moneycontrol.com/world/india-not-directly-involved-pakistan-s-reko-diq-blame-game-takes-a-twist-after-shehbaz-aide-s-remark-article-14099778.html"
+    ]
+   },
+   {
+    "fips": "IR",
+    "country": "Iran",
+    "num_sources": 632,
+    "num_mentions": 2456,
+    "num_events": 598,
+    "cameo_roots": {
+     "19": 143,
+     "04": 115,
+     "01": 65,
+     "11": 49,
+     "12": 30
+    },
+    "top_places": [
+     "Iran",
+     "Tehran, Tehran, Iran",
+     "Minab, Sistan va Baluchestan, Iran",
+     "Kurdistan, Khuzestan, Iran",
+     "As Iran, Az¯arbayjan-e Sharqi, Iran"
+    ],
+    "keywords": [
+     "iran",
+     "iranian",
+     "trump",
+     "warns",
+     "attack",
+     "detail",
+     "behind",
+     "likely",
+     "irans",
+     "cyberattack",
+     "minister",
+     "hormuz",
+     "against",
+     "cyber",
+     "trumps",
+     "congress",
+     "araghchi",
+     "highly",
+     "security",
+     "attacks"
+    ],
+    "sample_urls": [
+     "https://www.thenationalnews.com/news/mena/2026/12/09/iraq-proposes-regional-diplomatic-initiative-to-end-iran-war/",
+     "https://gulfnews.com/world/mena/middle-east-war-7-things-uae-residents-need-to-know-today-december-9-1.500776644",
+     "https://niacouncil.org/iranian-war-victims-and-niac-action-ask-federal-court-to-declare-trumps-war-on-iran-unconstitutional/",
+     "https://www.aljazeera.com/news/2026/12/9/irans-araghchi-visits-iraq-amid-us-war-why-it-matters",
+     "http://www.nepalnational.com/news/279492391/explainer-what-behind-frequent-tanker-attacks-in-strait-of-hormuz"
+    ]
+   },
+   {
+    "fips": "CH",
+    "country": "China",
+    "num_sources": 600,
+    "num_mentions": 2276,
+    "num_events": 542,
+    "cameo_roots": {
+     "19": 124,
+     "01": 106,
+     "04": 59,
+     "11": 31,
+     "18": 25
+    },
+    "top_places": [
+     "China",
+     "Beijing, Beijing, China",
+     "Fu Ting, Fujian, China",
+     "Shanghai, Shanghai, China",
+     "Liaoning, Liaoning, China"
+    ],
+    "keywords": [
+     "attack",
+     "chinese",
+     "china",
+     "nvidia",
+     "york",
+     "subway",
+     "warns",
+     "killed",
+     "chef",
+     "death",
+     "case",
+     "family",
+     "jacky",
+     "trump",
+     "cousin",
+     "struggling",
+     "accept",
+     "korea",
+     "balochistan",
+     "registers"
+    ],
+    "sample_urls": [
+     "https://city.udn.com/2976/7247294?raid=7301372",
+     "https://www.dawn.com/news/2050065/balochistan-ctd-registers-terrorism-case-over-reko-diq-camp-attack",
+     "https://www.journal-advocate.com/2026/12/09/new-york-subway-attack/",
+     "https://www.illawarramercury.com.au/story/9406417/nvidia-files-delayed-quarter-report-as-scrutiny-mounts/",
+     "https://www.winnipegfreepress.com/world/2026/12/09/cousin-of-chinese-chef-killed-in-new-york-says-family-is-struggling-to-accept-his-death"
+    ]
+   },
+   {
+    "fips": "UP",
+    "country": "Ukraine",
+    "num_sources": 597,
+    "num_mentions": 1906,
+    "num_events": 544,
+    "cameo_roots": {
+     "19": 172,
+     "04": 60,
+     "01": 49,
+     "07": 44,
+     "05": 41
+    },
+    "top_places": [
+     "Kyiv, Kyyiv, Misto, Ukraine",
+     "Ukraine",
+     "Chernivtsi, Chernivets'ka Oblast', Ukraine",
+     "Kiev, Ukraine (general), Ukraine",
+     "Kharkiv, Kharkivs'ka Oblast', Ukraine"
+    ],
+    "keywords": [
+     "ukraine",
+     "russia",
+     "trump",
+     "putin",
+     "ukrainian",
+     "zelensky",
+     "warns",
+     "major",
+     "rubio",
+     "russian",
+     "storm",
+     "kyiv",
+     "threatens",
+     "claims",
+     "city",
+     "zaporizhzhia",
+     "want",
+     "support",
+     "usaid",
+     "troops"
+    ],
+    "sample_urls": [
+     "https://www.nakedcapitalism.com/2026/12/usaid-files-shed-more-light-on-empires-regime-change-and-proxy-war-operations-around-the-world.html",
+     "https://www.dailymail.com/news/article-16356015/Zelensky-says-US-does-not-want-Kyiv-win-war-Russia-Putin-ally-warns-UK-unleash-nuclear-WW3-extends-umbrella-Ukraine.html",
+     "https://www.aol.co.uk/articles/ukraine-war-briefing-rubio-says-011753000.html",
+     "https://www.zerohedge.com/markets/britain-sends-ukraine-more-storm-shadow-missiles-trump-threatens-cut-aid",
+     "https://www.bankingnews.gr/diethni/articles/915852/something-serious-is-coming-everyone-is-preparing-for-a-major-war-russia-s-new-targets-in-ukraine-putin-s-plan-on-the-dnieper"
+    ]
+   },
+   {
+    "fips": "CA",
+    "country": "Canada",
+    "num_sources": 424,
+    "num_mentions": 2011,
+    "num_events": 398,
+    "cameo_roots": {
+     "19": 68,
+     "01": 66,
+     "02": 34,
+     "18": 32,
+     "05": 32
+    },
+    "top_places": [
+     "Toronto, Ontario, Canada",
+     "Canada",
+     "Ottawa, Ontario, Canada",
+     "Winnipeg, Manitoba, Canada",
+     "Saanich, British Columbia, Canada"
+    ],
+    "keywords": [
+     "canada",
+     "attack",
+     "church",
+     "calgary",
+     "police",
+     "vancouver",
+     "bill",
+     "software",
+     "fire",
+     "canadian",
+     "warns",
+     "review",
+     "press",
+     "releases",
+     "globe",
+     "newswire",
+     "island",
+     "independent",
+     "back",
+     "access"
+    ],
+    "sample_urls": [
+     "https://www.recorder.ca/press-releases/globe-newswire/constellation-software-inc-announces-appointment-of-kristen-carscallen-to-its-board-of-directors/",
+     "https://calgarysun.com/calgary-news/calgary-church-official-handed-one-year-jail-term-for-secretly-recording-women-changing-their-clothing-in-his-home",
+     "https://vancouversun.com/news/surrey-exploring-bringing-back-ward-system/",
+     "https://www.pressenza.com/2026/12/canada-and-india-choose-to-walk-together-towards-the-future/",
+     "https://www.insideottawavalley.com/news/ircc-immigration-canada-cyberattack-employee-access-card-breach/article_1ae7ea84-84e7-5eb5-ac43-01ba9c8e0e56.html"
+    ]
+   },
+   {
+    "fips": "EI",
+    "country": "Ireland",
+    "num_sources": 368,
+    "num_mentions": 2270,
+    "num_events": 181,
+    "cameo_roots": {
+     "19": 49,
+     "18": 30,
+     "04": 25,
+     "01": 19,
+     "11": 13
+    },
+    "top_places": [
+     "Cashelmore, Donegal, Ireland",
+     "Louth, Louth, Ireland",
+     "Ireland",
+     "Dublin, Dublin, Ireland",
+     "Riverview, North Tipperary, Ireland"
+    ],
+    "keywords": [
+     "ireland",
+     "northern",
+     "psni",
+     "letter",
+     "devices",
+     "linked",
+     "oxfordshire",
+     "bomb",
+     "troop",
+     "deployments",
+     "moves",
+     "closer",
+     "scrapping",
+     "triple",
+     "lock",
+     "overseas",
+     "warns",
+     "irish",
+     "rooney",
+     "tech"
+    ],
+    "sample_urls": [
+     "https://www.theboltonnews.co.uk/news/national/26804792.northern-ireland-devices-may-linked-oxfordshire-letter-bomb-psni-says/",
+     "https://www.harwichandmanningtreestandard.co.uk/news/national/26804778.ireland-moves-closer-scrapping-triple-lock-overseas-troop-deployments/",
+     "https://www.hillingdontimes.co.uk/news/national/26804778.ireland-moves-closer-scrapping-triple-lock-overseas-troop-deployments/",
+     "https://www.ipswichstar.co.uk/news/national/26804792.northern-ireland-devices-may-linked-oxfordshire-letter-bomb-psni-says/",
+     "https://www.politico.eu/article/un-warns-big-tech-influence-over-ireland-regulators/"
+    ]
+   },
+   {
+    "fips": "SA",
+    "country": "Saudi Arabia",
+    "num_sources": 328,
+    "num_mentions": 1454,
+    "num_events": 325,
+    "cameo_roots": {
+     "19": 133,
+     "01": 40,
+     "04": 33,
+     "18": 30,
+     "13": 15
+    },
+    "top_places": [
+     "Riyadh, Ar Riya?, Saudi Arabia",
+     "Khamis Mushait, Saudi Arabia (general), Saudi Arabia",
+     "Saudi Arabia",
+     "Jazan, Jizan, Saudi Arabia",
+     "Jeddah, Makkah, Saudi Arabia"
+    ],
+    "keywords": [
+     "saudi",
+     "houthi",
+     "riyadh",
+     "attack",
+     "tower",
+     "kingdom",
+     "injured",
+     "arabia",
+     "houthis",
+     "attacks",
+     "strike",
+     "skyscraper",
+     "arabias",
+     "strikes",
+     "indian",
+     "least",
+     "damaged",
+     "civilian",
+     "desperation",
+     "military"
+    ],
+    "sample_urls": [
+     "https://cairoscene.com/News/At-Least-13-Injured-in-Houthi-Attack-on-Riyadh-s-Kingdom-Tower",
+     "https://www.arabnews.com/saudi-arabia/how-houthi-attacks-on-saudi-civilian-infrastructure-are-a-sign-of-desperation-amid-mounting-military-pressure-3015773",
+     "https://www.cbc.ca/news/world/houthi-attack-kingdom-tower-saudi-ariabia-9.7453773",
+     "https://www.dailyexcelsior.com/indian-among-13-injured-in-houthi-attack-in-saudi-arabias-riyadh/",
+     "https://www.theepochtimes.com/world/saudi-arabias-kingdom-tower-damaged-in-attack-13-injured-in-riyadh-6134645"
+    ]
+   },
+   {
+    "fips": "SF",
+    "country": "South Africa",
+    "num_sources": 266,
+    "num_mentions": 1122,
+    "num_events": 257,
+    "cameo_roots": {
+     "19": 117,
+     "18": 22,
+     "01": 21,
+     "04": 20,
+     "14": 13
+    },
+    "top_places": [
+     "South Africa",
+     "Cape Town, Western Cape, South Africa",
+     "Johannesburg, Gauteng, South Africa",
+     "Gauteng, Gauteng, South Africa",
+     "Polokwane, Limpopo, South Africa"
+    ],
+    "keywords": [
+     "south",
+     "research",
+     "awards",
+     "killed",
+     "innovation",
+     "crime",
+     "police",
+     "pakistan",
+     "award",
+     "southafrica",
+     "courts",
+     "alan",
+     "pifer",
+     "three",
+     "life",
+     "shooting",
+     "attack",
+     "bafana",
+     "sentence",
+     "airport"
+    ],
+    "sample_urls": [
+     "https://www.uct.ac.za/research-innovation-awards/alan-pifer-research-award",
+     "https://www.news24.com/southafrica/crime-and-courts/three-killed-in-suspected-cape-town-gang-shooting-20261209/",
+     "https://www.uct.ac.za/research-innovation-awards/national-science-and-technology-forum-south-32-awards",
+     "https://www.citizen.co.za/news/kirsten-kluyts-murder-bafana-mahungela-life-sentence/",
+     "https://www.citizen.co.za/news/south-africa/dirco-races-bring-home-south-africans-killed-pakistan-mine-attack/"
+    ]
+   }
+  ]
+ },
+ "gdacs": [
+  {
+   "event_type": "DR",
+   "event_id": 1023877,
+   "alert_level": "Orange",
+   "name": "Drought in Aruba, , Brazil, Colombia, Costa Rica, , French Guiana, Guyana, Panama, Suriname, Venezuela",
+   "country": "Aruba, , Brazil, Colombia, Costa Rica, , French Guiana, Guyana, Panama, Suriname, Venezuela",
+   "from_date": "2022-09-21",
+   "to_date": "2026-12-08",
+   "severity": "Medium impact for agricultural drought in 1683760 km2",
+   "url": "https://www.gdacs.org/report.aspx?eventid=1023877&episodeid=15&eventtype=DR"
+  }
+ ],
+ "usgs": [],
+ "wikipedia": {
+  "note": "Wikipedia text is CC BY-SA 4.0. Use only to understand events; write prayer lines in our own words.",
+  "in_the_news": [
+   {
+    "text": "Adama Barrow wins re-election to a third consecutive term in the Gambian presidential election.",
+    "links": [
+     "2026 Gambian presidential election",
+     "Adama Barrow"
+    ]
+   },
+   {
+    "text": "Riots in Western New Guinea erupt following the killing of a pro-independence protester by a mob in Kendari, leaving 62 people dead.",
+    "links": [
+     "2026 Papua riots",
+     "Western New Guinea",
+     "Papua conflict",
+     "Kendari"
+    ]
+   },
+   {
+    "text": "The World Meteorological Organization declares the current El Niño as the strongest El Niño since modern records began in 1950.",
+    "links": [
+     "2026–2027 El Niño event",
+     "World Meteorological Organization",
+     "Super El Niño events"
+    ]
+   },
+   {
+    "text": "The parliament of Papua New Guinea rejects the 2019 independence referendum of Bougainville.",
+    "links": [
+     "2019 Bougainvillean independence referendum",
+     "National Parliament of Papua New Guinea",
+     "Autonomous Region of Bougainville"
+    ]
+   }
+  ],
+  "current_events": [
+   {
+    "date": "2026-12-09",
+    "page": "Portal:Current_events/2026_December_9",
+    "items": [
+     {
+      "section": "Armed conflicts and attacks",
+      "topic": "Houthi–Saudi conflict, Yemeni civil war",
+      "text": "The Houthis launch a missile attack on the Kingdom Centre skyscraper in Riyadh, Saudi Arabia, damaging it and injuring 13 people. (Reuters)",
+      "links": [
+       "Houthis",
+       "Kingdom Centre",
+       "Riyadh",
+       "Saudi Arabia"
+      ]
+     },
+     {
+      "section": "Armed conflicts and attacks",
+      "topic": "2026 Papua riots",
+      "text": "Indonesian president Prabowo Subianto directs security forces to prevent further ethnic violence in Papua following riots triggered by an attack on Papuan students in Kendari, Southeast Sulawesi. The military evacuates more than 5,100 people from Wamena, Jayawijaya Regency. (AFP via France 24)",
+      "links": [
+       "Indonesia",
+       "President of Indonesia",
+       "Prabowo Subianto",
+       "Indonesian Armed Forces",
+       "Papua conflict",
+       "Papua (province)"
+      ]
+     },
+     {
+      "section": "Armed conflicts and attacks",
+      "topic": "Colombian conflict",
+      "text": "One person is killed and another injured in an attempted drone attack on the helicopter of Colombian president Abelardo de la Espriella in Pasto, Nariño Department. The president is unharmed. (Reuters)",
+      "links": [
+       "Colombia",
+       "President of Colombia",
+       "Abelardo de la Espriella",
+       "Pasto",
+       "Nariño Department"
+      ]
+     },
+     {
+      "section": "Business and economy",
+      "topic": "AI boom",
+      "text": "Samsung Electronics agrees to purchase American cooling systems manufacturer Modexus Solutions for US$14.5 billion (₩19.1 trillion) to expand its AI infrastructure business, in what would be the largest overseas acquisition by a South Korean company. (AFP)",
+      "links": [
+       "Samsung Electronics",
+       "Economy of the United States",
+       "Modexus Solutions",
+       "US$",
+       "South Korean won",
+       "AI infrastructure"
+      ]
+     },
+     {
+      "section": "Disasters and accidents",
+      "topic": "2026–2027 El Niño event",
+      "text": "At least eleven people are killed and widespread power outages are reported due to violent storms in Asunción, Paraguay. (AP)",
+      "links": [
+       "Power outage",
+       "Asunción",
+       "Paraguay"
+      ]
+     },
+     {
+      "section": "Law and crime",
+      "topic": "Corruption in the Philippines",
+      "text": "The Philippines' Sandiganbayan appellate court orders the arrest of senator Loren Legarda, her son, representative Leandro Leviste, and former energy secretary Alfonso Cusi on plunder charges involving alleged irregularities in government-awarded solar energy contracts worth ₱35.8 billion (US$557 million). (Reuters)",
+      "links": [
+       "Philippines",
+       "Sandiganbayan",
+       "Appellate court",
+       "Senator of the Philippines",
+       "Loren Legarda",
+       "House of Representatives of the Philippines"
+      ]
+     },
+     {
+      "section": "Law and crime",
+      "topic": "Crime in Argentina",
+      "text": "The departmental headquarters of the Justicialist Party in Rosario, Argentina, is targeted in an arson attack involving an improvised incendiary device which damaged its entrance doors but resulted in no injuries. (Diario El Clarín in Spanish)",
+      "links": [
+       "Justicialist Party",
+       "Rosario",
+       "Argentina",
+       "Arson",
+       "Incendiary device"
+      ]
+     },
+     {
+      "section": "Law and crime",
+      "topic": "Legal affairs of the Tate brothers",
+      "text": "The Crown Prosecution Service of England and Wales announces that influencer Andrew Tate has been charged with four counts of sexual activity with a 15-year-old girl in 2012. (BBC News) (CNN)",
+      "links": [
+       "Crown Prosecution Service",
+       "England and Wales",
+       "Influencer",
+       "Andrew Tate",
+       "Sexual offences in the United Kingdom"
+      ]
+     },
+     {
+      "section": "Law and crime",
+      "topic": "Palestinians in Israeli custody",
+      "text": "Israeli forces rearrest Palestinian legislator and Popular Front for the Liberation of Palestine member Khalida Jarrar in Ramallah, West Bank, following her release from Israeli custody in January 2025 under a Gaza ceasefire agreement. (AFP via RFI)",
+      "links": [
+       "Israel",
+       "Israel Defense Forces",
+       "Palestine",
+       "Palestinian Legislative Council",
+       "Popular Front for the Liberation of Palestine",
+       "Khalida Jarrar"
+      ]
+     },
+     {
+      "section": "Law and crime",
+      "topic": "",
+      "text": "The United States Department of Education revokes the American Bar Association's status as the federally-recognized accrediting organization of law schools in the country. (Reuters)",
+      "links": [
+       "United States",
+       "United States Department of Education",
+       "American Bar Association",
+       "Law school in the United States"
+      ]
+     },
+     {
+      "section": "Politics and elections",
+      "topic": "2026 Swiss Federal Council election",
+      "text": "The United Federal Assembly of Switzerland elects CoS member Marco Chiesa as a Federal Councillor, replacing president Guy Parmelin, who is retiring from his seat at the end of the year. (Reuters) (Swissinfo)",
+      "links": [
+       "Federal Assembly (Switzerland)",
+       "Switzerland",
+       "Council of States (Switzerland)",
+       "Marco Chiesa",
+       "Federal Council (Switzerland)",
+       "President of the Swiss Confederation"
+      ]
+     },
+     {
+      "section": "Politics and elections",
+      "topic": "2026 Swiss Federal Council election",
+      "text": "Vice president Ignazio Cassis is elected president to succeed Parmelin. (Swissinfo)",
+      "links": [
+       "Vice President of Switzerland",
+       "Ignazio Cassis"
+      ]
+     }
+    ]
+   },
+   {
+    "date": "2026-12-10",
+    "page": "Portal:Current_events/2026_December_10",
+    "items": []
+   }
+  ]
+ },
+ "morning_star": [
+  {
+   "title": "Relatives of Deceased Christian in Sudan Receive Death Threats",
+   "published_utc": "2026-12-09T18:17:43Z",
+   "summary": "JUBA, South Sudan (Morning Star News) – Relatives of a recently deceased Christian in Sudan are receiving death threats from Muslims upset to learn of their conversion from Islam, sources said. Some of the relatives of the deceased Hassan Bakhit Hassan, a 96-year-old church elder nicknamed Al Jaali who died in Wad Medani, Al Jazirah state […] The post Relatives of Deceased Christian in Sudan Recei",
+   "categories": [
+    "Breaking News",
+    "persecution",
+    "islam",
+    "Christianity",
+    "religious freedom",
+    "apostasy"
+   ],
+   "url": "https://morningstarnews.org/2026/12/relatives-of-deceased-christian-in-sudan-receive-death-threats/"
+  },
+  {
+   "title": "Sudanese Christian Mother in Uganda Attacked, Threatened",
+   "published_utc": "2026-12-07T16:41:01Z",
+   "summary": "JUBA, South Sudan (Morning Star News) – A Sudanese convert from Islam resident in Uganda was attacked on Nov. 27 after receiving escalating threats from Muslims from her country and from Somalia. Safaa Abdalla Yousif, who fled Sudan in 2016 due to persecution and conflict in the country, was at an outdoor market in Kampala when […] The post Sudanese Christian Mother in Uganda Attacked, Threatened ",
+   "categories": [
+    "Breaking News",
+    "persecution",
+    "islam",
+    "Christianity",
+    "religious freedom",
+    "apostasy"
+   ],
+   "url": "https://morningstarnews.org/2026/12/sudanese-christian-mother-in-uganda-attacked-threatened/"
+  },
+  {
+   "title": "New Christian in Somalia Loses Family, Home",
+   "published_utc": "2026-12-03T19:50:43Z",
+   "summary": "NAIROBI, Kenya (Morning Star News) – A new Christian in Somalia lost his wife, five children and home after area Muslims learned last month that he had accepted Christ, sources said. Abdul Mohammed, 40, put his faith in Christ on Nov. 2 in Dhobley, Lower Juba Region. “I have lost everything, including my family, but I […] The post New Christian in Somalia Loses Family, Home appeared first on Morni",
+   "categories": [
+    "Spotlight",
+    "persecution",
+    "islam",
+    "Christianity",
+    "religious freedom",
+    "apostasy"
+   ],
+   "url": "https://morningstarnews.org/2026/12/new-christian-in-somalia-loses-family-home/"
+  }
+ ]
+}
