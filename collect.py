@@ -388,6 +388,13 @@ def main():
             result["errors"][key] = str(e)[:300]
             log(key, "FAILED", e)
 
+    ok = [k for k, _ in sources if result.get(k) is not None]
+    if not ok:
+        # Every source failed (for example the network blocked them). Keep the last good
+        # latest.json instead of overwriting it with an empty file.
+        log("all sources failed; nothing written")
+        return 1
+
     body = json.dumps(result, ensure_ascii=False, indent=1)
     for name in (f"{today.isoformat()}.json", "latest.json"):
         with open(os.path.join(args.out, name), "w", encoding="utf-8") as f:
@@ -399,9 +406,8 @@ def main():
         if m and dt.date.fromisoformat(m.group(1)) < cutoff:
             os.remove(os.path.join(args.out, name))
 
-    ok = [k for k, _ in sources if result.get(k) is not None]
     log("wrote", today, "sources ok:", ok)
-    return 0 if ok else 1
+    return 0
 
 
 if __name__ == "__main__":

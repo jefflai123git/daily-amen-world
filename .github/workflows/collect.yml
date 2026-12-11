@@ -1,12 +1,13 @@
 name: Collect world candidates
 
 on:
-  schedule:
-    # GitHub may delay or skip scheduled runs, most often on the hour, so run at odd minutes
-    # and once more as a backup. A run only commits when the candidates changed.
-    - cron: "17 20 * * *"  # 20:17 UTC = 04:17 Malaysia time (MYT, UTC+8)
-    - cron: "43 21 * * *"  # 21:43 UTC = 05:43 MYT, backup in case the first run was skipped
+  # Main trigger: the daily Claude routine starts this workflow (workflow_dispatch) at
+  # 06:00 New York time, waits for it, then writes docs/world.json.
   workflow_dispatch: {}    # also lets you run it by hand from the Actions tab
+  schedule:
+    # Backup only. GitHub often delays or skips scheduled runs (on 9 Dec a run came 8 hours
+    # late; on 11 Dec MYT both runs were skipped). A run only commits when candidates changed.
+    - cron: "17 9 * * *"   # 09:17 UTC = 04:17 New York in winter (05:17 in summer), 17:17 MYT
 
 permissions:
   contents: write
