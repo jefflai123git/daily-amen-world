@@ -1,6 +1,6 @@
-# Daily Claude task: write today's world prayers
-
-> **Since 10 Dec 2026:** a Claude **cloud** scheduled task ("AmenGrow: daily world prayers (cloud)", 06:05 Malaysia time, no Mac needed) runs these steps 1 to 4 in the cloud, running `collect.py` itself if today's candidates are missing, and pushes `docs/world.json`. The task on the Mac (07:00, or when the Claude app next opens) then only copies `world.json` into the AmenGrow prototype (step 5), and writes the list itself only if the cloud task has not. The GitHub collector runs at 04:17 and 05:43 MYT.
+> **Since 10 Dec 2026:** a Claude **cloud** scheduled task ("AmenGrow: daily world prayers (cloud)", 06:00 New York time, no Mac needed) starts the collector Action, runs steps 1 to 4, and pushes `docs/world.json`.
+>
+> **Since 12 Dec 2026:** the cloud task also copies `world.json` into the AmenGrow artifact itself (see "Cloud version of step 5" below), so the prototype no longer depends on the Mac. The Mac task's step 5 is now only a backup.
 
 
 Runs every morning at 06:30 Malaysia time (UTC+8) as a scheduled task in the Claude desktop app on the owner's Mac, after the collector Action (05:00) has saved `data/candidates/latest.json`. If the Mac is off or the app is closed at 06:30, it runs the next time the app opens.
@@ -91,6 +91,17 @@ The app page is a claude.ai artifact, which can't download from GitHub, so it re
 2. Call `list_files` for that slug.
 3. Call `publish_files` with that slug, `base_version` = the version, `shared_live` = the `read` value, `artifact_title` = the title from get_artifact ("AmenGrow"), and only `files: [{"as": "world.json", "path": "<R>/docs/world.json"}]` (default patch mode, so the page itself is kept). Change nothing else.
 4. If the publish is refused for a version conflict, read the artifact again and retry once.
+
+### Cloud version of step 5 (Artifact tool)
+
+Run this every day, including when step 2 found today's list already written (so a missed day catches up). The artifact can't download from GitHub, so it keeps its own copy of `world.json`.
+
+1. Call the Artifact tool with `action: "read"` and `url: "https://claude.ai/artifact/9yx6Ppqfqqc26rzGhsRgte"`. The result names a saved file holding the full page.
+2. Copy that saved file, unchanged, to `<scratchpad>/amengrow/index.html`. Don't edit the page.
+3. Call the Artifact tool to publish with `url` = the same link, `file_path` = that `index.html`, `files: {"world.json": "docs/world.json"}` and `label: "World feed YYYY-MM-DD"`. Don't pass `icon` or `capabilities`.
+4. If the publish is refused for a conflict, read the artifact again and retry once with the newer page.
+5. Check: Artifact `action: "read"`, same `url`, `path: "world.json"`. Its first item must be dated today.
+6. In the report, say whether the app copy was updated. If this step fails, report it, but the GitHub push still counts as done.
 
 ## 6. Report
 
