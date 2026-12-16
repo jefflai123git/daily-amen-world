@@ -1,11 +1,11 @@
 # AmenGrow · World prayer feed
 
-Collects today's important world events from five open sources every morning, so the AmenGrow app can show a "Pray for the world" list.
+Collects today's important world events from open sources every morning, so the AmenGrow app can show a "Pray for the world" list.
 
 ## How it works
 
 1. **06:00 New York time (19:00 Malaysia time in winter, 18:00 in summer):** a daily Claude routine starts the GitHub Action, which runs `collect.py`. It saves raw candidates to `data/candidates/YYYY-MM-DD.json` and `latest.json`, and keeps 14 days. If every source fails, nothing is written. A scheduled run at 04:17 New York time is a backup only, since GitHub often delays or skips scheduled runs.
-2. **Right after:** the same routine reads `latest.json`, picks 7 events, writes prayer lines in 12 languages in our own words, and updates `docs/world.json`. See [DAILY-TASK.md](DAILY-TASK.md).
+2. **Right after:** the same routine reads `latest.json`, picks 7 world needs plus 3 gospel items (10 a day), writes prayer lines in 12 languages in our own words, and updates `docs/world.json`. See [DAILY-TASK.md](DAILY-TASK.md).
 3. **GitHub Pages** serves `docs/`. The app downloads `world.json` once a day.
 
 The first list was written on 9 Dec 2026.
@@ -19,6 +19,8 @@ The first list was written on 9 Dec 2026.
 | [USGS](https://earthquake.usgs.gov/) | Quakes with an orange or red alert, M6.5+, or "significant" quakes of M5.5+, last 24 h | US public domain. Credit "U.S. Geological Survey". |
 | [Wikipedia](https://en.wikipedia.org/wiki/Portal:Current_events) Current events and In the news | Current events items for yesterday and today, in sections such as conflicts, disasters, health, crime, politics and religion (sport, arts and science skipped). The In the news box marks the biggest stories; they stay up for several days. | CC BY-SA 4.0, commercial use allowed. Credit Wikipedia with a link to the article. |
 | [Morning Star News](https://morningstarnews.org/) | Reports on persecuted Christians, last 7 days | "Articles/photos may be reprinted with credit to Morning Star News." Credit Morning Star News with a link. |
+| [WHO Disease Outbreak News](https://www.who.int/emergencies/disease-outbreak-news) | Outbreak notices, last 30 days (title, date, link) | **Permission granted 14 Dec 2026 (WHO request 202612165):** cite facts and summarise in our own words with attribution. No WHO logo; never state or imply WHO endorses or is affiliated with AmenGrow. Links follow WHO's [linking guidelines](https://www.who.int/about/policies/publishing/copyright/linking). Credit "World Health Organization, Disease Outbreak News". |
+| Gospel rotation (`lookups/gospel_places.json`) | 3 places a day, in turn, where Christians are a small minority (41 places, about a 2-week cycle) | Our own list. Each place links to its Wikipedia page on Christianity or religion there (CC BY-SA 4.0). Prayers state no numbers or other facts. |
 
 Rules for the published list:
 
@@ -30,7 +32,7 @@ Rules for the published list:
 - Skip a story already used in the last 14 days, since In the news stories stay up for several days.
 - No logos. No health or safety advice.
 
-Sources waiting for permission (Joshua Project, SEND International, Open Doors, BBC, IFRC GO, WHO) will be added only after they agree. ReliefWeb declined (9 Dec 2026).
+Sources waiting for permission (Joshua Project, SEND International, Open Doors, BBC, IFRC GO) will be added only after they agree. WHO agreed on 14 Dec 2026. ReliefWeb declined (9 Dec 2026).
 
 ## `docs/world.json`
 

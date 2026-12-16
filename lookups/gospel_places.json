@@ -1,0 +1,251 @@
+{
+ "note": "Places where Christians are a small minority and many have not heard the gospel. Checked 16 Dec 2026: each has a Wikipedia page (CC BY-SA 4.0) used as the link. Facts allowed in prayers: the place name and that Christians are a small minority there. No numbers, no other claims. Order is mixed on purpose; collect.py takes 3 a day in turn.",
+ "places": [
+  {
+   "id": 1,
+   "place": "Afghanistan",
+   "region": "Central Asia",
+   "url": "https://en.wikipedia.org/wiki/Christianity_in_Afghanistan"
+  },
+  {
+   "id": 2,
+   "place": "Morocco",
+   "region": "North Africa",
+   "url": "https://en.wikipedia.org/wiki/Christianity_in_Morocco"
+  },
+  {
+   "id": 3,
+   "place": "Japan",
+   "region": "East Asia",
+   "url": "https://en.wikipedia.org/wiki/Christianity_in_Japan"
+  },
+  {
+   "id": 4,
+   "place": "Somalia",
+   "region": "Horn of Africa",
+   "url": "https://en.wikipedia.org/wiki/Christianity_in_Somalia"
+  },
+  {
+   "id": 5,
+   "place": "Uzbekistan",
+   "region": "Central Asia",
+   "url": "https://en.wikipedia.org/wiki/Christianity_in_Uzbekistan"
+  },
+  {
+   "id": 6,
+   "place": "Bangladesh",
+   "region": "South Asia",
+   "url": "https://en.wikipedia.org/wiki/Christianity_in_Bangladesh"
+  },
+  {
+   "id": 7,
+   "place": "Mauritania",
+   "region": "West Africa",
+   "url": "https://en.wikipedia.org/wiki/Christianity_in_Mauritania"
+  },
+  {
+   "id": 8,
+   "place": "Laos",
+   "region": "Southeast Asia",
+   "url": "https://en.wikipedia.org/wiki/Christianity_in_Laos"
+  },
+  {
+   "id": 9,
+   "place": "Turkey",
+   "region": "Middle East",
+   "url": "https://en.wikipedia.org/wiki/Christianity_in_Turkey"
+  },
+  {
+   "id": 10,
+   "place": "Niger",
+   "region": "West Africa",
+   "url": "https://en.wikipedia.org/wiki/Christianity_in_Niger"
+  },
+  {
+   "id": 11,
+   "place": "Mongolia",
+   "region": "East Asia",
+   "url": "https://en.wikipedia.org/wiki/Christianity_in_Mongolia"
+  },
+  {
+   "id": 12,
+   "place": "Yemen",
+   "region": "Arabian Peninsula",
+   "url": "https://en.wikipedia.org/wiki/Christianity_in_Yemen"
+  },
+  {
+   "id": 13,
+   "place": "Pakistan",
+   "region": "South Asia",
+   "url": "https://en.wikipedia.org/wiki/Christianity_in_Pakistan"
+  },
+  {
+   "id": 14,
+   "place": "Tunisia",
+   "region": "North Africa",
+   "url": "https://en.wikipedia.org/wiki/Religion_in_Tunisia"
+  },
+  {
+   "id": 15,
+   "place": "Bhutan",
+   "region": "South Asia",
+   "url": "https://en.wikipedia.org/wiki/Christianity_in_Bhutan"
+  },
+  {
+   "id": 16,
+   "place": "Iran",
+   "region": "Middle East",
+   "url": "https://en.wikipedia.org/wiki/Christianity_in_Iran"
+  },
+  {
+   "id": 17,
+   "place": "Mali",
+   "region": "West Africa",
+   "url": "https://en.wikipedia.org/wiki/Religion_in_Mali"
+  },
+  {
+   "id": 18,
+   "place": "Thailand",
+   "region": "Southeast Asia",
+   "url": "https://en.wikipedia.org/wiki/Christianity_in_Thailand"
+  },
+  {
+   "id": 19,
+   "place": "Libya",
+   "region": "North Africa",
+   "url": "https://en.wikipedia.org/wiki/Christianity_in_Libya"
+  },
+  {
+   "id": 20,
+   "place": "Tajikistan",
+   "region": "Central Asia",
+   "url": "https://en.wikipedia.org/wiki/Christianity_in_Tajikistan"
+  },
+  {
+   "id": 21,
+   "place": "the Maldives",
+   "region": "South Asia",
+   "url": "https://en.wikipedia.org/wiki/Christianity_in_the_Maldives"
+  },
+  {
+   "id": 22,
+   "place": "Djibouti",
+   "region": "Horn of Africa",
+   "url": "https://en.wikipedia.org/wiki/Christianity_in_Djibouti"
+  },
+  {
+   "id": 23,
+   "place": "Nepal",
+   "region": "South Asia",
+   "url": "https://en.wikipedia.org/wiki/Christianity_in_Nepal"
+  },
+  {
+   "id": 24,
+   "place": "Algeria",
+   "region": "North Africa",
+   "url": "https://en.wikipedia.org/wiki/Christianity_in_Algeria"
+  },
+  {
+   "id": 25,
+   "place": "Turkmenistan",
+   "region": "Central Asia",
+   "url": "https://en.wikipedia.org/wiki/Christianity_in_Turkmenistan"
+  },
+  {
+   "id": 26,
+   "place": "Cambodia",
+   "region": "Southeast Asia",
+   "url": "https://en.wikipedia.org/wiki/Religion_in_Cambodia"
+  },
+  {
+   "id": 27,
+   "place": "Saudi Arabia",
+   "region": "Arabian Peninsula",
+   "url": "https://en.wikipedia.org/wiki/Christianity_in_Saudi_Arabia"
+  },
+  {
+   "id": 28,
+   "place": "the Comoros",
+   "region": "Indian Ocean",
+   "url": "https://en.wikipedia.org/wiki/Christianity_in_the_Comoros"
+  },
+  {
+   "id": 29,
+   "place": "Azerbaijan",
+   "region": "Caucasus",
+   "url": "https://en.wikipedia.org/wiki/Christianity_in_Azerbaijan"
+  },
+  {
+   "id": 30,
+   "place": "Senegal",
+   "region": "West Africa",
+   "url": "https://en.wikipedia.org/wiki/Religion_in_Senegal"
+  },
+  {
+   "id": 31,
+   "place": "North Korea",
+   "region": "East Asia",
+   "url": "https://en.wikipedia.org/wiki/Religion_in_North_Korea"
+  },
+  {
+   "id": 32,
+   "place": "Sudan",
+   "region": "Northeast Africa",
+   "url": "https://en.wikipedia.org/wiki/Christianity_in_Sudan"
+  },
+  {
+   "id": 33,
+   "place": "Kyrgyzstan",
+   "region": "Central Asia",
+   "url": "https://en.wikipedia.org/wiki/Christianity_in_Kyrgyzstan"
+  },
+  {
+   "id": 34,
+   "place": "Iraq",
+   "region": "Middle East",
+   "url": "https://en.wikipedia.org/wiki/Christianity_in_Iraq"
+  },
+  {
+   "id": 35,
+   "place": "the Gambia",
+   "region": "West Africa",
+   "url": "https://en.wikipedia.org/wiki/Christianity_in_the_Gambia"
+  },
+  {
+   "id": 36,
+   "place": "Syria",
+   "region": "Middle East",
+   "url": "https://en.wikipedia.org/wiki/Christianity_in_Syria"
+  },
+  {
+   "id": 37,
+   "place": "Jordan",
+   "region": "Middle East",
+   "url": "https://en.wikipedia.org/wiki/Christianity_in_Jordan"
+  },
+  {
+   "id": 38,
+   "place": "India",
+   "region": "South Asia",
+   "url": "https://en.wikipedia.org/wiki/Christianity_in_India"
+  },
+  {
+   "id": 39,
+   "place": "Tibet",
+   "region": "East Asia",
+   "url": "https://en.wikipedia.org/wiki/Religion_in_Tibet"
+  },
+  {
+   "id": 40,
+   "place": "Xinjiang",
+   "region": "Central Asia",
+   "url": "https://en.wikipedia.org/wiki/Christianity_in_Xinjiang"
+  },
+  {
+   "id": 41,
+   "place": "Dagestan",
+   "region": "Caucasus",
+   "url": "https://en.wikipedia.org/wiki/Christianity_in_Dagestan"
+  }
+ ]
+}

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""AmenGrow world feed: collect today's candidate events from five open sources.
+"""AmenGrow world feed: collect today's candidate events from open sources.
 
 Sources (all free to use; see README for terms):
   1. GDELT raw event files  - which world events are most widely reported (last 24 h)
@@ -8,6 +8,11 @@ Sources (all free to use; see README for terms):
   4. Wikipedia              - "Current events" daily pages (last 2 days), with the
                               "In the news" box marking the top stories (CC BY-SA 4.0)
   5. Morning Star News      - persecuted Christians (last 7 days); reprint allowed with credit
+  6. WHO Disease Outbreak News - outbreak notices (last 30 days). WHO permission 202612165
+                              (14 Dec 2026): own words + credit + link; no WHO logo, never
+                              imply WHO endorsement
+  7. Gospel rotation        - 3 least-reached places a day, in turn, from
+                              lookups/gospel_places.json (links to Wikipedia, CC BY-SA 4.0)
 
 Output: data/candidates/YYYY-MM-DD.json and data/candidates/latest.json.
 These are raw candidates only. The daily Claude task (added later) picks the
@@ -350,6 +355,41 @@ def morning_star(now_utc, days=7):
     return out
 
 
+# ---------------------------------------------------------------- WHO
+def who(now_utc, days=30):
+    """WHO Disease Outbreak News notices. Use only the facts (disease, country, date)
+    in our own words, with credit and a link to the notice on who.int."""
+    url = ("https://www.who.int/api/news/diseaseoutbreaknews?$top=12"
+           "&$orderby=PublicationDateAndTime%20desc&$select=Title,PublicationDateAndTime,ItemDefaultUrl")
+    data = json.loads(fetch(url) or b"{}")
+    out = []
+    for v in data.get("value", []):
+        when = (v.get("PublicationDateAndTime") or "")[:10]
+        try:
+            d = dt.date.fromisoformat(when)
+        except ValueError:
+            continue
+        if (now_utc.date() - d).days > days:
+            continue
+        out.append({
+            "title": (v.get("Title") or "").strip(),
+            "published": when,
+            "url": "https://www.who.int/emergencies/disease-outbreak-news/item" + (v.get("ItemDefaultUrl") or ""),
+        })
+    return out
+
+
+# ---------------------------------------------------------------- gospel rotation
+GOSPEL_START = dt.date(2026, 12, 16)
+
+def gospel(today, n=3):
+    """The next n places in turn from lookups/gospel_places.json (same for everyone on a day)."""
+    with open(os.path.join(HERE, "lookups", "gospel_places.json"), encoding="utf-8") as f:
+        places = json.load(f)["places"]
+    start = ((today - GOSPEL_START).days * n) % len(places)
+    return [places[(start + i) % len(places)] for i in range(n)]
+
+
 # ---------------------------------------------------------------- main
 def main():
     ap = argparse.ArgumentParser()
@@ -369,6 +409,8 @@ def main():
             "usgs": "U.S. Geological Survey",
             "wikipedia": "Wikipedia, Portal:Current events and In the news (CC BY-SA 4.0)",
             "morning_star": "Morning Star News (https://morningstarnews.org)",
+            "who": "World Health Organization, Disease Outbreak News (https://www.who.int/emergencies/disease-outbreak-news)",
+            "gospel": "Wikipedia (CC BY-SA 4.0), pages on Christianity and religion by place",
         },
         "errors": {},
     }
@@ -378,6 +420,8 @@ def main():
         ("usgs", usgs),
         ("wikipedia", lambda: wikipedia(now)),
         ("morning_star", lambda: morning_star(now)),
+        ("who", lambda: who(now)),
+        ("gospel", lambda: gospel(today)),
     )
     for key, fn in sources:
         try:
