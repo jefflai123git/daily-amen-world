@@ -1,6 +1,6 @@
 {
- "generated_utc": "2026-12-16T07:54:59Z",
- "date": "2026-12-16",
+ "generated_utc": "2026-12-16T19:26:44Z",
+ "date": "2026-12-17",
  "note": "Raw candidates. Not prayer items. Write prayer lines in our own words; never copy source text.",
  "credits": {
   "gdelt": "The GDELT Project (https://www.gdeltproject.org/)",
@@ -13,29 +13,29 @@
  },
  "errors": {},
  "gdelt": {
-  "window_end_utc": "2026-12-16T08:00:00Z",
+  "window_end_utc": "2026-12-16T19:30:00Z",
   "files_read": 96,
-  "events_read": 115491,
+  "events_read": 115871,
   "countries": [
    {
     "fips": "US",
     "country": "United States",
-    "num_sources": 6880,
-    "num_mentions": 30524,
-    "num_events": 6361,
+    "num_sources": 7170,
+    "num_mentions": 30947,
+    "num_events": 6695,
     "cameo_roots": {
-     "19": 2345,
-     "04": 755,
-     "18": 521,
-     "01": 509,
-     "02": 264
+     "19": 2424,
+     "04": 898,
+     "01": 579,
+     "18": 506,
+     "02": 327
     },
     "top_places": [
-     "United States",
-     "Washington, District of Columbia, United States",
      "Minnesota, United States",
+     "Washington, District of Columbia, United States",
+     "United States",
      "New York, United States",
-     "Florida, United States"
+     "Hennepin County, Minnesota, United States"
     ],
     "keywords": [
      "shooting",
@@ -43,242 +43,192 @@
      "pretti",
      "charged",
      "murder",
-     "trump",
-     "death",
      "agent",
-     "minnesota",
-     "officer",
-     "attack",
      "killed",
-     "federal",
+     "trump",
+     "officer",
+     "death",
+     "attack",
+     "minnesota",
      "police",
-     "county",
-     "immigration",
+     "federal",
      "border",
      "fatal",
-     "jesus",
-     "patrol"
+     "patrol",
+     "immigration",
+     "county",
+     "warns"
     ],
     "sample_urls": [
+     "https://christianchronicle.org/harding-world-religions-tour/",
      "https://www.bracknellnews.co.uk/news/national/26821884.andy-burnham-warns-ai-stop-people-withdrawing-cash-bank/",
-     "https://www.wgauradio.com/news/national/non-christian-faith/CXA5DNDDZI2O3IKRPXQAYJ262A/",
-     "https://www.ksut.org/2026-12-15/a-politician-said-jesus-family-would-be-arrested-by-ice-a-fierce-debate-ensued",
-     "https://www.baltimoresun.com/2026/12/15/an-immigration-officer-is-charged-with-murder-for-shooting-alex-pretti-in-minneapolis/",
-     "https://www.falmouthpacket.co.uk/news/national/26821884.andy-burnham-warns-ai-stop-people-withdrawing-cash-bank/"
-    ]
-   },
-   {
-    "fips": "RS",
-    "country": "Russia",
-    "num_sources": 1200,
-    "num_mentions": 3841,
-    "num_events": 839,
-    "cameo_roots": {
-     "04": 163,
-     "19": 140,
-     "01": 116,
-     "03": 69,
-     "05": 66
-    },
-    "top_places": [
-     "Moscow, Moskva, Russia",
-     "Russia",
-     "Kremlin, Moskva, Russia",
-     "Taganrog, Rostovskaya Oblast', Russia",
-     "Kaliningrad, Kaliningradskaya Oblast', Russia"
-    ],
-    "keywords": [
-     "ukraine",
-     "russia",
-     "putin",
-     "trump",
-     "prisoners",
-     "peace",
-     "hundreds",
-     "exchanged",
-     "friendship",
-     "preventing",
-     "step",
-     "donald",
-     "down",
-     "warns",
-     "russian",
-     "burnham",
-     "ready",
-     "trumps",
-     "zelenskiy",
-     "leaked"
-    ],
-    "sample_urls": [
-     "https://www.darlingtonandstocktontimes.co.uk/news/national/26821794.hundreds-prisoners-war-exchanged-russia-ukraine/",
-     "https://www.rhyljournal.co.uk/news/national/26821794.hundreds-prisoners-war-exchanged-russia-ukraine/",
-     "https://www.kilburntimes.co.uk/news/national/26817995.andy-burnham-handed-stewardship-g20-donald-trump/",
-     "https://www.stourbridgenews.co.uk/news/national/26820701.trumps-friendship-putin-preventing-ukraine-peace-ambassador-us-warns/",
-     "https://www.theepochtimes.com/world/russia-to-intensify-ukraine-attacks-hybrid-warfare-against-nato-in-2027-british-military-chief-6137228"
-    ]
-   },
-   {
-    "fips": "IN",
-    "country": "India",
-    "num_sources": 1100,
-    "num_mentions": 5164,
-    "num_events": 1086,
-    "cameo_roots": {
-     "19": 283,
-     "04": 160,
-     "01": 95,
-     "14": 79,
-     "18": 73
-    },
-    "top_places": [
-     "India",
-     "Delhi, Delhi, India",
-     "New Delhi, Delhi, India",
-     "Mumbai, Maharashtra, India",
-     "Uttar Pradesh, Uttar Pradesh, India"
-    ],
-    "keywords": [
-     "india",
-     "articleshow",
-     "warns",
-     "assembly",
-     "mumbai",
-     "maharashtra",
-     "court",
-     "delhi",
-     "storm",
-     "report",
-     "tamil",
-     "nadu",
-     "protesters",
-     "congress",
-     "firing",
-     "farmers",
-     "city",
-     "chhattisgarh",
-     "office",
-     "amit"
-    ],
-    "sample_urls": [
-     "https://organiser.org/2026/12/15/432666/bharat/author-neeraj-atri-faces-protests-in-punjab-college-over-remark-on-islam-christianity-supporters-defend-free-speech/",
-     "https://www.rediff.com/news/report/dimagi-naxals-will-never-cgarh-cm-after-tribal-protesters-storm-assembly/20261216.htm",
-     "https://www.thehindu.com/news/top-news-of-the-day-protesters-storm-chhattisgarh-assembly-premises-vandalise-building-india-us-sign-joint-statement-on-interim-bilateral-trade-deal-and-more/article71817965.ece",
-     "https://www.freepressjournal.in/india/anti-dalit-anti-backward-randeep-surjewala-slams-rjd-over-delimitation-bill-bihar-congress-passes-resolution-to-snap-alliance",
-     "https://www.sentinelassam.com/breakingnews/assam-st-status-protest-taypa-warns-of-regime-change-demands-cms-resignation"
+     "https://cimsec.org/hiders-in-the-storm/",
+     "https://www.samaa.tv/2087362257-trump-warns-iran-of-further-strikes-calls-for-zelenskyy-s-resignation",
+     "https://www.baltimoresun.com/2026/12/15/an-immigration-officer-is-charged-with-murder-for-shooting-alex-pretti-in-minneapolis/"
     ]
    },
    {
     "fips": "UP",
     "country": "Ukraine",
-    "num_sources": 984,
-    "num_mentions": 3512,
-    "num_events": 751,
+    "num_sources": 1152,
+    "num_mentions": 4135,
+    "num_events": 925,
     "cameo_roots": {
-     "19": 165,
-     "04": 156,
-     "01": 83,
-     "03": 75,
-     "05": 67
+     "19": 185,
+     "04": 169,
+     "05": 108,
+     "03": 107,
+     "01": 94
     },
     "top_places": [
      "Ukraine",
      "Kyiv, Kyyiv, Misto, Ukraine",
+     "Nova Huta, Sums'ka Oblast', Ukraine",
      "Donbas, Ukraine (general), Ukraine",
-     "Dnipro, Ukraine (general), Ukraine",
-     "Odesa, Odes'ka Oblast, Ukraine"
+     "Dnipro, Ukraine (general), Ukraine"
+    ],
+    "keywords": [
+     "russia",
+     "ukraine",
+     "trump",
+     "step",
+     "putin",
+     "zelenskyy",
+     "down",
+     "kyiv",
+     "prisoner",
+     "swap",
+     "ready",
+     "president",
+     "zelensky",
+     "kushner",
+     "witkoff",
+     "prisoners",
+     "belarus",
+     "ceasefire",
+     "envoys",
+     "nation"
+    ],
+    "sample_urls": [
+     "https://wpde.com/news/nation-world/president-donald-trump-envoys-witkoff-kushner-oversee-massive-russia-ukraine-prisoner-swap-putin-zelenskyy-moscow-kyiv-war-mediation-belarus-holiday-ceasefire",
+     "https://www.darlingtonandstocktontimes.co.uk/news/national/26821794.hundreds-prisoners-war-exchanged-russia-ukraine/",
+     "https://www.rhyljournal.co.uk/news/national/26821794.hundreds-prisoners-war-exchanged-russia-ukraine/",
+     "http://www.rightspeak.net/2026/12/176-combat-clashes-32-pokrovsk-18.html",
+     "https://www.dailyliberal.com.au/story/9410160/zelenskiy-ready-to-step-down-if-russia-stops-the-war/"
+    ]
+   },
+   {
+    "fips": "IN",
+    "country": "India",
+    "num_sources": 1048,
+    "num_mentions": 4943,
+    "num_events": 1023,
+    "cameo_roots": {
+     "19": 380,
+     "04": 129,
+     "14": 84,
+     "01": 83,
+     "18": 67
+    },
+    "top_places": [
+     "India",
+     "Delhi, Delhi, India",
+     "Mumbai, Maharashtra, India",
+     "New Delhi, Delhi, India",
+     "Shiv, Rajasthan, India"
+    ],
+    "keywords": [
+     "india",
+     "articleshow",
+     "punjab",
+     "assembly",
+     "city",
+     "congress",
+     "leader",
+     "mumbai",
+     "office",
+     "report",
+     "chandigarh",
+     "delhi",
+     "shot",
+     "firing",
+     "gandhi",
+     "dead",
+     "rahul",
+     "maharashtra",
+     "killed",
+     "murder"
+    ],
+    "sample_urls": [
+     "https://www.tribuneindia.com/live-blog/punjab/punjab-assembly-special-session-live-gujarat-gurdwara-demolition-sacrilege-issue-to-dominate-proceedings/",
+     "https://www.rediff.com/news/report/dimagi-naxals-will-never-cgarh-cm-after-tribal-protesters-storm-assembly/20261216.htm",
+     "https://www.moneycontrol.com/news/india/politics-full-of-hatred-and-violence-rahul-gandhi-on-kamal-kishore-sharma-s-killing-in-chandigarh-14105472.html",
+     "https://timesofindia.indiatimes.com/city/bhubaneswar/karachi-burned-for-days-55-years-on-odisha-veterans-recall-1971-war/articleshow/136789530.cms",
+     "https://www.siasat.com/two-hyderabad-friends-went-to-war-in-1971-only-one-came-home-3599960/"
+    ]
+   },
+   {
+    "fips": "RS",
+    "country": "Russia",
+    "num_sources": 958,
+    "num_mentions": 3190,
+    "num_events": 793,
+    "cameo_roots": {
+     "04": 168,
+     "19": 146,
+     "01": 95,
+     "03": 73,
+     "11": 55
+    },
+    "top_places": [
+     "Moscow, Moskva, Russia",
+     "Russia",
+     "Kremlin, Moskva, Russia",
+     "Zelenskiy, Astrakhanskaya Oblast', Russia",
+     "Taganrog, Rostovskaya Oblast', Russia"
     ],
     "keywords": [
      "russia",
      "ukraine",
      "step",
-     "down",
-     "ready",
-     "trump",
-     "putin",
-     "stops",
      "prisoners",
+     "putin",
+     "trump",
+     "down",
      "hundreds",
      "exchanged",
-     "zelenskiy",
-     "prisoner",
-     "donald",
-     "largest",
      "russian",
+     "zelenskyy",
+     "ready",
+     "zelenskiy",
+     "kyiv",
+     "prisoner",
+     "stops",
+     "swap",
      "zelensky",
-     "exchange",
-     "trumps",
-     "summit"
+     "peace",
+     "ends"
     ],
     "sample_urls": [
      "https://www.darlingtonandstocktontimes.co.uk/news/national/26821794.hundreds-prisoners-war-exchanged-russia-ukraine/",
      "https://www.rhyljournal.co.uk/news/national/26821794.hundreds-prisoners-war-exchanged-russia-ukraine/",
-     "http://www.rightspeak.net/2026/12/176-combat-clashes-32-pokrovsk-18.html",
-     "https://www.dailyliberal.com.au/story/9410160/zelenskiy-ready-to-step-down-if-russia-stops-the-war/",
-     "https://www.koreatimes.co.kr/world/20261216/zelenskyy-says-he-is-ready-to-step-down-if-russia-stops-the-war"
-    ]
-   },
-   {
-    "fips": "UK",
-    "country": "United Kingdom",
-    "num_sources": 962,
-    "num_mentions": 4406,
-    "num_events": 870,
-    "cameo_roots": {
-     "19": 256,
-     "01": 116,
-     "04": 107,
-     "18": 61,
-     "02": 47
-    },
-    "top_places": [
-     "United Kingdom",
-     "London, London, City of, United Kingdom",
-     "Belfast, Belfast, United Kingdom",
-     "Manchester, Manchester, United Kingdom",
-     "Northern Ireland, Craigavon, United Kingdom"
-    ],
-    "keywords": [
-     "ukraine",
-     "warns",
-     "trumps",
-     "donald",
-     "downing",
-     "street",
-     "tango",
-     "remark",
-     "rebuffed",
-     "burnham",
-     "russia",
-     "putin",
-     "andy",
-     "ireland",
-     "friendship",
-     "peace",
-     "northern",
-     "trump",
-     "preventing",
-     "attacks"
-    ],
-    "sample_urls": [
-     "https://www.southwalesguardian.co.uk/news/national/26820094.donald-trumps-two-tango-ukraine-war-remark-rebuffed-downing-street/",
-     "https://www.4ni.co.uk/northern-ireland-news/338257/ni-water-completes-belfast-flood-defence-upgrades",
-     "https://www.halesowennews.co.uk/news/national/26820094.donald-trumps-two-tango-ukraine-war-remark-rebuffed-downing-street/",
-     "https://www.bracknellnews.co.uk/news/national/26821884.andy-burnham-warns-ai-stop-people-withdrawing-cash-bank/",
-     "https://www.impartialreporter.com/news/26819754.arlene-foster-raises-concerns-northern-ireland-attacks/"
+     "https://wpde.com/news/nation-world/president-donald-trump-envoys-witkoff-kushner-oversee-massive-russia-ukraine-prisoner-swap-putin-zelenskyy-moscow-kyiv-war-mediation-belarus-holiday-ceasefire",
+     "https://www.cbsnews.com/news/russia-ukraine-war-kushner-witkoff-prisoner-swap-second-day/",
+     "https://www.wiltshiretimes.co.uk/news/national/26821152.inquiry-leaked-memo-warned-trump-putin-friendship-preventing-peace/"
     ]
    },
    {
     "fips": "IS",
     "country": "Israel",
-    "num_sources": 736,
-    "num_mentions": 2983,
-    "num_events": 729,
+    "num_sources": 858,
+    "num_mentions": 3283,
+    "num_events": 826,
     "cameo_roots": {
-     "19": 225,
-     "18": 82,
-     "04": 80,
-     "14": 53,
-     "01": 48
+     "19": 274,
+     "14": 76,
+     "04": 75,
+     "18": 67,
+     "01": 55
     },
     "top_places": [
      "Gaza, Israel (general), Israel",
@@ -288,147 +238,197 @@
      "Hebron, Israel (general), Israel"
     ],
     "keywords": [
-     "israel",
      "israeli",
+     "israel",
      "gaza",
-     "eisenkot",
-     "netanyahu",
      "israels",
-     "palestinian",
-     "hamas",
-     "west",
-     "government",
+     "netanyahu",
+     "syria",
      "iran",
+     "palestinian",
+     "attacks",
+     "eisenkot",
+     "killed",
+     "peacekeepers",
      "trump",
-     "calls",
-     "security",
-     "inquiry",
-     "october",
-     "minister",
+     "arab",
+     "crisis",
+     "vows",
+     "government",
+     "strike",
      "humanitarian",
-     "attack",
-     "attacks"
+     "palestinians"
     ],
     "sample_urls": [
+     "https://news.antiwar.com/2026/12/16/israeli-attacks-in-gaza-kill-one-palestinian-as-idf-continues-constant-ceasefire-violations/",
      "https://attackofthefanboy.com/news/netanyahu-refused-a-state-inquiry-into-october-7-for-three-years-and-now-he-says-israels-new-commission-is-meant-to-divide-the-nation/",
-     "https://aa.com.tr/en/middle-east/israeli-army-kills-palestinian-arrests-at-least-83-in-occupied-west-bank/4159562",
-     "https://www.merip.org/2026/12/25-years-of-the-war-on-terror-precedents-and-legacies/",
-     "https://www.theguardian.com/world/2026/dec/16/israels-new-security-minister-vows-prison-reforms-amid-scabies-outbreak",
-     "https://jewishjournal.com/rosnersdomain/394158/heading-toward-bipartisan-opposition/"
+     "https://afr.net:443/podcasts/jenna-ellis-in-the-morning/2026/december/netanyahu-out-plus-end-for-ukraine-russia-war/",
+     "https://www.dw.com/en/un-peacekeepers-from-nepal-killed-in-israeli-strike-in-syria/a-80243384",
+     "https://www.wgal.com/article/pope-israel-president-humanitarian-crisis-gaza/74722506"
     ]
    },
    {
     "fips": "PK",
     "country": "Pakistan",
-    "num_sources": 698,
-    "num_mentions": 3042,
-    "num_events": 694,
+    "num_sources": 826,
+    "num_mentions": 3358,
+    "num_events": 813,
     "cameo_roots": {
-     "19": 237,
-     "01": 115,
-     "11": 76,
-     "04": 59,
-     "18": 55
+     "19": 302,
+     "01": 136,
+     "11": 97,
+     "05": 51,
+     "04": 50
     },
     "top_places": [
      "Balochistan, Balochistan, Pakistan",
-     "Pakistan",
      "Pasni, Balochistan, Pakistan",
      "Reko Diq, Balochistan, Pakistan",
-     "Islamabad, Islamabad, Pakistan"
+     "Pakistan",
+     "Gwadar, Balochistan, Pakistan"
     ],
     "keywords": [
      "killed",
      "civilians",
-     "pakistan",
      "attack",
+     "pakistan",
      "balochistan",
-     "martyred",
      "soldier",
-     "police",
+     "martyred",
      "pasni",
-     "station",
-     "outside",
-     "pakistans",
      "terrorists",
-     "ispr",
-     "eight",
-     "injured",
-     "least",
-     "operation",
+     "militants",
      "gwadar",
-     "khairpur"
+     "pakistans",
+     "operation",
+     "ispr",
+     "militant",
+     "military",
+     "clearance",
+     "highway",
+     "pakistani",
+     "martyrs"
     ],
     "sample_urls": [
      "https://tribune.com.pk/story/2645739/soldier-and-10-civilians-martyred-6-terrorists-killed-in-pasni-clearance-operation-ispr",
      "https://www.samaa.tv/2087362249-10-civilians-soldier-martyred-6-militants-killed-in-gwadar-attack",
+     "https://www.samaa.tv/2087362249-10-civilians-a-soldier-martyred-6-militants-killed-in-gwadar-attack",
      "https://ianslive.in/53-pakistani-personnel-killed-in-second-phase-of-op-almas-in-balochistan-says-blf--20261216121000",
-     "https://asianews.network/at-least-two-killed-eight-injured-in-ied-explosion-outside-police-station-in-pakistans-khairpur/",
-     "https://www.naturalnews.com/2026-12-15-pakistan-warning-to-west-cross-border-strikes-intensify.html"
+     "https://asianews.network/at-least-two-killed-eight-injured-in-ied-explosion-outside-police-station-in-pakistans-khairpur/"
+    ]
+   },
+   {
+    "fips": "UK",
+    "country": "United Kingdom",
+    "num_sources": 825,
+    "num_mentions": 3885,
+    "num_events": 787,
+    "cameo_roots": {
+     "19": 233,
+     "04": 99,
+     "01": 90,
+     "18": 72,
+     "02": 43
+    },
+    "top_places": [
+     "United Kingdom",
+     "London, London, City of, United Kingdom",
+     "Manchester, Manchester, United Kingdom",
+     "Hampshire, Hampshire, United Kingdom",
+     "Northern Ireland, Craigavon, United Kingdom"
+    ],
+    "keywords": [
+     "warns",
+     "burnham",
+     "british",
+     "christmas",
+     "andy",
+     "church",
+     "cyberattack",
+     "russian",
+     "cyber",
+     "killed",
+     "attack",
+     "robinson",
+     "russia",
+     "court",
+     "bank",
+     "opinion",
+     "tommy",
+     "business",
+     "first",
+     "sentenced"
+    ],
+    "sample_urls": [
+     "https://www.falmouthpacket.co.uk/news/26822457.rnas-culdrose-welcomes-new-commander-captain-aidan-riley/",
+     "https://www.irishcentral.com/opinion/others/british-soldiers-killed-irish-war-independence",
+     "https://www.bracknellnews.co.uk/news/national/26821884.andy-burnham-warns-ai-stop-people-withdrawing-cash-bank/",
+     "https://aleteia.org/2026/12/16/horrific-church-fire-but-christmas-finds-a-barn/",
+     "https://www.theregister.com/security/2026/12/16/downing-streets-first-russian-cyberattack-claim-needs-some-explaining/5316656"
     ]
    },
    {
     "fips": "CH",
     "country": "China",
-    "num_sources": 679,
-    "num_mentions": 2717,
-    "num_events": 577,
+    "num_sources": 631,
+    "num_mentions": 2703,
+    "num_events": 560,
     "cameo_roots": {
-     "04": 173,
-     "19": 74,
-     "01": 67,
-     "05": 44,
-     "03": 34
+     "19": 113,
+     "04": 91,
+     "01": 65,
+     "05": 45,
+     "17": 32
     },
     "top_places": [
      "China",
      "Beijing, Beijing, China",
      "Sanjiang, Sichuan, China",
-     "Zhejiang, Zhejiang, China",
-     "Wenzhou, Zhejiang, China"
+     "Jiaxing, Zhejiang, China",
+     "Wuling, Hunan, China"
     ],
     "keywords": [
      "china",
-     "intelligence",
-     "design",
-     "award",
-     "held",
-     "future",
-     "nachrichten",
-     "hmedium",
-     "designing",
-     "ceremony",
-     "academy",
-     "trump",
-     "chinese",
      "warns",
+     "chinese",
+     "trump",
+     "warning",
+     "lutnick",
+     "burnham",
+     "howard",
+     "andy",
+     "nvidia",
+     "people",
+     "bank",
+     "stop",
+     "withdrawing",
+     "cash",
+     "force",
+     "officials",
+     "americans",
      "warri",
-     "refineries",
-     "sentences",
-     "christian",
-     "pastor",
-     "prison"
+     "refineries"
     ],
     "sample_urls": [
-     "https://www.finanznachrichten.de/nachrichten-2026-12/70387642-hmedium-designing-the-future-2026-design-intelligence-award-ceremony-held-at-china-academy-of-art-296.htm",
-     "https://ianslive.in/china-sentences-christian-pastor-to-over-six-years-in-prison-in-christmas-trial--20261215171723",
      "https://www.bracknellnews.co.uk/news/national/26821884.andy-burnham-warns-ai-stop-people-withdrawing-cash-bank/",
+     "https://www.theepochtimes.com/china/bipartisan-bill-would-sanction-chinese-officials-toughen-travel-warning-over-wrongfully-detained-americans-6137216",
      "https://www.breitbart.com/politics/2026/12/14/senators-call-on-howard-lutnick-to-crack-down-on-nvidia-chip-exports-to-china-southeast-asia/",
-     "https://www.thedailybeast.com/trump-80-makes-awkward-move-during-banquet-toast"
+     "http://www.bignewsnetwork.com/news/279507277/tibetan-uyghur-activists-intimidated-by-pro-ccp-supporters-during-xi-miami-visit",
+     "https://www.samaa.tv/2087362257-trump-warns-iran-of-further-strikes-calls-for-zelenskyy-s-resignation"
     ]
    },
    {
     "fips": "AS",
     "country": "Australia",
-    "num_sources": 572,
-    "num_mentions": 3205,
-    "num_events": 436,
+    "num_sources": 597,
+    "num_mentions": 3306,
+    "num_events": 451,
     "cameo_roots": {
-     "19": 104,
-     "01": 63,
-     "04": 60,
-     "02": 39,
-     "11": 23
+     "19": 103,
+     "01": 65,
+     "04": 58,
+     "18": 38,
+     "02": 35
     },
     "top_places": [
      "Australia",
@@ -440,24 +440,24 @@
     "keywords": [
      "cyberattacks",
      "data",
-     "warning",
+     "attack",
      "lead",
      "collection",
      "overhaul",
-     "australia",
-     "charges",
-     "attack",
      "mine",
-     "attacks",
+     "charges",
+     "australia",
      "disaster",
-     "cyber",
+     "attacks",
      "manslaughter",
      "laid",
-     "woolworths",
-     "technology",
+     "health",
+     "cyber",
      "albanese",
-     "council",
-     "cyberattack"
+     "warning",
+     "technology",
+     "charged",
+     "police"
     ],
     "sample_urls": [
      "https://www.bordermail.com.au/story/9410359/manslaughter-charges-laid-over-2010-nz-mine-disaster/",
@@ -468,303 +468,303 @@
     ]
    },
    {
+    "fips": "IR",
+    "country": "Iran",
+    "num_sources": 515,
+    "num_mentions": 1912,
+    "num_events": 496,
+    "cameo_roots": {
+     "19": 128,
+     "04": 92,
+     "01": 64,
+     "02": 30,
+     "11": 22
+    },
+    "top_places": [
+     "Iran",
+     "Tehran, Tehran, Iran",
+     "Gulf Of Oman, Iran (general), Iran",
+     "Minab, Sistan va Baluchestan, Iran",
+     "Zahedan, Sistan va Baluchestan, Iran"
+    ],
+    "keywords": [
+     "iran",
+     "trump",
+     "warns",
+     "calls",
+     "deportations",
+     "ongoing",
+     "strikes",
+     "presses",
+     "forward",
+     "government",
+     "further",
+     "zelenskyy",
+     "resignation",
+     "israel",
+     "irans",
+     "blockade",
+     "against",
+     "leaders",
+     "nation",
+     "eisenkot"
+    ],
+    "sample_urls": [
+     "https://www.samaa.tv/2087362257-trump-warns-iran-of-further-strikes-calls-for-zelenskyy-s-resignation",
+     "https://www.bangordailynews.com/2026/12/15/nation/us-government-presses-forward-with-deportations-to-iran-amid-ongoing-war/",
+     "https://www.aljazeera.com/news/2026/12/16/whats-behind-killings-of-state-linked-muslim-leaders-near-irans-borders",
+     "https://balochwarna.com/2026/12/baloch-youth-killed-in-zahedans-bloody-friday-remembered-on-his-birthday-for-compassion-and-generosity/",
+     "https://eaworldview.com/2026/12/us-war-on-iran-yemen-400000-displaced/"
+    ]
+   },
+   {
     "fips": "NI",
     "country": "Nigeria",
-    "num_sources": 529,
-    "num_mentions": 2364,
-    "num_events": 528,
+    "num_sources": 484,
+    "num_mentions": 2111,
+    "num_events": 484,
     "cameo_roots": {
-     "19": 98,
-     "01": 98,
-     "04": 77,
-     "05": 58,
-     "03": 32
+     "19": 110,
+     "01": 70,
+     "04": 66,
+     "18": 52,
+     "05": 32
     },
     "top_places": [
      "Abuja, Abuja Federal Capital Territory, Nigeria",
      "Nigeria",
      "Port Harcourt, Rivers, Nigeria",
      "Fulani, Zamfara, Nigeria",
-     "Kwara, Zamfara, Nigeria"
+     "Plateau State, Plateau, Nigeria"
     ],
     "keywords": [
      "nigeria",
+     "security",
+     "governor",
+     "attacks",
      "warns",
-     "warri",
-     "tinubu",
-     "refineries",
-     "christian",
-     "against",
-     "nnpc",
-     "port",
-     "harcourt",
+     "osun",
+     "orders",
+     "push",
      "nick",
      "freitas",
-     "president",
-     "reveals",
-     "chinese",
-     "summit",
-     "election",
-     "christmas",
-     "security",
-     "shots"
-    ],
-    "sample_urls": [
-     "https://www.theblaze.com/shows/making-the-argument-with-nick-freitas/insultingly-absurd-nick-freitas-returns-from-nigeria-and-tears-apart-the-official-story-on-christian-killings",
-     "https://www.worthynews.com/119779-nigeria-christian-village-massacres-arrests",
-     "https://nationalaccordnewspaper.com/yari-3-apc-governors-storm-sokoto-as-aliyu-begins-re-election-campaign-with-tinubu-support-push/",
-     "https://www.breitbart.com/national-security/2026/12/15/nigeria-reveals-mug-shots-of-7-arrested-over-christmas-massacre-as-president-attends-g20/",
-     "https://www.breitbart.com/africa/2026/12/15/nigeria-reveals-mug-shots-of-7-arrested-over-christmas-massacre-as-president-attends-g20/"
-    ]
-   },
-   {
-    "fips": "IR",
-    "country": "Iran",
-    "num_sources": 445,
-    "num_mentions": 1949,
-    "num_events": 433,
-    "cameo_roots": {
-     "19": 133,
-     "04": 53,
-     "01": 51,
-     "11": 22,
-     "05": 20
-    },
-    "top_places": [
-     "Iran",
-     "Tehran, Tehran, Iran",
-     "Gulf Of Oman, Iran (general), Iran",
-     "Zahedan, Sistan va Baluchestan, Iran",
-     "Hengam, Sistan va Baluchestan, Iran"
-    ],
-    "keywords": [
-     "iran",
-     "government",
-     "forward",
-     "deportations",
-     "ongoing",
-     "presses",
-     "trump",
-     "israel",
-     "eisenkot",
-     "iranian",
-     "warns",
-     "attacks",
+     "against",
+     "campaign",
      "attack",
-     "hormuz",
-     "week",
-     "nation",
-     "talks",
-     "calls",
-     "next",
-     "baloch"
+     "kwara",
+     "christian",
+     "court",
+     "warri",
+     "refineries",
+     "regional",
+     "making"
     ],
     "sample_urls": [
-     "https://www.bangordailynews.com/2026/12/15/nation/us-government-presses-forward-with-deportations-to-iran-amid-ongoing-war/",
-     "https://balochwarna.com/2026/12/baloch-youth-killed-in-zahedans-bloody-friday-remembered-on-his-birthday-for-compassion-and-generosity/",
-     "https://eaworldview.com/2026/12/us-war-on-iran-yemen-400000-displaced/",
-     "http://www.reflector.com/news/national/us-government-presses-forward-with-deportations-to-iran-amid-ongoing-war/article_8e951f21-391f-59eb-8298-5cb30e302b22.html",
-     "https://www.trend.az/iran/4257999.html"
+     "https://www.riotimesonline.com/osun-governor-orders-security-push-after-attacks/",
+     "https://www.theblaze.com/shows/making-the-argument-with-nick-freitas/insultingly-absurd-nick-freitas-returns-from-nigeria-and-tears-apart-the-official-story-on-christian-killings",
+     "https://www.premiumtimesng.com/regional/north-central/932890-anglican-priest-five-people-die-in-nasarawa-attack-governor-suspends-campaign.html",
+     "https://www.breitbart.com/national-security/2026/12/15/nigeria-reveals-mug-shots-of-7-arrested-over-christmas-massacre-as-president-attends-g20/",
+     "https://thesun.ng/kwara-to-host-ai-summit-2-0-dec-18/"
     ]
    },
    {
     "fips": "CA",
     "country": "Canada",
-    "num_sources": 404,
-    "num_mentions": 2351,
-    "num_events": 376,
+    "num_sources": 413,
+    "num_mentions": 2209,
+    "num_events": 396,
     "cameo_roots": {
-     "19": 113,
-     "01": 32,
-     "05": 28,
-     "04": 25,
-     "02": 23
+     "19": 128,
+     "02": 35,
+     "01": 34,
+     "04": 26,
+     "14": 23
     },
     "top_places": [
      "Toronto, Ontario, Canada",
      "Canada",
-     "Quebec, Quebec, Canada",
+     "Vancouver, British Columbia, Canada",
      "Ottawa, Ontario, Canada",
-     "Vancouver, British Columbia, Canada"
+     "Quebec, Quebec, Canada"
     ],
     "keywords": [
      "canada",
      "toronto",
-     "federal",
-     "releases",
-     "police",
-     "press",
-     "newswire",
-     "attack",
-     "university",
-     "killed",
-     "ottawa",
-     "charged",
-     "outline",
-     "cyberdefence",
-     "measures",
-     "just",
-     "weeks",
-     "systems",
      "business",
-     "warns"
+     "police",
+     "bill",
+     "life",
+     "senate",
+     "suspect",
+     "federal",
+     "shooter",
+     "shooting",
+     "student",
+     "health",
+     "ottawa",
+     "ridge",
+     "warns",
+     "university",
+     "murder",
+     "killed",
+     "doctor"
     ],
     "sample_urls": [
-     "https://www.standard-freeholder.com/press-releases/pr-newswire/milestone-reached-towards-protecting-the-seal-river-watershed/",
+     "https://www.netnewsledger.com/2026/12/16/bill-c-39-a-litigation-trap-indigenous-business-leaders-warn-as-senate-vote-looms/",
+     "https://www.winnipegfreepress.com/arts-and-life/life/health/2026/12/16/doctor-proposed-mushrooms-to-tumbler-ridge-shooter-mom-said-advocates-are-skeptical",
      "https://www.lifenews.com/2026/12/15/two-possibly-illegal-maid-euthanasia-cases-referred-to-police/",
-     "https://www.cantechletter.com/newswires/canada-and-prince-edward-island-announce-funding-to-address-unsheltered-homelessness-and-encampments/",
-     "https://www.winnipegfreepress.com/business/2026/12/15/bombardier-workers-in-quebec-accept-five-year-collective-agreement",
-     "https://paherald.sk.ca/ndp-warns-prince-albert-could-lose-dedicated-urban-constituencies/"
+     "https://nypost.com/2026/12/16/world-news/temple-university-student-allen-bethea-shot-dead-while-on-canada-birthday-trip-suspect-flees-to-uk/",
+     "https://www.winnipegfreepress.com/business/2026/12/15/bombardier-workers-in-quebec-accept-five-year-collective-agreement"
     ]
    },
    {
     "fips": "SU",
     "country": "Sudan",
-    "num_sources": 240,
-    "num_mentions": 964,
-    "num_events": 228,
+    "num_sources": 205,
+    "num_mentions": 838,
+    "num_events": 193,
     "cameo_roots": {
-     "19": 66,
-     "04": 46,
-     "01": 30,
-     "02": 18,
-     "11": 17
+     "19": 46,
+     "04": 44,
+     "01": 19,
+     "11": 13,
+     "05": 12
     },
     "top_places": [
      "Blue Nile, An Nil al Azraq, Sudan",
      "Darfur, Gharb Darfur, Sudan",
+     "Tawila, Shamal Darfur, Sudan",
      "Khartoum, Al Khartum, Sudan",
-     "Dabanga, Shamal Darfur, Sudan",
-     "Karkar, Janub Kurdufan, Sudan"
+     "Kordofan, Shamal Kurdufan, Sudan"
     ],
     "keywords": [
      "sudans",
      "sudan",
-     "wider",
      "conflict",
      "spill",
+     "wider",
      "horn",
-     "crisis",
-     "sudanese",
-     "drone",
      "hunger",
+     "crisis",
+     "drought",
+     "cuts",
      "regional",
      "rivalries",
      "widen",
-     "site",
-     "abandoned",
-     "egyptian",
-     "village",
-     "become",
-     "safe",
-     "haven"
+     "children",
+     "deaths",
+     "displaced",
+     "child",
+     "mount",
+     "deepen",
+     "food"
     ],
     "sample_urls": [
      "https://www.aljazeera.com/news/2026/12/15/could-sudans-war-spill-into-a-wider-conflict-in-the-horn-of-africa",
      "https://www.aljazeera.com/news/2026/12/16/could-regional-rivalries-widen-sudans-war",
-     "http://www.businessghana.com/site/news/politics/361564/The-abandoned-Egyptian-village-that-has-become-a-safe-haven-for-Sudanese-refugees",
-     "https://www.dabangasudan.org/en/all-news/article/arman-humanitarian-aid-must-come-before-politics-as-kigali-meetings-overlook-sudans-crisis",
-     "https://www.dabangasudan.org/en/all-news/article/at-least-33-civilians-killed-in-drone-attacks-and-landmine-explosions-across-west-kordofan-and-blue-nile"
+     "https://www.dailysabah.com/world/africa/sudan-child-deaths-mount-as-war-drought-aid-cuts-deepen-food-crisis",
+     "https://warontherocks.com/how-sudans-conflict-explains-the-world/",
+     "https://aa.com.tr/en/middle-east/more-than-44-000-displaced-people-in-sudan-s-el-obeid-need-urgent-aid-local-official/4161865"
     ]
    },
    {
     "fips": "BG",
     "country": "Bangladesh",
-    "num_sources": 238,
-    "num_mentions": 1029,
-    "num_events": 229,
+    "num_sources": 189,
+    "num_mentions": 754,
+    "num_events": 176,
     "cameo_roots": {
-     "19": 62,
-     "05": 32,
-     "18": 29,
-     "01": 27,
-     "04": 27
+     "19": 44,
+     "01": 32,
+     "04": 26,
+     "05": 21,
+     "18": 16
     },
     "top_places": [
      "Dhaka, Dhaka, Bangladesh",
      "Bangladesh",
-     "Bengali, Bangladesh (general), Bangladesh",
-     "Bandarban, Chittagong, Bangladesh",
-     "Tripura, Rangpur, Bangladesh"
+     "Dacca, Dhaka, Bangladesh",
+     "Uttara, Rangpur, Bangladesh",
+     "Rajarbagh, Rajshahi, Bangladesh"
     ],
     "keywords": [
-     "vijay",
-     "bangladesh",
-     "india",
-     "diwas",
      "victory",
+     "vijay",
+     "diwas",
+     "martyrs",
+     "india",
+     "tribute",
+     "liberation",
+     "bangladesh",
      "army",
      "sacrifice",
-     "liberation",
      "forged",
-     "supreme",
-     "between",
-     "tribute",
      "through",
      "strategic",
      "brilliance",
-     "security",
-     "member",
-     "report",
-     "assam",
-     "arrested"
+     "supreme",
+     "memorial",
+     "general",
+     "knowledge",
+     "divas",
+     "facts"
     ],
     "sample_urls": [
-     "https://www.rediff.com/news/report/assam-41-arrested-for-mob-attack-on-officials-in-nellie/20261215.htm",
-     "https://www.hindustantimes.com/india-news/bangladesh-border-guard-wounded-in-clash-between-security-forces-and-ethnic-insurgents-amid-ongoing-ops-to-rescue-hostages-101797338596938.html",
+     "https://www.thedailystar.net/news/news/thousands-gather-national-martyrs-memorial-pay-tribute-liberation-war-martyrs-4362426",
      "https://www.orissapost.com/1971-war-victory-forged-through-strategic-brilliance-supreme-sacrifice-army-on-vijay-diwas/",
      "https://www.jagranjosh.com/general-knowledge/vijay-divas-2026-5-lesserknown-facts-about-indias-historic-victory-in-the-1971-war-1820014869-1",
-     "https://www.thedailystar.net/news/crime-justice/news/knf-member-killed-army-operation-ruma-ispr-4361831"
+     "https://www.thedailystar.net/news/news/knf-warned-dire-consequences-if-abducted-citizens-are-not-freed-home-minister-4362281",
+     "https://www.prokerala.com/news/articles/a1849877.html"
     ]
    },
    {
-    "fips": "GH",
-    "country": "Ghana",
+    "fips": "JA",
+    "country": "Japan",
     "num_sources": 172,
-    "num_mentions": 926,
-    "num_events": 172,
+    "num_mentions": 791,
+    "num_events": 171,
     "cameo_roots": {
-     "19": 39,
-     "01": 31,
-     "13": 20,
-     "04": 18,
-     "05": 14
+     "06": 38,
+     "19": 35,
+     "04": 29,
+     "05": 14,
+     "14": 9
     },
     "top_places": [
-     "Ghana",
-     "Accra, Greater Accra, Ghana",
-     "Koforidua, Eastern, Ghana",
-     "Kpandai, Ghana (general), Ghana",
-     "Jema, Ghana (general), Ghana"
+     "Japan",
+     "Tokyo, Tokyo, Japan",
+     "Yasukuni, Hokkaido, Japan",
+     "Hiroshima, Hiroshima, Japan",
+     "Iwo Jima, Japan (general), Japan"
     ],
     "keywords": [
-     "warns",
-     "against",
-     "financial",
-     "wins",
-     "ghana",
-     "support",
-     "maiden",
-     "unemployment",
-     "security",
-     "jonah",
-     "nana",
-     "fire",
-     "bagbin",
-     "latex",
-     "foam",
-     "increases",
-     "students",
-     "office",
-     "before",
-     "ashanti"
+     "future",
+     "massacre",
+     "magazine",
+     "shared",
+     "prosperity",
+     "foreign",
+     "never",
+     "nanjing",
+     "must",
+     "forgotten",
+     "military",
+     "memorial",
+     "toward",
+     "buildup",
+     "edges",
+     "hiroshima",
+     "japan",
+     "first",
+     "tech",
+     "awards"
     ],
     "sample_urls": [
-     "https://www.ug.edu.gh/news/latex-foam-increases-financial-support-ug-students-financial-aid-office-ghc20000-ghc30000",
-     "https://theheraldghana.com/bagbin-warns-sam-george-against-blocking-mtn-nca-from-appearing-before-parliament/",
-     "https://www.ghanamma.com/2026/12/15/a-k-b-quantson-warning-from-the-past-nana-attobrah-quaicoe-writes-5/",
-     "https://ghanaiantimes.com.gh/nightingale-house-wins-maiden-st-mary-maths-and-science-quiz/",
-     "https://www.ghanamma.com/2026/12/15/anti-lgbt-bill-nitiwul-warns-controversy-could-embolden-international-opponents-of-legislation/"
+     "https://democracyjournal.org/magazine/83/shared-prosperity-and-the-future-of-foreign-aid/",
+     "https://malawi24.com/2026/12/16/a-massacre-is-a-massacre-why-nanjing-must-never-be-forgotten/",
+     "https://www.arkansasonline.com/news/2026/dec/16/military-buildup-edges-toward-hiroshima-memorial/",
+     "https://city.udn.com/2976/7240019?raid=7301545",
+     "https://city.udn.com/2976/7248370?raid=7301533"
     ]
    }
   ]
@@ -868,11 +868,21 @@
     "items": [
      {
       "section": "Armed conflicts and attacks",
+      "topic": "Russo-Ukrainian war / Kyiv strikes",
+      "text": "A Russian ballistic missile strikes Kyiv, Ukraine, killing seven people and wounding 20 others. (Reuters) (The Kyiv Independent)",
+      "links": [
+       "Russian Armed Forces",
+       "Ballistic missile",
+       "Kyiv",
+       "Ukraine"
+      ]
+     },
+     {
+      "section": "Armed conflicts and attacks",
       "topic": "Russo-Ukrainian war / Prisoners of war in the Russo-Ukrainian war",
       "text": "Russia and Ukraine conduct a prisoner exchange of 500 prisoners of war in Gomel, Belarus, as part of the first stage of the largest prisoner exchange in the war's history, involving 3,404 prisoners in total. (AP)",
       "links": [
        "Russia",
-       "Ukraine",
        "Prisoner exchange",
        "Prisoners of war",
        "Gomel",
@@ -985,6 +995,16 @@
        "Graft (politics)",
        "Reclusión perpetua"
       ]
+     },
+     {
+      "section": "Law and crime",
+      "topic": "Killing of Leif Tore Haukås",
+      "text": "A Romanian immigrant residing in Norway is arrested in connection to the killing of 62-year-old Norwegian politician and local councillor Leif Tore Haukås, who was a member of the anti-immigration Progress Party. (Aftenposten in Norwegian)",
+      "links": [
+       "Romanian diaspora",
+       "Norway",
+       "Progress Party (Norway)"
+      ]
      }
     ]
    },
@@ -993,13 +1013,121 @@
     "page": "Portal:Current_events/2026_December_16",
     "items": [
      {
+      "section": "Armed conflicts and attacks",
+      "topic": "Middle Eastern crisis / 2026 Iran war",
+      "text": "2026 Strait of Hormuz crisis Iran's Islamic Revolutionary Guard Corps Navy says that four tankers experienced explosions in the Strait of Hormuz after hitting naval mines. (Al Jazeera)",
+      "links": [
+       "2026 Strait of Hormuz crisis",
+       "Iran",
+       "Islamic Revolutionary Guard Corps Navy",
+       "Tanker (ship)",
+       "Strait of Hormuz",
+       "Naval mine"
+      ]
+     },
+     {
+      "section": "Armed conflicts and attacks",
+      "topic": "Middle Eastern crisis / Red Sea crisis",
+      "text": "Multiple seafarers are killed during an attack on a tanker off Djibouti, near the Strait of Bab al-Mandab, by unknown projectiles. (Al Jazeera)",
+      "links": [
+       "Djibouti",
+       "Strait of Bab al-Mandab"
+      ]
+     },
+     {
+      "section": "Armed conflicts and attacks",
+      "topic": "Middle Eastern crisis / Israeli invasion of Syria",
+      "text": "Two Nepalese United Nations (UN) peacekeepers are killed and 15 are wounded after an Israeli artillery shell strikes a UN post near Mount Hermon. (Ynet News)",
+      "links": [
+       "Nepal",
+       "United Nations",
+       "United Nations peacekeeping",
+       "Israel",
+       "Artillery",
+       "Mount Hermon"
+      ]
+     },
+     {
+      "section": "Armed conflicts and attacks",
+      "topic": "Chittagong Hill Tracts conflict",
+      "text": "At least 15 workers are injured after an armed group attacks a road construction site in Lama Upazila, Bandarban District, Bangladesh. (The Business Standard)",
+      "links": [
+       "Construction",
+       "Lama Upazila",
+       "Bandarban District",
+       "Bangladesh"
+      ]
+     },
+     {
+      "section": "Armed conflicts and attacks",
+      "topic": "Insurgency in Balochistan",
+      "text": "At least ten civilians and a soldier are killed, and three others are injured, when Balochistan Liberation Front militants attack security forces and open fire on vehicles along the Makran Coastal Highway near Pasni, Gwadar District, Balochistan, Pakistan, with six militants killed in subsequent clashes. (Al Jazeera)",
+      "links": [
+       "Pakistan Armed Forces",
+       "Balochistan Liberation Front",
+       "Makran Coastal Highway",
+       "Pasni (city)",
+       "Gwadar District",
+       "Balochistan, Pakistan"
+      ]
+     },
+     {
+      "section": "Business and economy",
+      "topic": "Television licensing in the United Kingdom",
+      "text": "The British government announces that the £180 television licence fee will be replaced with a universal £150 levy on all households, whether they own a television or not. The new fee, to be brought in from 2028, will be known as the \"National Media Licence\", according to culture secretary Lisa Nandy. (The Guardian)",
+      "links": [
+       "Government of the United Kingdom",
+       "Pound sterling",
+       "Television licence",
+       "Television",
+       "2028",
+       "Secretary of State for Digital, Culture, Media and Sport"
+      ]
+     },
+     {
       "section": "Disasters and accidents",
       "topic": "",
-      "text": "Rescuers recover ten bodies inside the Chinakuri coal mine in Asansol, West Bengal, India, bringing the death toll from the Sunday explosion to 18. (The Hindu)",
+      "text": "Rescuers locate ten bodies inside the Chinakuri coal mine in Asansol, West Bengal, India, bringing the death toll from the Sunday explosion to 18. (Al Jazeera)",
       "links": [
        "Asansol",
        "West Bengal",
        "India"
+      ]
+     },
+     {
+      "section": "Disasters and accidents",
+      "topic": "",
+      "text": "The death toll from a mine collapse in Penhalonga, Manicaland Province, Zimbabwe, last week increases to nine following a weeklong search. (AP)",
+      "links": [
+       "Mining accident",
+       "Penhalonga",
+       "Manicaland Province",
+       "Zimbabwe"
+      ]
+     },
+     {
+      "section": "Politics and elections",
+      "topic": "2026 Dominican general election",
+      "text": "Dominicans vote to elect 21 members of the House of Assembly. Incumbent prime minister Roosevelt Skerrit is running for a sixth consecutive term in office under Labour. (Reuters)",
+      "links": [
+       "Dominica",
+       "House of Assembly of Dominica",
+       "Prime Minister of Dominica",
+       "Roosevelt Skerrit",
+       "Dominica Labour Party"
+      ]
+     },
+     {
+      "section": "Politics and elections",
+      "topic": "2026 Republika Srpska general election",
+      "text": "The National Assembly of Republika Srpska, the Serb-majority region in Bosnia and Herzegovina, votes 56–13 with three abstensions to elect Igor Dodik as the new prime minister to succeed Savo Minić, who became President following the general election. (AP)",
+      "links": [
+       "National Assembly (Republika Srpska)",
+       "Republika Srpska",
+       "Serbs of Bosnia and Herzegovina",
+       "Bosnia and Herzegovina",
+       "Igor Dodik",
+       "List of prime ministers of Republika Srpska"
       ]
      }
     ]
@@ -1076,20 +1204,6 @@
     "Christianity"
    ],
    "url": "https://morningstarnews.org/2026/12/marriage-age-legislation-approved-in-province-in-pakistan/"
-  },
-  {
-   "title": "Relatives of Deceased Christian in Sudan Receive Death Threats",
-   "published_utc": "2026-12-09T18:17:43Z",
-   "summary": "JUBA, South Sudan (Morning Star News) – Relatives of a recently deceased Christian in Sudan are receiving death threats from Muslims upset to learn of their conversion from Islam, sources said. Some of the relatives of the deceased Hassan Bakhit Hassan, a 96-year-old church elder nicknamed Al Jaali who died in Wad Medani, Al Jazirah state […] The post Relatives of Deceased Christian in Sudan Recei",
-   "categories": [
-    "Spotlight",
-    "religious freedom",
-    "apostasy",
-    "persecution",
-    "islam",
-    "Christianity"
-   ],
-   "url": "https://morningstarnews.org/2026/12/relatives-of-deceased-christian-in-sudan-receive-death-threats/"
   }
  ],
  "who": [
@@ -1131,22 +1245,22 @@
  ],
  "gospel": [
   {
-   "id": 1,
-   "place": "Afghanistan",
+   "id": 4,
+   "place": "Somalia",
+   "region": "Horn of Africa",
+   "url": "https://en.wikipedia.org/wiki/Christianity_in_Somalia"
+  },
+  {
+   "id": 5,
+   "place": "Uzbekistan",
    "region": "Central Asia",
-   "url": "https://en.wikipedia.org/wiki/Christianity_in_Afghanistan"
+   "url": "https://en.wikipedia.org/wiki/Christianity_in_Uzbekistan"
   },
   {
-   "id": 2,
-   "place": "Morocco",
-   "region": "North Africa",
-   "url": "https://en.wikipedia.org/wiki/Christianity_in_Morocco"
-  },
-  {
-   "id": 3,
-   "place": "Japan",
-   "region": "East Asia",
-   "url": "https://en.wikipedia.org/wiki/Christianity_in_Japan"
+   "id": 6,
+   "place": "Bangladesh",
+   "region": "South Asia",
+   "url": "https://en.wikipedia.org/wiki/Christianity_in_Bangladesh"
   }
  ]
 }
