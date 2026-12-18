@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-18T11:04:05Z",
+ "generated_utc": "2026-12-18T15:44:54Z",
  "date": "2026-12-18",
  "note": "Raw candidates. Not prayer items. Write prayer lines in our own words; never copy source text.",
  "credits": {
@@ -13,79 +13,129 @@
  },
  "errors": {},
  "gdelt": {
-  "window_end_utc": "2026-12-18T11:00:00Z",
-  "files_read": 94,
-  "events_read": 113105,
+  "window_end_utc": "2026-12-18T15:45:00Z",
+  "files_read": 93,
+  "events_read": 109374,
   "countries": [
    {
     "fips": "US",
     "country": "United States",
-    "num_sources": 6640,
-    "num_mentions": 27404,
-    "num_events": 6323,
+    "num_sources": 6005,
+    "num_mentions": 25017,
+    "num_events": 5713,
     "cameo_roots": {
-     "19": 1991,
-     "04": 780,
-     "01": 643,
-     "18": 499,
-     "02": 331
+     "19": 1947,
+     "04": 647,
+     "01": 562,
+     "18": 471,
+     "02": 291
     },
     "top_places": [
      "Washington, District of Columbia, United States",
      "New York, United States",
-     "White House, District of Columbia, United States",
      "United States",
+     "White House, District of Columbia, United States",
      "Texas, United States"
     ],
     "keywords": [
-     "trump",
-     "howard",
      "killed",
-     "lutnick",
-     "murder",
+     "trump",
      "attack",
-     "nvidia",
-     "senate",
-     "county",
+     "murder",
      "family",
-     "crime",
+     "howard",
      "subway",
-     "york",
+     "crime",
+     "lutnick",
+     "county",
      "death",
-     "nation",
-     "shooting",
-     "city",
-     "state",
      "police",
-     "woman"
+     "shooting",
+     "state",
+     "york",
+     "nvidia",
+     "nation",
+     "city",
+     "charged",
+     "senate"
     ],
     "sample_urls": [
      "https://turnto10.com/news/nation-world/our-final-goodbye-jacky-liangs-family-invites-public-to-his-memorial-service-in-nyc-funeral-wake-death-deadly-attack-beaten-violence-teenagers-teenage-suspects-new-york-city-subway-train-platform-trump-true-crime",
-     "https://kesq.com/news/national-world/cnn-national/2026/12/17/how-efforts-to-bring-jesus-ochoa-into-custody-are-unfolding-after-minnesota-officials-issued-nationwide-arrest-warrant/",
-     "https://www.newsweek.com/five-potential-bombshells-from-howard-lutnick-senate-grilling-12824550",
      "https://www.warringtonguardian.co.uk/news/national/26828409.virginia-giuffres-family-say-time-abusers-face-music-epstein-law/",
-     "https://nypost.com/2026/12/17/us-news/howard-lutnick-passes-the-buck-denies-blame-for-nvidia-ai-chip-scandal/"
+     "https://nypost.com/2026/12/17/us-news/howard-lutnick-passes-the-buck-denies-blame-for-nvidia-ai-chip-scandal/",
+     "https://patch.com/alabama/tuscaloosa/investigators-believe-tuscaloosa-riverwalk-swatting-suspect-fabricated-attack",
+     "https://www.dotnews.com/2026/12/17/city-awards-28-million-in-housing-funds-four-dorchester-projects-to-receive-nearly-10-million/"
+    ]
+   },
+   {
+    "fips": "UK",
+    "country": "United Kingdom",
+    "num_sources": 1091,
+    "num_mentions": 4896,
+    "num_events": 1007,
+    "cameo_roots": {
+     "19": 240,
+     "04": 168,
+     "01": 101,
+     "18": 84,
+     "02": 67
+    },
+    "top_places": [
+     "London, London, City of, United Kingdom",
+     "United Kingdom",
+     "Manchester, Manchester, United Kingdom",
+     "Buckingham Palace, Westminster, United Kingdom",
+     "Belfast, Belfast, United Kingdom"
+    ],
+    "keywords": [
+     "killed",
+     "attack",
+     "lords",
+     "house",
+     "jailed",
+     "warning",
+     "jail",
+     "plans",
+     "burnham",
+     "church",
+     "chloe",
+     "journalists",
+     "asylum",
+     "wedding",
+     "british",
+     "murder",
+     "office",
+     "letter",
+     "family",
+     "bomb"
+    ],
+    "sample_urls": [
+     "https://www.dailymail.com/news/article-16376265/iranian-spies-hired-attack-journalists-uk-jailed.html",
+     "https://www.irishnews.com/news/northern-ireland/evening-briefing-chloe-mitchells-brother-says-brandon-rainey-should-never-be-let-out-of-jail-and-fire-at-enniskillen-post-office-after-viable-device-ignites-in-latest-letter-bomb-CBFCLCEGGJCIDANNKBLGLOHWTI/",
+     "https://www.dailymail.com/news/article-16376911/Pro-Hamas-activist-calls-Winston-Churchill-white-supremacist-anti-Semite-speech-prestigious-Kings-College.html",
+     "https://www.independent.co.uk/news/uk/home-news/asylum-seekers-refugees-documentary-a-message-home-b3101313.html",
+     "https://www.warringtonguardian.co.uk/news/national/26828409.virginia-giuffres-family-say-time-abusers-face-music-epstein-law/"
     ]
    },
    {
     "fips": "IS",
     "country": "Israel",
-    "num_sources": 1150,
-    "num_mentions": 4832,
-    "num_events": 1135,
+    "num_sources": 1080,
+    "num_mentions": 4624,
+    "num_events": 1043,
     "cameo_roots": {
-     "19": 349,
-     "04": 184,
-     "14": 158,
-     "01": 86,
-     "18": 66
+     "19": 337,
+     "04": 177,
+     "14": 153,
+     "01": 69,
+     "18": 53
     },
     "top_places": [
      "Israel",
      "Gaza, Israel (general), Israel",
      "Jerusalem, Israel (general), Israel",
      "Tel Aviv, Tel Aviv, Israel",
-     "Nazareth, Ha?afon, Israel"
+     "Beersheba, HaDarom, Israel"
     ],
     "keywords": [
      "israel",
@@ -96,146 +146,96 @@
      "syria",
      "attack",
      "four",
-     "west",
-     "leader",
-     "bank",
-     "government",
-     "peace",
-     "iran",
-     "strike",
      "protest",
-     "wars",
+     "leader",
+     "west",
+     "government",
+     "bank",
+     "minister",
+     "protests",
+     "police",
+     "anti",
+     "iran",
      "eisenkot",
-     "life",
-     "minister"
+     "life"
     ],
     "sample_urls": [
      "https://www.pressenza.com/2026/12/from-beirut-to-sweida-when-governments-change-but-sectarian-wars-and-international-interests-endure/",
      "https://www.winnipegfreepress.com/arts-and-life/life/faith/2026/12/17/holy-lands-top-catholic-leader-visits-flooded-camps-in-gaza",
      "https://www.brnow.org/news/from-nazareth-to-the-world-arab-baptist-leader-seeks-unity-in-the-global-church/",
      "https://www.algemeiner.com/2026/12/17/israel-suspends-shelling-four-un-peacekeepers-killed-syria-us-peace-push/",
-     "https://nypost.com/2026/12/17/us-news/hot-israeli-spy-sparks-white-house-espionage-scare-after-10-10-honeypot-flirted-with-trump-aide/"
-    ]
-   },
-   {
-    "fips": "UK",
-    "country": "United Kingdom",
-    "num_sources": 1012,
-    "num_mentions": 4315,
-    "num_events": 951,
-    "cameo_roots": {
-     "19": 255,
-     "04": 120,
-     "01": 108,
-     "18": 87,
-     "02": 63
-    },
-    "top_places": [
-     "London, London, City of, United Kingdom",
-     "United Kingdom",
-     "Buckingham Palace, Westminster, United Kingdom",
-     "Manchester, Manchester, United Kingdom",
-     "Belfast, Belfast, United Kingdom"
-    ],
-    "keywords": [
-     "attack",
-     "jailed",
-     "lords",
-     "house",
-     "killed",
-     "plans",
-     "warning",
-     "british",
-     "jail",
-     "burnham",
-     "chloe",
-     "journalists",
-     "bomb",
-     "family",
-     "letter",
-     "iranian",
-     "spies",
-     "office",
-     "brother",
-     "hired"
-    ],
-    "sample_urls": [
-     "https://www.dailymail.com/news/article-16376265/iranian-spies-hired-attack-journalists-uk-jailed.html",
-     "https://www.irishnews.com/news/northern-ireland/evening-briefing-chloe-mitchells-brother-says-brandon-rainey-should-never-be-let-out-of-jail-and-fire-at-enniskillen-post-office-after-viable-device-ignites-in-latest-letter-bomb-CBFCLCEGGJCIDANNKBLGLOHWTI/",
-     "https://www.warringtonguardian.co.uk/news/national/26828409.virginia-giuffres-family-say-time-abusers-face-music-epstein-law/",
-     "https://www.romfordrecorder.co.uk/news/national/uk-today/26828157.buckingham-palace-warning-house-lords-plans/",
-     "https://www.newarkadvertiser.co.uk/national/no-let-up-in-budget-impasse-following-stormont-executive-meeting-175709/"
+     "http://www.sanantoniopost.com/news/279508308/over-80-gazan-police-officials-assassinated-since-ceasefire"
     ]
    },
    {
     "fips": "IN",
     "country": "India",
-    "num_sources": 885,
-    "num_mentions": 4390,
-    "num_events": 875,
+    "num_sources": 869,
+    "num_mentions": 4167,
+    "num_events": 864,
     "cameo_roots": {
      "19": 270,
-     "04": 113,
-     "14": 101,
-     "18": 69,
-     "01": 54
+     "04": 114,
+     "14": 94,
+     "01": 68,
+     "18": 55
     },
     "top_places": [
+     "Mumbai, Maharashtra, India",
      "Delhi, Delhi, India",
      "India",
-     "Mumbai, Maharashtra, India",
-     "New Delhi, Delhi, India",
+     "Bengaluru, Karnataka, India",
      "Tamil Nadu, Tamil Nadu, India"
     ],
     "keywords": [
      "india",
      "mumbai",
-     "court",
      "articleshow",
-     "warns",
-     "case",
-     "congress",
-     "high",
-     "minister",
-     "police",
      "sharad",
-     "madras",
-     "murder",
-     "report",
+     "court",
+     "pawar",
+     "congress",
+     "shah",
+     "warns",
+     "amit",
+     "tribal",
+     "police",
+     "rule",
+     "protest",
+     "arrested",
      "city",
      "tamil",
-     "rule",
      "nadu",
-     "justice",
-     "bombay"
+     "killed",
+     "madras"
     ],
     "sample_urls": [
+     "https://www.freepressjournal.in/bhopal/panna-tribal-protest-tribal-leader-mahipal-singh-maravi-laid-to-rest-after-cm-mohan-yadavs-assurance-4-arrested",
      "https://www.hindustantimes.com/cities/mumbai-news/union-home-minister-amit-shah-to-visit-mumbai-today-likely-to-meet-sharad-pawar-101797568753567.html",
      "https://news.webindia123.com/news/Articles/India/20261218/4534297.html",
-     "http://www.calcuttanews.net/news/279509606/chief-minister-chandrababu-naidu-urges-centre-to-establish-indian-school-of-energy-in-amaravati",
-     "https://www.wbng.com/2026/12/17/suny-delhi-criminal-justice-class-discovers-remains-delaware-county-woman-missing-since-2023/",
-     "https://www.rediff.com/news/report/rajendra-choudhary-missing-after-indore-clash-supporters-seek-probe/20261217.htm"
+     "https://www.mangalorean.com/four-killed-in-elephant-attack-in-ktakas-madikeri-cm-expresses-condolences/",
+     "https://www.wbng.com/2026/12/17/suny-delhi-criminal-justice-class-discovers-remains-delaware-county-woman-missing-since-2023/"
     ]
    },
    {
     "fips": "CH",
     "country": "China",
-    "num_sources": 859,
-    "num_mentions": 3371,
-    "num_events": 821,
+    "num_sources": 767,
+    "num_mentions": 3051,
+    "num_events": 733,
     "cameo_roots": {
-     "19": 136,
-     "04": 91,
-     "01": 89,
-     "11": 87,
-     "09": 66
+     "19": 139,
+     "04": 102,
+     "11": 86,
+     "01": 76,
+     "09": 51
     },
     "top_places": [
      "China",
-     "Beijing, Beijing, China",
      "Kang Wei, Fujian, China",
+     "Beijing, Beijing, China",
      "Shenzhen, Guangdong, China",
-     "Shanghai, Shanghai, China"
+     "Liaoning, Liaoning, China"
     ],
     "keywords": [
      "howard",
@@ -246,23 +246,23 @@
      "huang",
      "hearing",
      "chips",
-     "grilling",
      "testimony",
-     "commerce",
-     "trump",
-     "scandal",
-     "secretary",
      "chip",
      "chinese",
+     "commerce",
+     "trump",
+     "grilling",
+     "scandal",
      "jensen",
-     "alice",
-     "takeaways",
-     "indictment"
+     "secretary",
+     "subway",
+     "nation",
+     "reaching"
     ],
     "sample_urls": [
-     "https://www.newsweek.com/five-potential-bombshells-from-howard-lutnick-senate-grilling-12824550",
      "https://local21news.com/news/nation-world/commerce-secretary-howard-lutnick-faces-bipartisan-senate-grilling-over-nvidia-artificial-intelligence-chips-allegedly-reaching-china-ceo-jensen-huang-affairs-megaspeed",
      "https://abc7ny.com/story/key-takeaways-howard-lutnicks-senate-grilling-nvidia-chip-scandal/20173104/",
+     "https://fortune.com/2026/12/18/howard-lutnick-senate-hearing-ceo-lessons/",
      "https://thepaper24-7.com/2026/12/howard-lutnick-senate-testimony-nvidia-ai-china/",
      "https://www.newsweek.com/howard-lutnick-wife-allison-family-nvidia-senate-hearing-12836668"
     ]
@@ -270,194 +270,144 @@
    {
     "fips": "RS",
     "country": "Russia",
-    "num_sources": 688,
-    "num_mentions": 2446,
-    "num_events": 657,
+    "num_sources": 652,
+    "num_mentions": 2447,
+    "num_events": 630,
     "cameo_roots": {
-     "19": 192,
-     "04": 93,
-     "11": 80,
-     "01": 60,
-     "18": 40
+     "19": 197,
+     "04": 90,
+     "11": 79,
+     "01": 48,
+     "18": 43
     },
     "top_places": [
      "Moscow, Moskva, Russia",
      "Russia",
      "Kremlin, Moskva, Russia",
      "Kaliningrad, Kaliningradskaya Oblast', Russia",
-     "Ryazan, Ryazanskaya Oblast', Russia"
+     "Petersburg, Sankt-Peterburg, Russia"
     ],
     "keywords": [
      "russia",
      "ukraine",
-     "russian",
      "putin",
+     "russian",
      "nuclear",
-     "warns",
-     "kremlin",
      "russias",
+     "warns",
+     "bridge",
      "sudans",
      "silent",
      "screams",
      "sexual",
      "violence",
      "weapon",
+     "kaliningrad",
+     "troops",
      "lukashenko",
-     "nation",
-     "drone",
-     "countries",
-     "european",
-     "attacks"
+     "offered",
+     "southeast",
+     "asians"
     ],
     "sample_urls": [
      "https://freethinker.co.uk/2026/12/sudans-silent-screams-sexual-violence-as-a-weapon-of-war/",
      "https://whbl.com/2026/12/18/offered-a-job-not-a-war-southeast-asians-duped-into-russias-fight/",
      "https://www.ibtimes.com/russian-poll-asks-whether-country-could-win-nuclear-war-3811022",
-     "http://www.gazettextra.com/news/nation_world/finland-says-russian-intelligence-targeted-government-workers-signal-accounts/article_6750b0ee-762e-5d9d-8e36-cb7355ff3c0d.html",
-     "http://www.azerbaijannews.net/news/279509943/russia-how-christians-against-war-became-a-foreign-agent"
+     "http://www.azerbaijannews.net/news/279509943/russia-how-christians-against-war-became-a-foreign-agent",
+     "https://www.themoscowtimes.com/2026/12/18/russian-regions-slash-benefits-for-war-veterans-and-families-of-fallen-soldiers-a812563"
     ]
    },
    {
     "fips": "NI",
     "country": "Nigeria",
-    "num_sources": 564,
-    "num_mentions": 2273,
-    "num_events": 563,
+    "num_sources": 586,
+    "num_mentions": 2255,
+    "num_events": 586,
     "cameo_roots": {
+     "04": 117,
      "01": 104,
-     "19": 101,
-     "04": 94,
-     "05": 40,
-     "02": 39
+     "19": 97,
+     "05": 43,
+     "02": 40
     },
     "top_places": [
      "Fulani, Zamfara, Nigeria",
-     "Plateau State, Plateau, Nigeria",
-     "Nigeria",
      "Lagos, Lagos, Nigeria",
-     "Abuja, Abuja Federal Capital Territory, Nigeria"
+     "Plateau State, Plateau, Nigeria",
+     "Abuja, Abuja Federal Capital Territory, Nigeria",
+     "Nigeria"
     ],
     "keywords": [
-     "killed",
      "nigeria",
+     "killed",
      "christian",
      "leaders",
      "nigerian",
-     "christians",
      "anglican",
      "priest",
      "among",
+     "christians",
      "tinubu",
+     "warns",
      "bishops",
      "urge",
      "solidarity",
+     "lagos",
+     "attack",
+     "award",
      "attacks",
      "kano",
-     "lagos",
-     "warns",
-     "nigerians",
-     "house",
-     "traffic"
+     "nigerians"
     ],
     "sample_urls": [
      "https://www.christianpost.com/news/anglican-priest-among-6-christian-leaders-killed-in-nigeria.html",
      "https://www.catholicworldreport.com/2026/12/17/u-s-bishops-urge-solidarity-with-nigerian-christians-as-white-house-condemns-slaughter-of-134/",
+     "https://www.christianitytoday.com/2026/12/use-of-bible-apps-surges-in-parts-of-africa/",
      "https://blueprint.ng/tinubu-set-to-storm-kano-commission-projects/",
-     "https://blueprint.ng/un-warns-niger-republic-over-mass-expulsion-of-mahamid-arabs-as-migrants-threaten-nigerians/",
-     "https://www.namibian.com.na/his-death-is-still-in-my-mind-survivors-recount-horror-of-nigeria-communal-attacks/"
-    ]
-   },
-   {
-    "fips": "IR",
-    "country": "Iran",
-    "num_sources": 556,
-    "num_mentions": 2346,
-    "num_events": 506,
-    "cameo_roots": {
-     "19": 135,
-     "04": 91,
-     "01": 60,
-     "02": 29,
-     "03": 28
-    },
-    "top_places": [
-     "Tehran, Tehran, Iran",
-     "Iran",
-     "Minab, Sistan va Baluchestan, Iran",
-     "Khorramabad, Lorestan, Iran",
-     "Gulf Of Oman, Iran (general), Iran"
-    ],
-    "keywords": [
-     "iran",
-     "iranian",
-     "defense",
-     "attacks",
-     "araghchi",
-     "irans",
-     "commercial",
-     "moves",
-     "government",
-     "towards",
-     "potential",
-     "sunbed",
-     "defeat",
-     "nation",
-     "sanctions",
-     "only",
-     "washington",
-     "accepts",
-     "military",
-     "hormuz"
-    ],
-    "sample_urls": [
-     "https://www.offalyindependent.ie/2026/12/17/government-moves-towards-potential-ban-on-commercial-sunbed-use/",
-     "https://www.samaa.tv/2087362428-us-war-to-end-only-when-washington-accepts-defeat-araghchi",
-     "https://www.foxnews.com/world/irans-push-africa-triggers-stark-us-sanctions-warning-3-nations",
-     "https://cbs2iowa.com/news/nation-world/democrats-prepare-changes-to-defense-policy-bill-as-republican-version-stalls-national-defense-authorization-act-congress-iran-war-rrt",
-     "https://www.dailymail.com/news/article-16376265/iranian-spies-hired-attack-journalists-uk-jailed.html"
+     "https://blueprint.ng/un-warns-niger-republic-over-mass-expulsion-of-mahamid-arabs-as-migrants-threaten-nigerians/"
     ]
    },
    {
     "fips": "AS",
     "country": "Australia",
-    "num_sources": 536,
-    "num_mentions": 2701,
-    "num_events": 467,
+    "num_sources": 562,
+    "num_mentions": 2921,
+    "num_events": 494,
     "cameo_roots": {
-     "19": 165,
-     "18": 61,
-     "04": 47,
-     "01": 38,
-     "02": 31
+     "19": 164,
+     "04": 58,
+     "18": 58,
+     "01": 41,
+     "02": 34
     },
     "top_places": [
      "Australia",
      "Bondi Beach, New South Wales, Australia",
-     "Sydney, New South Wales, Australia",
      "Canberra, Australian Capital Territory, Australia",
-     "St Helens, Queensland, Australia"
+     "Sydney, New South Wales, Australia",
+     "Brisbane, Queensland, Australia"
     ],
     "keywords": [
      "bondi",
-     "royal",
-     "commission",
-     "attack",
      "australia",
+     "royal",
+     "attack",
+     "commission",
      "antisemitism",
-     "woman",
      "inquiry",
-     "jailed",
+     "woman",
      "report",
-     "murder",
      "intelligence",
-     "life",
-     "australian",
      "finds",
+     "australian",
+     "jailed",
      "probe",
+     "murder",
+     "life",
      "police",
      "conman",
-     "freezer",
-     "found"
+     "found",
+     "freezer"
     ],
     "sample_urls": [
      "https://www.enfieldindependent.co.uk/news/national/26826788.conman-jailed-life-murder-woman-found-freezer/",
@@ -468,172 +418,222 @@
     ]
    },
    {
+    "fips": "IR",
+    "country": "Iran",
+    "num_sources": 561,
+    "num_mentions": 2291,
+    "num_events": 521,
+    "cameo_roots": {
+     "19": 165,
+     "04": 108,
+     "01": 55,
+     "03": 32,
+     "05": 29
+    },
+    "top_places": [
+     "Tehran, Tehran, Iran",
+     "Iran",
+     "Minab, Sistan va Baluchestan, Iran",
+     "Khorramabad, Lorestan, Iran",
+     "Gulf Of Oman, Iran (general), Iran"
+    ],
+    "keywords": [
+     "iran",
+     "trump",
+     "countries",
+     "defense",
+     "iranian",
+     "donald",
+     "bombed",
+     "celebrating",
+     "christmas",
+     "araghchi",
+     "attack",
+     "irans",
+     "israel",
+     "warning",
+     "only",
+     "washington",
+     "accepts",
+     "defeat",
+     "warns",
+     "push"
+    ],
+    "sample_urls": [
+     "https://www.newsweek.com/how-countries-donald-trump-has-bombed-are-celebrating-christmas-12804620",
+     "https://www.samaa.tv/2087362428-us-war-to-end-only-when-washington-accepts-defeat-araghchi",
+     "https://www.foxnews.com/world/irans-push-africa-triggers-stark-us-sanctions-warning-3-nations",
+     "https://cbs2iowa.com/news/nation-world/democrats-prepare-changes-to-defense-policy-bill-as-republican-version-stalls-national-defense-authorization-act-congress-iran-war-rrt",
+     "https://www.ghanamma.com/2026/12/18/trump-warns-three-african-countries-over-strategic-iran-deal/"
+    ]
+   },
+   {
     "fips": "UP",
     "country": "Ukraine",
-    "num_sources": 481,
-    "num_mentions": 1789,
-    "num_events": 472,
+    "num_sources": 467,
+    "num_mentions": 1685,
+    "num_events": 458,
     "cameo_roots": {
-     "19": 144,
-     "04": 111,
-     "01": 55,
-     "05": 31,
-     "02": 22
+     "19": 154,
+     "04": 90,
+     "01": 50,
+     "05": 25,
+     "11": 23
     },
     "top_places": [
      "Kyiv, Kyyiv, Misto, Ukraine",
      "Ukraine",
-     "Kharkiv, Kharkivs'ka Oblast', Ukraine",
      "Crimea, Krym, Avtonomna Respublika, Ukraine",
-     "Lesok, L'vivs'ka Oblast', Ukraine"
+     "Kharkiv, Kharkivs'ka Oblast', Ukraine",
+     "Odesa, Odes'ka Oblast, Ukraine"
     ],
     "keywords": [
      "ukraine",
      "russia",
+     "bridge",
      "attacks",
-     "zelenskyy",
      "ukraines",
+     "zelenskyy",
      "report",
+     "ukrainian",
+     "services",
      "trump",
-     "brussels",
+     "killed",
      "energy",
      "infrastructure",
      "threaten",
      "essential",
-     "services",
      "analysis",
-     "zelensky",
+     "strike",
+     "strikes",
      "indias",
-     "ukrainian",
-     "drone",
-     "targets",
-     "india"
+     "crimean"
     ],
     "sample_urls": [
      "https://www.eurasiareview.com/18122026-hrw-report-attacks-on-ukraines-energy-infrastructure-threaten-essential-services-analysis/",
-     "https://www.euronews.com/2026/12/17/russia-hits-zaporizhzhia-and-kharkiv-as-ukraine-targets-ryazan-in-drone-attacks",
+     "https://www.bankingnews.gr/diethni/articles/917909/claim-two-french-generals-killed-in-odesa-strike-as-germany-and-netherlands-deploy-forces",
      "https://www.newsday.com/news/nation/russia-ukraine-war-zelenskyy-brussels-trump-q65421",
-     "https://timesofindia.indiatimes.com/india/zelenskyy-meets-pm-accuses-russia-of-blocking-indias-proposal-eu-stresses-indias-role-in-ending-war/articleshow/136832644.cms",
-     "https://foreignpolicy.com/2026/12/17/ukraine-war-russia-society-resilience-economy-recruitment/"
+     "https://www.straitstimes.com/world/europe/ukraine-attacks-crimean-bridge-moscow-installed-official-says",
+     "https://timesofindia.indiatimes.com/india/zelenskyy-meets-pm-accuses-russia-of-blocking-indias-proposal-eu-stresses-indias-role-in-ending-war/articleshow/136832644.cms"
     ]
    },
    {
     "fips": "PK",
     "country": "Pakistan",
-    "num_sources": 458,
-    "num_mentions": 1850,
-    "num_events": 458,
+    "num_sources": 452,
+    "num_mentions": 1725,
+    "num_events": 452,
     "cameo_roots": {
-     "19": 117,
-     "04": 67,
-     "01": 62,
-     "18": 39,
-     "11": 39
+     "19": 98,
+     "04": 91,
+     "01": 57,
+     "11": 44,
+     "05": 39
     },
     "top_places": [
      "Islamabad, Islamabad, Pakistan",
-     "Pakistan",
      "Balochistan, Balochistan, Pakistan",
-     "Reko Diq, Balochistan, Pakistan",
+     "Peshawar, North-West Frontier, Pakistan",
+     "Pakistan",
      "Gujrat, Punjab, Pakistan"
     ],
     "keywords": [
      "pakistan",
-     "killed",
-     "terrorists",
-     "balochistan",
-     "wedding",
-     "operation",
      "attack",
-     "peshawar",
+     "killed",
+     "support",
+     "reko",
+     "steps",
+     "diplomatic",
+     "outreach",
+     "secures",
+     "wedding",
      "pakistans",
+     "peshawar",
+     "balochistan",
      "british",
      "christian",
      "acquitted",
      "blasphemy",
-     "dead",
+     "groom",
      "case",
-     "deadly",
-     "leaves",
-     "civilians",
-     "israeli",
      "three"
     ],
     "sample_urls": [
+     "https://tribune.com.pk/story/2646218/pakistan-steps-up-diplomatic-outreach-after-reko-diq-attack-secures-international-support-fo",
      "https://www.christiandaily.com/news/christian-entrapped-in-blasphemy-case-acquitted-in-pakistan",
      "https://voiceofvienna.org/deadly-separatist-attack-leaves-10-civilians-dead-in-pakistans-balochistan/",
      "https://punchng.com/british-groom-killed-in-pakistan-during-wedding-celebrations/",
-     "https://www.desiblitz.com/content/british-man-killed-at-own-wedding-in-pakistan",
-     "https://pakobserver.net/pakistan-calls-for-tangible-progress-towards-palestinian-statehood-israeli-withdrawal/"
+     "https://www.desiblitz.com/content/british-man-killed-at-own-wedding-in-pakistan"
     ]
    },
    {
     "fips": "CA",
     "country": "Canada",
-    "num_sources": 362,
-    "num_mentions": 1885,
-    "num_events": 350,
+    "num_sources": 345,
+    "num_mentions": 1737,
+    "num_events": 334,
     "cameo_roots": {
-     "19": 67,
-     "01": 59,
-     "04": 39,
-     "02": 26,
-     "18": 23
+     "19": 74,
+     "01": 50,
+     "04": 42,
+     "18": 23,
+     "14": 19
     },
     "top_places": [
      "Canada",
      "Ottawa, Ontario, Canada",
      "Toronto, Ontario, Canada",
-     "Vancouver, British Columbia, Canada",
-     "Winnipeg, Manitoba, Canada"
+     "Quebec, Quebec, Canada",
+     "Tsawwassen, British Columbia, Canada"
     ],
     "keywords": [
      "canada",
      "cyberattacks",
      "killed",
-     "attacks",
+     "alberta",
      "driver",
-     "canadian",
+     "cyber",
      "emergency",
      "three",
-     "alberta",
+     "attacks",
      "people",
      "truth",
      "reconciliation",
-     "cyberattack",
-     "iran",
      "health",
+     "cyberattack",
      "toronto",
-     "cyber",
      "warns",
+     "canadian",
      "carney",
-     "citizens"
+     "citizens",
+     "sins"
     ],
     "sample_urls": [
      "https://thetyee.ca/News/2026/12/18/Driver-Killed-Three-People-Truth-Reconciliation-Day/",
+     "https://vocm.com/2026/12/18/liberal-leader-says-bringing-churchill-falls-definitive-agreements-to-legislature-for-vote-is-right-thing-to-do/",
      "https://fox23maine.com/news/nation-world/canada-new-zealand-issue-new-emergency-guidance-amid-rising-cyber-threats-attacks-emergencies",
      "https://www.antiwar.com/blog/2026/12/17/new-canadian-spy-agency-will-serve-imperialism-not-sovereignty/",
-     "https://abc17news.com/news/national-world/cnn-world/2026/12/17/canada-issues-emergency-checklist-as-it-warns-of-ai-enabled-cyberattacks/",
-     "https://www.butlereagle.com/20261217/carney-says-cyberattacks-could-cut-off-cities-as-canada-urges-citizens-to-prepare/"
+     "https://abc17news.com/news/national-world/cnn-world/2026/12/17/canada-issues-emergency-checklist-as-it-warns-of-ai-enabled-cyberattacks/"
     ]
    },
    {
     "fips": "SY",
     "country": "Syria",
-    "num_sources": 210,
-    "num_mentions": 702,
-    "num_events": 207,
+    "num_sources": 206,
+    "num_mentions": 717,
+    "num_events": 203,
     "cameo_roots": {
-     "19": 55,
-     "01": 18,
-     "11": 17,
-     "03": 15,
-     "14": 14
+     "19": 48,
+     "01": 21,
+     "14": 20,
+     "03": 17,
+     "04": 16
     },
     "top_places": [
      "Golan Heights, Syria (general), Syria",
-     "Syria",
      "Damascus, Dimashq, Syria",
+     "Syria",
      "Baniyas, Tartus, Syria",
      "Sweida, As Suwayda', Syria"
     ],
@@ -642,12 +642,13 @@
      "syria",
      "killed",
      "israeli",
-     "israel",
      "attack",
+     "israel",
      "four",
      "nepal",
+     "visit",
      "strike",
-     "southern",
+     "minister",
      "beirut",
      "sweida",
      "governments",
@@ -656,8 +657,7 @@
      "wars",
      "interests",
      "endure",
-     "minister",
-     "visit"
+     "protest"
     ],
     "sample_urls": [
      "https://www.pressenza.com/2026/12/from-beirut-to-sweida-when-governments-change-but-sectarian-wars-and-international-interests-endure/",
@@ -670,36 +670,35 @@
    {
     "fips": "EI",
     "country": "Ireland",
-    "num_sources": 207,
-    "num_mentions": 1028,
-    "num_events": 193,
+    "num_sources": 165,
+    "num_mentions": 747,
+    "num_events": 150,
     "cameo_roots": {
-     "19": 38,
-     "04": 28,
-     "18": 27,
-     "01": 27,
-     "02": 17
+     "19": 34,
+     "01": 25,
+     "02": 19,
+     "18": 14,
+     "04": 11
     },
     "top_places": [
      "Ireland",
      "Dublin, Dublin, Ireland",
      "Donegal, Donegal, Ireland",
-     "Priory, Kilkenny, Ireland",
-     "Wexford, Wexford, Ireland"
+     "Wexford, Wexford, Ireland",
+     "Skibbereen, Cork, Ireland"
     ],
     "keywords": [
      "ireland",
+     "crime",
+     "police",
      "enoch",
      "burke",
-     "church",
-     "crime",
-     "archbishop",
-     "police",
      "questioned",
      "alleged",
      "incident",
      "involving",
-     "killed",
+     "church",
+     "archbishop",
      "felt",
      "like",
      "betrayal",
@@ -707,32 +706,33 @@
      "conviction",
      "paedophile",
      "priest",
-     "edward"
+     "edward",
+     "gallagher"
     ],
     "sample_urls": [
      "https://www.offalyindependent.ie/2026/12/17/enoch-burke-questioned-by-police-over-alleged-incident-involving-church-of-ireland-archbishop/",
      "https://www.irishtimes.com/crime-law/2026/12/18/it-felt-like-a-betrayal-the-story-behind-the-conviction-of-paedophile-priest-edward-gallagher/",
-     "http://ulstertatler.com/stormont-question-time/",
+     "https://www.southernstar.ie/subscriber-exclusives/cork-td-michael-collins-warns-cork-airport-must-not-become-a-casualty-of-aer-lingus-cuts-ahead-of-pre-christmas-strike-ballot-4384442",
      "https://www.irishtimes.com/opinion/2026/12/18/catherine-connolly-should-refer-triple-lock-bill-to-supreme-court/",
-     "https://www.aol.co.uk/articles/mum-killed-paedo-neighbour-abused-221000000.html"
+     "https://www.fool.com/investing/2026/12/18/if-stock-market-crash-hits-2027-move-warren-buffett-urged-every-investor-to-make/?source=iedfolrf0000001"
     ]
    },
    {
     "fips": "RP",
     "country": "Philippines",
-    "num_sources": 170,
-    "num_mentions": 644,
-    "num_events": 169,
+    "num_sources": 159,
+    "num_mentions": 586,
+    "num_events": 158,
     "cameo_roots": {
-     "19": 62,
-     "04": 23,
+     "19": 58,
+     "04": 25,
      "17": 17,
-     "14": 13,
-     "18": 9
+     "14": 11,
+     "01": 9
     },
     "top_places": [
-     "Philippine, Benguet, Philippines",
      "Manila, Manila, Philippines",
+     "Philippine, Benguet, Philippines",
      "Philippines",
      "Davao, Davao City, Philippines",
      "Payatas, Quezon City, Philippines"
@@ -740,31 +740,31 @@
     "keywords": [
      "duterte",
      "impeachment",
-     "sara",
-     "philippines",
      "opinion",
-     "trial",
      "clergy",
-     "president",
      "church",
      "philippinevp",
      "ousted",
      "backed",
-     "office",
-     "vice",
+     "trial",
+     "sara",
      "group",
      "arrested",
      "freeman",
      "editorial",
      "move",
-     "forward"
+     "forward",
+     "regions",
+     "attack",
+     "military",
+     "encounter"
     ],
     "sample_urls": [
      "https://cruxnow.com/church-in-asia/2026/12/philippinevp-duterte-ousted-after-clergy-backed-impeachment-trial/",
      "https://www.philstar.com/the-freeman/opinion/2026/12/18/2577654/editorial-now-move-forward",
-     "https://openthemagazine.com/world/sara-duterte-impeachment-explained-why-the-philippines-removed-its-vice-president-and-barred-her-from-office-for-life",
      "https://www.bulatlat.com/2026/12/18/military-encounter-vs-npa-in-mindoro-leaves-one-civilian-dead-more-arrested-and-missing/",
-     "https://www.manilatimes.net/2026/12/18/regions/gunmen-attack-group-in-nabalawag-7-wounded/2493768"
+     "https://www.manilatimes.net/2026/12/18/regions/gunmen-attack-group-in-nabalawag-7-wounded/2493768",
+     "https://www.philstar.com/opinion/2026/12/18/2577540/conviction-does-not-legitimize-persecution"
     ]
    }
   ]
@@ -826,7 +826,19 @@
    "url": "https://www.gdacs.org/report.aspx?eventid=1027450&episodeid=16&eventtype=DR"
   }
  ],
- "usgs": [],
+ "usgs": [
+  {
+   "id": "us7000u727",
+   "title": "M 7.1 - East of Hokkaido, Japan",
+   "magnitude": 7.1,
+   "place": "East of Hokkaido, Japan",
+   "time_utc": "2026-12-18T12:54:45.853000Z",
+   "alert": "yellow",
+   "tsunami": 1,
+   "felt": 35,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727"
+  }
+ ],
  "wikipedia": {
   "note": "Wikipedia text is CC BY-SA 4.0. Use only to understand events; write prayer lines in our own words.",
   "in_the_news": [
@@ -1110,6 +1122,17 @@
        "West Bengal",
        "India"
       ]
+     },
+     {
+      "section": "Law and crime",
+      "topic": "",
+      "text": "Two people are killed and ten more injured in a mass shooting near a mosque in Zirkuh County, Iran. The perpetrator is arrested. (Asharq Al-Awsat)",
+      "links": [
+       "Mass shooting",
+       "Mosque",
+       "Zirkuh County",
+       "Iran"
+      ]
      }
     ]
    }
@@ -1171,23 +1194,14 @@
     "Christianity"
    ],
    "url": "https://morningstarnews.org/2026/12/fulani-terrorists-massacre-christians-in-central-nigeria/"
-  },
-  {
-   "title": "Effort Begins to Quash Report on Blasphemy Entrapment Cases",
-   "published_utc": "2026-12-11T15:35:45Z",
-   "summary": "LAHORE, Pakistan (Christian Daily International–Morning Star News) – A legal effort began on Wednesday (Dec. 9) in Pakistan to quash a report detailing how hundreds of people were entrapped in fabricated blasphemy cases for blackmail and extortion. The Lahore High Court in Pakistan held its first hearing on a petition seeking the removal of the National […] The post Effort Begins to Quash Report o",
-   "categories": [
-    "Spotlight",
-    "blasphey business group",
-    "persecution",
-    "islam",
-    "Christianity",
-    "blasphemy"
-   ],
-   "url": "https://morningstarnews.org/2026/12/effort-begins-to-quash-report-on-blasphemy-entrapment-cases/"
   }
  ],
  "who": [
+  {
+   "title": "Yellow fever - WHO African Region",
+   "published": "2026-12-18",
+   "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON637"
+  },
   {
    "title": "WHO’s Global Public Health Intelligence Activities – 2025",
    "published": "2026-12-15",
