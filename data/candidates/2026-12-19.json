@@ -1,0 +1,1103 @@
+{
+ "generated_utc": "2026-12-19T11:04:16Z",
+ "date": "2026-12-19",
+ "note": "Raw candidates. Not prayer items. Write prayer lines in our own words; never copy source text.",
+ "credits": {
+  "gdelt": "The GDELT Project (https://www.gdeltproject.org/)",
+  "gdacs": "Global Disaster Alert and Coordination System, GDACS",
+  "usgs": "U.S. Geological Survey",
+  "wikipedia": "Wikipedia, Portal:Current events and In the news (CC BY-SA 4.0)",
+  "morning_star": "Morning Star News (https://morningstarnews.org)",
+  "who": "World Health Organization, Disease Outbreak News (https://www.who.int/emergencies/disease-outbreak-news)",
+  "gospel": "Wikipedia (CC BY-SA 4.0), pages on Christianity and religion by place"
+ },
+ "errors": {},
+ "gdelt": {
+  "window_end_utc": "2026-12-19T11:00:00Z",
+  "files_read": 94,
+  "events_read": 95585,
+  "countries": [
+   {
+    "fips": "US",
+    "country": "United States",
+    "num_sources": 5593,
+    "num_mentions": 24817,
+    "num_events": 5339,
+    "cameo_roots": {
+     "19": 2267,
+     "18": 495,
+     "01": 469,
+     "04": 430,
+     "02": 226
+    },
+    "top_places": [
+     "New York, United States",
+     "Washington, District of Columbia, United States",
+     "United States",
+     "Minnesota, United States",
+     "California, United States"
+    ],
+    "keywords": [
+     "shooting",
+     "murder",
+     "county",
+     "killed",
+     "police",
+     "crime",
+     "attack",
+     "death",
+     "trump",
+     "federal",
+     "case",
+     "mangione",
+     "luigi",
+     "nation",
+     "fatal",
+     "accused",
+     "woman",
+     "state",
+     "life",
+     "sentenced"
+    ],
+    "sample_urls": [
+     "https://stopthedrugwar.org/chronicle/drug-war-chronicle-daily-digest-december-18-2026",
+     "https://nypost.com/2026/12/18/us-news/olivia-kim-quinns-prior-road-rage-attacks-revealed-by-san-francisco-police/",
+     "https://www.atlantanewsfirst.com/2026/12/18/medicaid-expansion-faces-divided-government-when-lawmakers-return-january/",
+     "https://weartv.com/news/nation-world/louisiana-man-accused-of-setting-his-71-year-old-mother-on-fire-causing-her-death-attacked-murder-homicide-investigaton-probe-death-true-crime",
+     "https://www.latimes.com/politics/story/2026-12-18/trumps-veto-of-latest-epstein-transparency-law-failed-now-comes-legal-war"
+    ]
+   },
+   {
+    "fips": "IN",
+    "country": "India",
+    "num_sources": 977,
+    "num_mentions": 4610,
+    "num_events": 954,
+    "cameo_roots": {
+     "19": 278,
+     "04": 177,
+     "14": 91,
+     "01": 72,
+     "11": 57
+    },
+    "top_places": [
+     "Mumbai, Maharashtra, India",
+     "Delhi, Delhi, India",
+     "India",
+     "Pune, Maharashtra, India",
+     "Madhya Pradesh, Madhya Pradesh, India"
+    ],
+    "keywords": [
+     "pawar",
+     "india",
+     "sharad",
+     "shah",
+     "amit",
+     "meets",
+     "delhi",
+     "articleshow",
+     "congress",
+     "police",
+     "protest",
+     "karnataka",
+     "leader",
+     "arrested",
+     "mumbai",
+     "attack",
+     "tribal",
+     "killed",
+     "murder",
+     "city"
+    ],
+    "sample_urls": [
+     "https://visionmp.com/world/amit-shah-meets-sharad-pawar/",
+     "http://www.indiagazette.com/news/279512197/karnataka-cm-shivakumar-urges-all-parties-to-unite-press-centre-for-state-drought-relief",
+     "https://www.freepressjournal.in/bhopal/panna-tribal-protest-tribal-leader-mahipal-singh-maravi-laid-to-rest-after-cm-mohan-yadavs-assurance-4-arrested",
+     "https://www.newslaundry.com/2026/12/18/methane-warnings-ignored-safety-lamps-broken-inside-bengal-mine-that-buried-its-workers",
+     "https://www.mangalorean.com/four-killed-in-elephant-attack-in-ktakas-madikeri-cm-expresses-condolences/"
+    ]
+   },
+   {
+    "fips": "IS",
+    "country": "Israel",
+    "num_sources": 833,
+    "num_mentions": 3479,
+    "num_events": 811,
+    "cameo_roots": {
+     "19": 279,
+     "04": 84,
+     "14": 83,
+     "01": 66,
+     "18": 65
+    },
+    "top_places": [
+     "Gaza, Israel (general), Israel",
+     "Israel",
+     "Jerusalem, Israel (general), Israel",
+     "Tel Aviv, Tel Aviv, Israel",
+     "Hebron, Israel (general), Israel"
+    ],
+    "keywords": [
+     "israel",
+     "israeli",
+     "gaza",
+     "peacekeepers",
+     "protests",
+     "israels",
+     "iran",
+     "killed",
+     "arab",
+     "eisenkot",
+     "trump",
+     "syria",
+     "killing",
+     "west",
+     "bank",
+     "government",
+     "blog",
+     "against",
+     "soldiers",
+     "india"
+    ],
+    "sample_urls": [
+     "https://countercurrents.org/2026/12/israels-robotic-warfare-ambitions-in-gaza-from-human-soldiers-to-armed-machines-and-the-future-of-automated-killing/",
+     "https://arynews.tv/new-israel-pm-says-india-to-remain-top-priority-hails-modis-position-on-iran-war",
+     "https://www.middleeasteye.net/news/germany-awards-israels-elbit-5bn-contracts-despite-protests-over-its-role-gaza-genocide",
+     "https://www.christiandaily.com/news/catholic-school-in-west-bank-to-appeal-in-case-of-muslim-girls-wearing-hijabs",
+     "https://www.pakistantimes.com/pakistan-gaza-contact-group-berlin-aid-december-2026-20181/"
+    ]
+   },
+   {
+    "fips": "UK",
+    "country": "United Kingdom",
+    "num_sources": 764,
+    "num_mentions": 3716,
+    "num_events": 702,
+    "cameo_roots": {
+     "19": 163,
+     "04": 113,
+     "18": 84,
+     "01": 77,
+     "02": 40
+    },
+    "top_places": [
+     "London, London, City of, United Kingdom",
+     "United Kingdom",
+     "South Yorkshire, United Kingdom (general), United Kingdom",
+     "Manchester, Manchester, United Kingdom",
+     "Cambridge, Cambridgeshire, United Kingdom"
+    ],
+    "keywords": [
+     "train",
+     "girl",
+     "afghan",
+     "jailed",
+     "attack",
+     "warns",
+     "church",
+     "priest",
+     "abuse",
+     "bomb",
+     "nationals",
+     "manchester",
+     "london",
+     "asylum",
+     "bound",
+     "seekers",
+     "murder",
+     "sexual",
+     "sexually",
+     "teenage"
+    ],
+    "sample_urls": [
+     "https://www.independent.co.uk/news/uk/home-news/asylum-seekers-refugees-documentary-a-message-home-b3101313.html",
+     "https://www.bournemouthecho.co.uk/news/national/26830286.church-england-closed-eyes-ears-sexual-abuse-say-victims-priest/",
+     "https://www.eadt.co.uk/news/national/26831562.afghan-nationals-jailed-sex-attack-teenage-girl-london-bound-train/",
+     "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/manchester-groom-killed-wedding-murder-35073419",
+     "https://www.hamhigh.co.uk/news/national/26831819.afghan-men-sexually-assaulted-girl-14-train-arrived-uk-small-boat/"
+    ]
+   },
+   {
+    "fips": "UP",
+    "country": "Ukraine",
+    "num_sources": 529,
+    "num_mentions": 1730,
+    "num_events": 485,
+    "cameo_roots": {
+     "19": 167,
+     "04": 74,
+     "01": 52,
+     "11": 29,
+     "05": 27
+    },
+    "top_places": [
+     "Kyiv, Kyyiv, Misto, Ukraine",
+     "Ukraine",
+     "Crimea, Krym, Avtonomna Respublika, Ukraine",
+     "Donbas, Ukraine (general), Ukraine",
+     "Kharkiv, Kharkivs'ka Oblast', Ukraine"
+    ],
+    "keywords": [
+     "ukraine",
+     "russia",
+     "ceasefire",
+     "zelenskyy",
+     "trump",
+     "bridge",
+     "talks",
+     "three",
+     "nato",
+     "outlines",
+     "holiday",
+     "defence",
+     "phase",
+     "discussed",
+     "highlights",
+     "ukrainian",
+     "attacks",
+     "crimea",
+     "truces",
+     "offer"
+    ],
+    "sample_urls": [
+     "http://www.europesun.com/news/279512338/zelenskyy-outlines-three-phase-ceasefire-discussed-with-trump-highlights-eu-and-nato-defence-talks",
+     "http://www.rightspeak.net/2026/12/100-combat-clashes-11-kostiantynivka-7.html",
+     "https://www.theguardian.com/world/2026/dec/19/ukraine-war-briefing-zelenskyy-says-upcoming-truces-with-russia-offer-good-chance-for-longer-ceasefire",
+     "https://georgiatoday.ge/ukraine-latest-ukraine-makes-territorial-gains-hopes-grow-for-holiday-ceasefires/",
+     "https://www.straitstimes.com/world/europe/ukraine-attacks-crimean-bridge-moscow-installed-official-says"
+    ]
+   },
+   {
+    "fips": "RS",
+    "country": "Russia",
+    "num_sources": 487,
+    "num_mentions": 1829,
+    "num_events": 460,
+    "cameo_roots": {
+     "19": 153,
+     "01": 56,
+     "04": 50,
+     "18": 36,
+     "11": 34
+    },
+    "top_places": [
+     "Moscow, Moskva, Russia",
+     "Russia",
+     "Kremlin, Moskva, Russia",
+     "Petersburg, Sankt-Peterburg, Russia",
+     "Pokrovsk, Mordoviya, Russia"
+    ],
+    "keywords": [
+     "ukraine",
+     "russia",
+     "bridge",
+     "ceasefire",
+     "russian",
+     "southeast",
+     "russias",
+     "zelenskyy",
+     "attack",
+     "attacks",
+     "asians",
+     "holiday",
+     "offered",
+     "duped",
+     "fight",
+     "crimean",
+     "ceasefires",
+     "crimea",
+     "truces",
+     "offer"
+    ],
+    "sample_urls": [
+     "https://www.theguardian.com/world/2026/dec/19/ukraine-war-briefing-zelenskyy-says-upcoming-truces-with-russia-offer-good-chance-for-longer-ceasefire",
+     "https://www.asiaone.com:443/asia/offered-job-not-war-southeast-asians-duped-russias-fight-0",
+     "https://georgiatoday.ge/ukraine-latest-ukraine-makes-territorial-gains-hopes-grow-for-holiday-ceasefires/",
+     "https://www.themoscowtimes.com/2026/12/18/russian-regions-slash-benefits-for-war-veterans-and-families-of-fallen-soldiers-a812563",
+     "https://www.nzherald.co.nz/world/russia-accuses-ukraine-of-fresh-drone-attack-on-crimea-bridge/JA36XVNBIFCDBOJJASPZMZ2W3M/"
+    ]
+   },
+   {
+    "fips": "IR",
+    "country": "Iran",
+    "num_sources": 446,
+    "num_mentions": 1899,
+    "num_events": 423,
+    "cameo_roots": {
+     "19": 132,
+     "04": 76,
+     "01": 40,
+     "14": 23,
+     "05": 20
+    },
+    "top_places": [
+     "Tehran, Tehran, Iran",
+     "Iran",
+     "Minab, Sistan va Baluchestan, Iran",
+     "Sakhar, Bushehr, Iran",
+     "Zirkuh, Hormozgan, Iran"
+    ],
+    "keywords": [
+     "iran",
+     "trump",
+     "countries",
+     "detail",
+     "warns",
+     "suicide",
+     "israel",
+     "attack",
+     "donald",
+     "bombed",
+     "celebrating",
+     "christmas",
+     "iranian",
+     "report",
+     "troops",
+     "force",
+     "strategic",
+     "call",
+     "backed",
+     "african"
+    ],
+    "sample_urls": [
+     "https://www.newsweek.com/how-countries-donald-trump-has-bombed-are-celebrating-christmas-12804620",
+     "https://www.presstv.co.uk/Detail/2026/12/19/783514/americas-troops-cant-stomach-war-crimes-iranian-official-reacts-to-soldiers-suicide-report",
+     "https://www.aol.co.uk/articles/miliband-warns-us-against-renewing-171744000.html",
+     "https://www.aljazeera.com/news/2026/12/18/why-iran-is-demanding-compensation-from-five-arab-countries-over-iran-war",
+     "https://www.ghanamma.com/2026/12/18/trump-warns-three-african-countries-over-strategic-iran-deal/"
+    ]
+   },
+   {
+    "fips": "CA",
+    "country": "Canada",
+    "num_sources": 426,
+    "num_mentions": 1880,
+    "num_events": 401,
+    "cameo_roots": {
+     "19": 123,
+     "04": 45,
+     "01": 45,
+     "02": 26,
+     "17": 25
+    },
+    "top_places": [
+     "Ottawa, Ontario, Canada",
+     "Canada",
+     "Quebec, Quebec, Canada",
+     "Calgary, Alberta, Canada",
+     "Toronto, Ontario, Canada"
+    ],
+    "keywords": [
+     "canada",
+     "france",
+     "declined",
+     "extradition",
+     "request",
+     "hassan",
+     "diab",
+     "bombing",
+     "calgary",
+     "police",
+     "alberta",
+     "bill",
+     "indigenous",
+     "warns",
+     "association",
+     "delaying",
+     "major",
+     "projects",
+     "justice",
+     "predator"
+    ],
+    "sample_urls": [
+     "https://www.cp24.com/news/canada/2026/12/19/france-says-canada-declined-extradition-request-for-hassan-diab-over-1980-bombing/",
+     "https://calgarysun.com/calgary-news/jail-warranted-for-city-man-who-meted-out-vigilante-justice-as-part-of-a-to-catch-a-predator-scheme",
+     "https://www.wellandtribune.ca/news/canada/calgary-police-warn-public-after-high-risk-offender-released/article_ca5b0a8f-9a69-539b-bac9-2cf49ac15fc4.html",
+     "https://www.chroniclejournal.com/news/national/france-says-canada-declined-extradition-request-for-hassan-diab-over-1980-bombing/article_876ecca7-14c2-5284-b778-4f70f953a2a2.html",
+     "https://www.thepeterboroughexaminer.com/news/canada/france-says-canada-declined-extradition-request-for-hassan-diab-over-1980-bombing/article_070f53db-8239-5d8a-a991-348b7af87398.html"
+    ]
+   },
+   {
+    "fips": "NI",
+    "country": "Nigeria",
+    "num_sources": 394,
+    "num_mentions": 1514,
+    "num_events": 394,
+    "cameo_roots": {
+     "19": 126,
+     "01": 47,
+     "04": 46,
+     "05": 36,
+     "18": 30
+    },
+    "top_places": [
+     "Lagos, Lagos, Nigeria",
+     "Abuja, Abuja Federal Capital Territory, Nigeria",
+     "Nigeria",
+     "Kano, Kano, Nigeria",
+     "Rivers State, Rivers, Nigeria"
+    ],
+    "keywords": [
+     "campaign",
+     "election",
+     "osun",
+     "plateau",
+     "nigeria",
+     "tinubus",
+     "surges",
+     "support",
+     "kwankwaso",
+     "buhari",
+     "attack",
+     "warns",
+     "adeleke",
+     "promises",
+     "families",
+     "kidnapped",
+     "travellers",
+     "bomb",
+     "armoured",
+     "bought"
+    ],
+    "sample_urls": [
+     "https://www.premiumtimesng.com/news/top-news/933551-adeleke-promises-support-for-families-of-kidnapped-osun-travellers.html",
+     "https://www.christianitytoday.com/2026/12/use-of-bible-apps-surges-in-parts-of-africa/",
+     "https://leadership.ng/wike-takes-tinubus-2027-re-election-campaign-to-rivers-churches/",
+     "https://www.opinionnigeria.com/kwankwaso-reveals-how-he-bought-buhari-armoured-car-that-protected-him-from-bomb-attack/",
+     "https://thesun.ng/oyo-2027-campaign-violence-mutual-accusations-threaten-political-peace-2/"
+    ]
+   },
+   {
+    "fips": "CH",
+    "country": "China",
+    "num_sources": 382,
+    "num_mentions": 1558,
+    "num_events": 372,
+    "cameo_roots": {
+     "19": 101,
+     "04": 68,
+     "01": 41,
+     "11": 25,
+     "14": 20
+    },
+    "top_places": [
+     "China",
+     "Beijing, Beijing, China",
+     "Shenzhen, Guangdong, China",
+     "Wan Shou, Anhui, China",
+     "Kang Wei, Fujian, China"
+    ],
+    "keywords": [
+     "lutnick",
+     "china",
+     "howard",
+     "jacky",
+     "liang",
+     "nvidia",
+     "chinese",
+     "chef",
+     "senate",
+     "killed",
+     "mourners",
+     "funeral",
+     "commerce",
+     "hearing",
+     "secretary",
+     "dedicated",
+     "father",
+     "attack",
+     "subway",
+     "york"
+    ],
+    "sample_urls": [
+     "https://fortune.com/2026/12/18/howard-lutnick-senate-hearing-ceo-lessons/",
+     "https://www.kitv.com/news/national/mourners-say-goodbye-to-jacky-liang-dedicated-father-and-chef-killed-in-new-york-city/article_5f11d906-ed85-5664-8629-94bc29e0cfe4.html",
+     "https://www.nakedcapitalism.com/2026/12/commerce-secretary-howard-lutnick-flails-about-in-senate-hearing-as-kennedy-warren-and-others-call-for-resignation.html",
+     "https://www.theepochtimes.com/world/former-us-marine-corps-pilot-extradited-to-us-over-alleged-training-of-chinese-military-pilots-6138468",
+     "https://timesofindia.indiatimes.com/world/us/tributes-pour-in-as-chinese-chef-jacky-liang-laid-to-rest-mamdani-hochul-attend-funeral-watch/articleshow/136858975.cms"
+    ]
+   },
+   {
+    "fips": "PK",
+    "country": "Pakistan",
+    "num_sources": 330,
+    "num_mentions": 1405,
+    "num_events": 330,
+    "cameo_roots": {
+     "04": 81,
+     "19": 60,
+     "01": 43,
+     "05": 26,
+     "11": 22
+    },
+    "top_places": [
+     "Pakistan",
+     "Islamabad, Islamabad, Pakistan",
+     "Balochistan, Balochistan, Pakistan",
+     "Lahore, Punjab, Pakistan",
+     "Peshawar, North-West Frontier, Pakistan"
+    ],
+    "keywords": [
+     "pakistan",
+     "attack",
+     "reko",
+     "steps",
+     "diplomatic",
+     "outreach",
+     "secures",
+     "support",
+     "killed",
+     "iran",
+     "foreign",
+     "december",
+     "dossier",
+     "security",
+     "examining",
+     "truth",
+     "fabrication",
+     "eastern",
+     "front",
+     "workers"
+    ],
+    "sample_urls": [
+     "https://tribune.com.pk/story/2646218/pakistan-steps-up-diplomatic-outreach-after-reko-diq-attack-secures-international-support-fo",
+     "https://pakobserver.net/war-1971-examining-truth-and-fabrication-eastern-front/",
+     "https://www.samaa.tv/2087362506-pakistan-condemns-indian-bsf-firing-in-kasur-that-killed-farmer",
+     "https://dailyk2.com/pakistan-reaffirms-security-of-foreign-nationals-after-reko-diq-terrorist-attack/",
+     "https://www.pakistantimes.com/pakistan-un-west-bank-settlements-gaza-ceasefire-december-2026-20060/"
+    ]
+   },
+   {
+    "fips": "AS",
+    "country": "Australia",
+    "num_sources": 240,
+    "num_mentions": 1419,
+    "num_events": 229,
+    "cameo_roots": {
+     "19": 52,
+     "01": 35,
+     "04": 29,
+     "06": 22,
+     "18": 16
+    },
+    "top_places": [
+     "Australia",
+     "Sydney, New South Wales, Australia",
+     "Illawarra, Victoria, Australia",
+     "Canberra, Australian Capital Territory, Australia",
+     "Minderoo, Western Australia, Australia"
+    ],
+    "keywords": [
+     "australia",
+     "attack",
+     "christmas",
+     "shelves",
+     "cyber",
+     "woolworths",
+     "before",
+     "leaves",
+     "bare",
+     "warrior",
+     "adelaide",
+     "australian",
+     "crocodile",
+     "food",
+     "warwick",
+     "first",
+     "queensland",
+     "kmart",
+     "finds",
+     "australianz"
+    ],
+    "sample_urls": [
+     "https://www.straitstimes.com/asia/australianz/international-student-attacked-by-large-crocodile-while-snorkelling-in-queensland-australia",
+     "https://www.hawkesburygazette.com/australia-at-a-crossroads-the-invisible-war-and-the-politics-of-distraction/",
+     "https://www.juneesoutherncross.com.au/story/9412203/australia-star-head-creates-history-at-adelaide-oval/",
+     "https://www.illawarramercury.com.au/story/9411745/advocates-call-for-halt-to-ndis-community-participation-cuts/",
+     "https://if.com.au/production-underway-on-warwick-thorntons-first-warrior-with-jarron-andy-david-wenham-luke-hemsworth/"
+    ]
+   },
+   {
+    "fips": "SO",
+    "country": "Somalia",
+    "num_sources": 198,
+    "num_mentions": 674,
+    "num_events": 188,
+    "cameo_roots": {
+     "11": 50,
+     "19": 37,
+     "01": 27,
+     "02": 16,
+     "17": 10
+    },
+    "top_places": [
+     "Somalia",
+     "Mogadishu, Banaadir, Somalia",
+     "Baidoa, Bay, Somalia",
+     "Dawa, Somalia (general), Somalia",
+     "Doolow, Gedo, Somalia"
+    ],
+    "keywords": [
+     "somali",
+     "refugees",
+     "rubio",
+     "thousands",
+     "deported",
+     "clears",
+     "somalia",
+     "kenya",
+     "without",
+     "permanent",
+     "trump",
+     "attack",
+     "residence",
+     "deport",
+     "speaker",
+     "shabaab",
+     "deportation",
+     "administration",
+     "begin",
+     "deporting"
+    ],
+    "sample_urls": [
+     "https://www.the-star.co.ke/news/2026-12-18-igad-deputy-condemns-attack-on-kenya-by-somali-speaker",
+     "https://www.inquisitr.com/rubio-somali-refugees-deportation-green-cards/",
+     "https://diplomat.so/articles/1649/Somali-MP-Says-Al-Shabaab-Occupied-His-Home-in-Baidoa",
+     "https://www.kdrv.com/news/social/trump-administration-clears-way-to-begin-deporting-thousands-of-somali-refugees/article_c745965f-3dcf-5651-b5b1-18c659a28d32.html",
+     "https://www.dw.com/en/somali-somalia-refugees-deported-us-rubio/a-80265534"
+    ]
+   },
+   {
+    "fips": "GM",
+    "country": "Germany",
+    "num_sources": 179,
+    "num_mentions": 878,
+    "num_events": 172,
+    "cameo_roots": {
+     "04": 49,
+     "19": 38,
+     "01": 16,
+     "14": 12,
+     "03": 12
+    },
+    "top_places": [
+     "Germany",
+     "Berlin, Berlin, Germany",
+     "Magdeburg, Sachsen-Anhalt, Germany",
+     "Munich, Bayern, Germany",
+     "Schleswig, Schleswig-Holstein, Germany"
+    ],
+    "keywords": [
+     "germany",
+     "warns",
+     "attack",
+     "german",
+     "awards",
+     "pakistan",
+     "steps",
+     "diplomatic",
+     "outreach",
+     "reko",
+     "secures",
+     "support",
+     "israels",
+     "elbit",
+     "contracts",
+     "despite",
+     "protests",
+     "miliband",
+     "against",
+     "renewing"
+    ],
+    "sample_urls": [
+     "https://tribune.com.pk/story/2646218/pakistan-steps-up-diplomatic-outreach-after-reko-diq-attack-secures-international-support-fo",
+     "https://www.aol.co.uk/articles/miliband-warns-us-against-renewing-171744000.html",
+     "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON633",
+     "https://gulfnews.com/uae/middle-east-war-7-things-uae-residents-need-to-know-today-december-19-1.500789327",
+     "https://www.middleeasteye.net/news/germany-awards-israels-elbit-5bn-contracts-despite-protests-over-its-role-gaza-genocide"
+    ]
+   },
+   {
+    "fips": "KE",
+    "country": "Kenya",
+    "num_sources": 154,
+    "num_mentions": 709,
+    "num_events": 130,
+    "cameo_roots": {
+     "19": 31,
+     "04": 26,
+     "01": 18,
+     "11": 15,
+     "02": 8
+    },
+    "top_places": [
+     "Nairobi, Nairobi Area, Kenya",
+     "Kilifi, Coast, Kenya",
+     "Meru, Eastern, Kenya",
+     "Kenya",
+     "Sabaki River, Kenya (general), Kenya"
+    ],
+    "keywords": [
+     "kenya",
+     "somali",
+     "anthrax",
+     "outbreak",
+     "speaker",
+     "hippo",
+     "meat",
+     "leads",
+     "fatalities",
+     "igad",
+     "deputy",
+     "condemns",
+     "attack",
+     "murder",
+     "warns",
+     "baidoa",
+     "safaricom",
+     "launches",
+     "lipa",
+     "kama"
+    ],
+    "sample_urls": [
+     "http://www.zimbabwestar.com/news/279508084/anthrax-outbreak-in-hippo-meat-leads-to-fatalities-in-kenya",
+     "https://www.the-star.co.ke/news/2026-12-18-igad-deputy-condemns-attack-on-kenya-by-somali-speaker",
+     "https://hapakenya.com/2026/12/18/safaricom-launches-lipa-kama-kawaida-for-m-pesa-payments-across-east-africa-the-uae/",
+     "https://horseedmedia.net/somalias-federal-government-faces-questions-over-baidoa-crisis-as-dispute-with-kenya-threatens-regional-trade/428920/",
+     "https://www.the-star.co.ke/news/2026-12-18-ruto-warns-politicians-against-interfering-with-iebc-ahead-of-2027-polls"
+    ]
+   }
+  ]
+ },
+ "gdacs": [
+  {
+   "event_type": "DR",
+   "event_id": 1023877,
+   "alert_level": "Orange",
+   "name": "Drought in Aruba, Bolivia, Brazil, Colombia, , French Guiana, Guyana, Panama, Peru, Suriname, Venezuela",
+   "country": "Aruba, Bolivia, Brazil, Colombia, , French Guiana, Guyana, Panama, Peru, Suriname, Venezuela",
+   "from_date": "2022-09-21",
+   "to_date": "2026-12-17",
+   "severity": "Medium impact for agricultural drought in 1704569 km2",
+   "url": "https://www.gdacs.org/report.aspx?eventid=1023877&episodeid=17&eventtype=DR"
+  },
+  {
+   "event_type": "DR",
+   "event_id": 1018332,
+   "alert_level": "Orange",
+   "name": "Drought in Albania, Austria, Bosnia  and  Herzegovina, Belgium, Bulgaria, Belarus, Switzerland, Czech Republic, Germany, Denmark, Spain, France, Greece, Croatia, Hungary, Ireland, Italy, Liechtenstein, Luxembourg, Montenegro, The Republic of North Macedonia, Poland, Portugal, Romania, Serbia, Sweden, Slovenia, Slovakia, San Marino, Ukraine, ",
+   "country": "Albania, Austria, Bosnia & Herzegovina, Belgium, Bulgaria, Belarus, Switzerland, Czech Republic, Germany, Denmark, Spain, France, Greece, Croatia, Hungary, Ireland, Italy, Liechtenstein, Luxembourg, Montenegro, The Republic of North Macedonia, Poland, Portugal, Romania, Serbia, Sweden, Slovenia, Slovakia, San Marino, Ukraine, ",
+   "from_date": "2025-12-21",
+   "to_date": "2026-12-17",
+   "severity": "Medium impact for agricultural drought in 1308351 km2",
+   "url": "https://www.gdacs.org/report.aspx?eventid=1018332&episodeid=30&eventtype=DR"
+  },
+  {
+   "event_type": "DR",
+   "event_id": 1018545,
+   "alert_level": "Orange",
+   "name": "Drought in Brunei, Indonesia, Cambodia, Laos, Malaysia, Papua New Guinea, Philippines, Singapore, Vietnam",
+   "country": "Brunei, Indonesia, Cambodia, Laos, Malaysia, Papua New Guinea, Philippines, Singapore, Vietnam",
+   "from_date": "2026-03-21",
+   "to_date": "2026-12-17",
+   "severity": "Medium impact for agricultural drought in 1594788 km2",
+   "url": "https://www.gdacs.org/report.aspx?eventid=1018545&episodeid=23&eventtype=DR"
+  },
+  {
+   "event_type": "DR",
+   "event_id": 1027449,
+   "alert_level": "Orange",
+   "name": "Drought in Belize, Costa Rica, Dominican Republic, Guatemala, Honduras, Mexico, Nicaragua, El Salvador",
+   "country": "Belize, Costa Rica, Dominican Republic, Guatemala, Honduras, Mexico, Nicaragua, El Salvador",
+   "from_date": "2026-05-11",
+   "to_date": "2026-12-17",
+   "severity": "Medium impact for agricultural drought in 433400 km2",
+   "url": "https://www.gdacs.org/report.aspx?eventid=1027449&episodeid=17&eventtype=DR"
+  },
+  {
+   "event_type": "DR",
+   "event_id": 1027450,
+   "alert_level": "Orange",
+   "name": "Drought in Burundi, Democratic Republic of Congo, Central African Republic, Cameroon, Djibouti, Eritrea, Ethiopia, Kenya, Nigeria, Rwanda, Sudan, Somalia, South Sudan, Chad, Tanzania, Uganda",
+   "country": "Burundi, Democratic Republic of Congo, Central African Republic, Cameroon, Djibouti, Eritrea, Ethiopia, Kenya, Nigeria, Rwanda, Sudan, Somalia, South Sudan, Chad, Tanzania, Uganda",
+   "from_date": "2026-05-21",
+   "to_date": "2026-12-17",
+   "severity": "Medium impact for agricultural drought in 1394167 km2",
+   "url": "https://www.gdacs.org/report.aspx?eventid=1027450&episodeid=16&eventtype=DR"
+  }
+ ],
+ "usgs": [
+  {
+   "id": "us7000u727",
+   "title": "M 7.1 - East of Hokkaido, Japan",
+   "magnitude": 7.1,
+   "place": "East of Hokkaido, Japan",
+   "time_utc": "2026-12-18T12:54:45.853000Z",
+   "alert": "yellow",
+   "tsunami": 1,
+   "felt": 40,
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727"
+  }
+ ],
+ "wikipedia": {
+  "note": "Wikipedia text is CC BY-SA 4.0. Use only to understand events; write prayer lines in our own words.",
+  "in_the_news": [
+   {
+    "text": "Indigenous Brazilian leader and environmentalist Raoni Metuktire dies.",
+    "links": [
+     "Raoni Metuktire",
+     "Indigenous peoples in Brazil"
+    ]
+   },
+   {
+    "text": "At least 64 people are killed in a 5.4 magnitude earthquake in Gansu province, China.",
+    "links": [
+     "2026 Huining earthquake",
+     "Gansu"
+    ]
+   },
+   {
+    "text": "Explosions at an explosives manufacturing plant in Barič, Serbia, kill at least 14 people and injure more than 1,700 others.",
+    "links": [
+     "2026 Barič explosions",
+     "Barič"
+    ]
+   },
+   {
+    "text": "The National Assembly of South Korea votes to impeach Chief Justice of the Supreme Court Cho Hee-dae for his conduct during the 2024 martial law crisis.",
+    "links": [
+     "Cho Hee-dae",
+     "National Assembly (South Korea)",
+     "Impeachment in South Korea",
+     "2024 South Korean martial law crisis"
+    ]
+   }
+  ],
+  "current_events": [
+   {
+    "date": "2026-12-18",
+    "page": "Portal:Current_events/2026_December_18",
+    "items": [
+     {
+      "section": "Armed conflicts and attacks",
+      "topic": "Middle Eastern crisis / Yemeni civil war",
+      "text": "Houthi–Saudi conflict The Houthis attack a power station in Jazan Province, Saudi Arabia. (Al Arabiya)",
+      "links": [
+       "Houthi–Saudi conflict",
+       "Houthis",
+       "Jazan Province",
+       "Saudi Arabia"
+      ]
+     },
+     {
+      "section": "Armed conflicts and attacks",
+      "topic": "Middle Eastern crisis / 2026 Lebanon war",
+      "text": "The United Nations Security Council approves a plan for the gradual withdrawal of the United Nations Interim Force in Lebanon during 2027, which allows the peacekeepers to continue to assist Lebanon's military in the meantime. (AP)",
+      "links": [
+       "United Nations Security Council",
+       "United Nations Interim Force in Lebanon",
+       "Lebanon",
+       "Lebanese Armed Forces"
+      ]
+     },
+     {
+      "section": "Disasters and accidents",
+      "topic": "2026 Kulti coal mine disaster",
+      "text": "Rescuers locate six more bodies inside a coal mine in Asansol, West Bengal, India, bringing the death toll from the Sunday explosion to 42. (Al Jazeera)",
+      "links": [
+       "Coal mining",
+       "Asansol",
+       "West Bengal",
+       "India"
+      ]
+     },
+     {
+      "section": "Disasters and accidents",
+      "topic": "Mediterranean Sea migrant smuggling",
+      "text": "A boat carrying 49 African migrants from Libya strikes rocks off Lampedusa, Italy, killing 15 people, including seven children. Thirty-two people survive, four of whom require hospitalization, while two remain missing. (Reuters)",
+      "links": [
+       "Emigration from Africa",
+       "Libya",
+       "Lampedusa",
+       "Italy"
+      ]
+     },
+     {
+      "section": "Health and environment",
+      "topic": "",
+      "text": "China reports its first cases of MERS in 11 years including one death. (CNA)",
+      "links": [
+       "China",
+       "MERS"
+      ]
+     },
+     {
+      "section": "Law and crime",
+      "topic": "Killing of Brian Thompson",
+      "text": "Luigi Mangione is sentenced to over 35 years in United States federal prison for the stalking and murder of UnitedHealthcare CEO Brian Thompson in 2024. Mangione remains subject to additional charges related to the shooting brought by the state of New York. (Reuters)",
+      "links": [
+       "Luigi Mangione",
+       "United States",
+       "List of United States federal prisons",
+       "Stalking",
+       "Murder in United States law",
+       "UnitedHealthcare"
+      ]
+     },
+     {
+      "section": "Law and crime",
+      "topic": "Neo-Nazism in Ukraine",
+      "text": "The neo-Nazi Maniac Murder Cult is designated as a foreign terrorist organization by the U.S. Department of State. (Reuters)",
+      "links": [
+       "Neo-Nazism",
+       "Maniac Murder Cult",
+       "United States Department of State list of Foreign Terrorist Organizations",
+       "Department of State"
+      ]
+     },
+     {
+      "section": "Law and crime",
+      "topic": "",
+      "text": "Four people are killed and nine more injured in a mass shooting near a mosque in Zirkuh County, Iran. The perpetrator is arrested. (Reuters)",
+      "links": [
+       "Mass shooting",
+       "Mosque",
+       "Zirkuh County",
+       "Iran"
+      ]
+     }
+    ]
+   },
+   {
+    "date": "2026-12-19",
+    "page": "Portal:Current_events/2026_December_19",
+    "items": []
+   }
+  ]
+ },
+ "morning_star": [
+  {
+   "title": "‘Trespassing’ Conviction of Pastors, Church Employee in Sudan Denounced",
+   "published_utc": "2026-12-18T16:58:48Z",
+   "summary": "JUBA, South Sudan (Morning Star News) – Leaders of the Sudanese Church of Christ (SCOC) criticized the recent conviction of four church leaders and an employee, who were sentenced to pay fines and vacate their headquarters, sources said. The Christians had been acquitted in 2018 and in 2020. After a higher court quietly ordered their conviction […] The post ‘Trespassing’ Conviction of Pastors, Chu",
+   "categories": [
+    "Breaking News",
+    "Christianity",
+    "religious freedom",
+    "Sudanese Church of Christ",
+    "SCOC",
+    "persecution"
+   ],
+   "url": "https://morningstarnews.org/2026/12/trespassing-conviction-of-pastors-church-employee-in-sudan-denounced/"
+  },
+  {
+   "title": "Christian Entrapped in Blasphemy Case Acquitted in Pakistan",
+   "published_utc": "2026-12-17T17:08:33Z",
+   "summary": "LAHORE, Pakistan (Christian Daily International–Morning Star News) – A court in Pakistan on Thursday (Dec. 17) acquitted a Christian who spent four years in prison facing a possible death sentence after he was falsely accused of sharing blasphemous images on social media, his lawyer said. Islamabad Sessions Judge (West) Hakim Khan Bhakar acquitted Ishtiaq Saleem, 34, […] The post Christian Entrapp",
+   "categories": [
+    "Breaking News",
+    "persecution",
+    "islam",
+    "Christianity",
+    "religious freedom",
+    "blasphemy law"
+   ],
+   "url": "https://morningstarnews.org/2026/12/christian-entrapped-in-blasphemy-case-acquitted-in-pakistan/"
+  },
+  {
+   "title": "Church’s Worship Services Suspended in Indonesia Due to Threat",
+   "published_utc": "2026-12-15T16:51:59Z",
+   "summary": "SURABAYA, Indonesia (Morning Star News) – A church in Jambi Province, Indonesia has suspended worship services since early October due to the possibility of harm to the pastor arising from Muslim residents’ opposition, according to local media. The decision to suspend worship services of the Gereja Bethel Indonesia Sepenuh (GBIS), a branch of the Bethel Church […] The post Church’s Worship Service",
+   "categories": [
+    "Spotlight",
+    "persecution",
+    "islam",
+    "Christianity",
+    "religious freedom",
+    "Jambi Province"
+   ],
+   "url": "https://morningstarnews.org/2026/12/churchs-worship-services-suspended-in-indonesia-due-to-threat/"
+  },
+  {
+   "title": "Anglican Priest Killed in Nasarawa, Nigeria; 2nd Pastor Slain in Plateau State",
+   "published_utc": "2026-12-14T16:38:05Z",
+   "summary": "ABUJA, Nigeria (Christian Daily International–Morning Star News) – A second pastor in Nigeria was killed among the 106 people who lost their lives to Fulani militia in the Barkin Ladi area of Plateau state on Dec. 2-6, and an Anglican priest was among six Christians killed in Nasarawa state on Friday (Dec. 11), sources said. Pastor Gwong […] The post Anglican Priest Killed in Nasarawa, Nigeria; 2n",
+   "categories": [
+    "Spotlight",
+    "persecution",
+    "islam",
+    "Christianity",
+    "religious freedom",
+    "Plateau state"
+   ],
+   "url": "https://morningstarnews.org/2026/12/anglican-priest-killed-in-nasarawa-nigeria-2nd-pastor-slain-in-plateau-state/"
+  }
+ ],
+ "who": [
+  {
+   "title": "Mpox clade Ia, Germany",
+   "published": "2026-12-18",
+   "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON633"
+  },
+  {
+   "title": "Yellow fever - WHO African Region",
+   "published": "2026-12-18",
+   "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON637"
+  },
+  {
+   "title": "Ebola disease caused by Bundibugyo virus- Democratic Republic of the Congo",
+   "published": "2026-12-18",
+   "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON636"
+  },
+  {
+   "title": "WHO’s Global Public Health Intelligence Activities – 2025",
+   "published": "2026-12-15",
+   "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON635"
+  },
+  {
+   "title": "Ebola disease caused by Bundibugyo virus- Democratic Republic of the Congo",
+   "published": "2026-12-04",
+   "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON632"
+  },
+  {
+   "title": "Arboviral diseases (chikungunya, dengue, Zika) - Global",
+   "published": "2026-12-03",
+   "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON631"
+  },
+  {
+   "title": "Influenza A(H5N1) - United States of America",
+   "published": "2026-11-24",
+   "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON629"
+  },
+  {
+   "title": "Circulating vaccine-derived poliovirus type 1 – Syrian Arab Republic",
+   "published": "2026-11-23",
+   "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON628"
+  },
+  {
+   "title": "Ebola disease caused by Bundibugyo virus- Democratic Republic of the Congo, Kenya and Nigeria",
+   "published": "2026-11-20",
+   "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON630"
+  }
+ ],
+ "gospel": [
+  {
+   "id": 10,
+   "place": "Niger",
+   "region": "West Africa",
+   "url": "https://en.wikipedia.org/wiki/Christianity_in_Niger"
+  },
+  {
+   "id": 11,
+   "place": "Mongolia",
+   "region": "East Asia",
+   "url": "https://en.wikipedia.org/wiki/Christianity_in_Mongolia"
+  },
+  {
+   "id": 12,
+   "place": "Yemen",
+   "region": "Arabian Peninsula",
+   "url": "https://en.wikipedia.org/wiki/Christianity_in_Yemen"
+  }
+ ]
+}
