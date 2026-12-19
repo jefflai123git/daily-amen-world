@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-19T11:04:16Z",
+ "generated_utc": "2026-12-19T14:58:30Z",
  "date": "2026-12-19",
  "note": "Raw candidates. Not prayer items. Write prayer lines in our own words; never copy source text.",
  "credits": {
@@ -13,22 +13,22 @@
  },
  "errors": {},
  "gdelt": {
-  "window_end_utc": "2026-12-19T11:00:00Z",
-  "files_read": 94,
-  "events_read": 95585,
+  "window_end_utc": "2026-12-19T15:00:00Z",
+  "files_read": 92,
+  "events_read": 85954,
   "countries": [
    {
     "fips": "US",
     "country": "United States",
-    "num_sources": 5593,
-    "num_mentions": 24817,
-    "num_events": 5339,
+    "num_sources": 5269,
+    "num_mentions": 23512,
+    "num_events": 5033,
     "cameo_roots": {
-     "19": 2267,
-     "18": 495,
-     "01": 469,
-     "04": 430,
-     "02": 226
+     "19": 2116,
+     "18": 460,
+     "01": 438,
+     "04": 406,
+     "02": 209
     },
     "top_places": [
      "New York, United States",
@@ -41,93 +41,93 @@
      "shooting",
      "murder",
      "county",
-     "killed",
      "police",
+     "killed",
      "crime",
-     "attack",
-     "death",
-     "trump",
-     "federal",
-     "case",
      "mangione",
      "luigi",
+     "death",
+     "attack",
+     "federal",
+     "trump",
+     "woman",
+     "case",
      "nation",
      "fatal",
      "accused",
-     "woman",
-     "state",
-     "life",
-     "sentenced"
+     "sentenced",
+     "killing",
+     "life"
     ],
     "sample_urls": [
      "https://stopthedrugwar.org/chronicle/drug-war-chronicle-daily-digest-december-18-2026",
+     "https://www.newsweek.com/luigi-mangione-martha-stewart-nyc-courtroom-110-history-12841273",
      "https://nypost.com/2026/12/18/us-news/olivia-kim-quinns-prior-road-rage-attacks-revealed-by-san-francisco-police/",
      "https://www.atlantanewsfirst.com/2026/12/18/medicaid-expansion-faces-divided-government-when-lawmakers-return-january/",
-     "https://weartv.com/news/nation-world/louisiana-man-accused-of-setting-his-71-year-old-mother-on-fire-causing-her-death-attacked-murder-homicide-investigaton-probe-death-true-crime",
-     "https://www.latimes.com/politics/story/2026-12-18/trumps-veto-of-latest-epstein-transparency-law-failed-now-comes-legal-war"
+     "https://weartv.com/news/nation-world/louisiana-man-accused-of-setting-his-71-year-old-mother-on-fire-causing-her-death-attacked-murder-homicide-investigaton-probe-death-true-crime"
     ]
    },
    {
     "fips": "IN",
     "country": "India",
-    "num_sources": 977,
-    "num_mentions": 4610,
-    "num_events": 954,
+    "num_sources": 897,
+    "num_mentions": 4174,
+    "num_events": 871,
     "cameo_roots": {
-     "19": 278,
-     "04": 177,
-     "14": 91,
-     "01": 72,
-     "11": 57
+     "19": 266,
+     "04": 162,
+     "14": 67,
+     "01": 65,
+     "11": 48
     },
     "top_places": [
      "Mumbai, Maharashtra, India",
      "Delhi, Delhi, India",
      "India",
      "Pune, Maharashtra, India",
-     "Madhya Pradesh, Madhya Pradesh, India"
+     "Nagpur, Maharashtra, India"
     ],
     "keywords": [
      "pawar",
      "india",
-     "sharad",
-     "shah",
-     "amit",
-     "meets",
      "delhi",
-     "articleshow",
+     "sharad",
+     "amit",
+     "shah",
      "congress",
+     "meets",
+     "articleshow",
      "police",
-     "protest",
-     "karnataka",
-     "leader",
-     "arrested",
-     "mumbai",
-     "attack",
-     "tribal",
-     "killed",
      "murder",
-     "city"
+     "report",
+     "karnataka",
+     "city",
+     "arrested",
+     "centre",
+     "mumbai",
+     "maharashtra",
+     "court",
+     "leader"
     ],
     "sample_urls": [
      "https://visionmp.com/world/amit-shah-meets-sharad-pawar/",
      "http://www.indiagazette.com/news/279512197/karnataka-cm-shivakumar-urges-all-parties-to-unite-press-centre-for-state-drought-relief",
-     "https://www.freepressjournal.in/bhopal/panna-tribal-protest-tribal-leader-mahipal-singh-maravi-laid-to-rest-after-cm-mohan-yadavs-assurance-4-arrested",
+     "https://www.dailyexcelsior.com/disagree-with-rahuls-remarks-on-pawar-says-raut-but-slams-ncp-sp-over-delimitation-bill-support/",
      "https://www.newslaundry.com/2026/12/18/methane-warnings-ignored-safety-lamps-broken-inside-bengal-mine-that-buried-its-workers",
-     "https://www.mangalorean.com/four-killed-in-elephant-attack-in-ktakas-madikeri-cm-expresses-condolences/"
+     "https://www.hindustantimes.com/cities/delhi-news/delhi-police-arrests-shooters-involved-in-rohtak-gang-war-woman-who-entrapped-target-to-be-extradited-from-baku-101797618341166.html"
     ]
    },
    {
     "fips": "IS",
     "country": "Israel",
-    "num_sources": 833,
-    "num_mentions": 3479,
-    "num_events": 811,
+    "num_sources": 801,
+    "num_mentions": 3157,
+    "num_events": 790,
     "cameo_roots": {
-     "19": 279,
-     "04": 84,
-     "14": 83,
-     "01": 66,
+     "19": 251,
+     "04": 85,
+     "01": 77,
+     "14": 68,
      "18": 65
     },
     "top_places": [
@@ -139,252 +139,202 @@
     ],
     "keywords": [
      "israel",
-     "israeli",
      "gaza",
-     "peacekeepers",
-     "protests",
-     "israels",
-     "iran",
+     "israeli",
      "killed",
+     "israels",
+     "protests",
+     "peacekeepers",
      "arab",
      "eisenkot",
-     "trump",
-     "syria",
-     "killing",
+     "iran",
+     "christmas",
      "west",
      "bank",
-     "government",
+     "killing",
+     "trump",
+     "catholic",
+     "syria",
      "blog",
-     "against",
-     "soldiers",
-     "india"
+     "government",
+     "soldiers"
     ],
     "sample_urls": [
      "https://countercurrents.org/2026/12/israels-robotic-warfare-ambitions-in-gaza-from-human-soldiers-to-armed-machines-and-the-future-of-automated-killing/",
+     "https://www.nbcnews.com/world/gaza/christmas-visit-gaza-catholic-leader-finds-flooded-tents-people-need-e-rcna615458",
      "https://arynews.tv/new-israel-pm-says-india-to-remain-top-priority-hails-modis-position-on-iran-war",
-     "https://www.middleeasteye.net/news/germany-awards-israels-elbit-5bn-contracts-despite-protests-over-its-role-gaza-genocide",
-     "https://www.christiandaily.com/news/catholic-school-in-west-bank-to-appeal-in-case-of-muslim-girls-wearing-hijabs",
-     "https://www.pakistantimes.com/pakistan-gaza-contact-group-berlin-aid-december-2026-20181/"
+     "https://www.newsweek.com/palestinian-christians-fear-existential-threat-as-tense-christmas-nears-12840547",
+     "https://www.middleeasteye.net/news/germany-awards-israels-elbit-5bn-contracts-despite-protests-over-its-role-gaza-genocide"
     ]
    },
    {
     "fips": "UK",
     "country": "United Kingdom",
-    "num_sources": 764,
-    "num_mentions": 3716,
-    "num_events": 702,
+    "num_sources": 576,
+    "num_mentions": 2884,
+    "num_events": 526,
     "cameo_roots": {
-     "19": 163,
-     "04": 113,
-     "18": 84,
-     "01": 77,
-     "02": 40
+     "19": 133,
+     "18": 69,
+     "04": 63,
+     "01": 59,
+     "02": 28
     },
     "top_places": [
      "London, London, City of, United Kingdom",
      "United Kingdom",
-     "South Yorkshire, United Kingdom (general), United Kingdom",
-     "Manchester, Manchester, United Kingdom",
-     "Cambridge, Cambridgeshire, United Kingdom"
+     "Northern Ireland, Craigavon, United Kingdom",
+     "Glasgow, Glasgow City, United Kingdom",
+     "Buckingham Palace, Westminster, United Kingdom"
     ],
     "keywords": [
-     "train",
      "girl",
+     "train",
      "afghan",
      "jailed",
      "attack",
-     "warns",
-     "church",
-     "priest",
-     "abuse",
      "bomb",
+     "warns",
+     "warning",
      "nationals",
-     "manchester",
      "london",
-     "asylum",
+     "letter",
      "bound",
-     "seekers",
-     "murder",
-     "sexual",
+     "teenage",
      "sexually",
-     "teenage"
+     "church",
+     "health",
+     "week",
+     "attacks",
+     "ireland",
+     "small"
     ],
     "sample_urls": [
-     "https://www.independent.co.uk/news/uk/home-news/asylum-seekers-refugees-documentary-a-message-home-b3101313.html",
-     "https://www.bournemouthecho.co.uk/news/national/26830286.church-england-closed-eyes-ears-sexual-abuse-say-victims-priest/",
+     "https://www.walesonline.co.uk/news/health/ukhsa-6-week-warning-life-35078456",
      "https://www.eadt.co.uk/news/national/26831562.afghan-nationals-jailed-sex-attack-teenage-girl-london-bound-train/",
-     "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/manchester-groom-killed-wedding-murder-35073419",
-     "https://www.hamhigh.co.uk/news/national/26831819.afghan-men-sexually-assaulted-girl-14-train-arrived-uk-small-boat/"
+     "https://www.hamhigh.co.uk/news/national/26831819.afghan-men-sexually-assaulted-girl-14-train-arrived-uk-small-boat/",
+     "https://www.irishnews.com/news/northern-ireland/new-ira-claim-responsibility-for-letter-bomb-attacks-USHNFSBBHRGCNGZRPLNTVBOWUQ/",
+     "https://www.aljazeera.com/news/2026/12/18/uk-mosques-warned-to-stay-vigilant-after-bomb-threats-what-we-know"
     ]
    },
    {
     "fips": "UP",
     "country": "Ukraine",
-    "num_sources": 529,
-    "num_mentions": 1730,
-    "num_events": 485,
+    "num_sources": 546,
+    "num_mentions": 1937,
+    "num_events": 454,
     "cameo_roots": {
-     "19": 167,
-     "04": 74,
-     "01": 52,
-     "11": 29,
-     "05": 27
+     "19": 150,
+     "04": 67,
+     "01": 49,
+     "05": 29,
+     "18": 28
     },
     "top_places": [
      "Kyiv, Kyyiv, Misto, Ukraine",
      "Ukraine",
      "Crimea, Krym, Avtonomna Respublika, Ukraine",
-     "Donbas, Ukraine (general), Ukraine",
-     "Kharkiv, Kharkivs'ka Oblast', Ukraine"
+     "Kharkiv, Kharkivs'ka Oblast', Ukraine",
+     "Izmail, Odes'ka Oblast, Ukraine"
     ],
     "keywords": [
      "ukraine",
      "russia",
      "ceasefire",
      "zelenskyy",
+     "killed",
      "trump",
-     "bridge",
+     "military",
+     "suspect",
+     "kyiv",
      "talks",
+     "charges",
+     "commander",
      "three",
+     "bombing",
      "nato",
      "outlines",
      "holiday",
-     "defence",
      "phase",
      "discussed",
-     "highlights",
-     "ukrainian",
-     "attacks",
-     "crimea",
-     "truces",
-     "offer"
+     "highlights"
     ],
     "sample_urls": [
+     "https://www.countytimes.co.uk/news/national/26832249.ukraine-charges-suspect-kyiv-car-bombing-killed-military-commander/",
      "http://www.europesun.com/news/279512338/zelenskyy-outlines-three-phase-ceasefire-discussed-with-trump-highlights-eu-and-nato-defence-talks",
      "http://www.rightspeak.net/2026/12/100-combat-clashes-11-kostiantynivka-7.html",
      "https://www.theguardian.com/world/2026/dec/19/ukraine-war-briefing-zelenskyy-says-upcoming-truces-with-russia-offer-good-chance-for-longer-ceasefire",
-     "https://georgiatoday.ge/ukraine-latest-ukraine-makes-territorial-gains-hopes-grow-for-holiday-ceasefires/",
-     "https://www.straitstimes.com/world/europe/ukraine-attacks-crimean-bridge-moscow-installed-official-says"
+     "https://georgiatoday.ge/ukraine-latest-ukraine-makes-territorial-gains-hopes-grow-for-holiday-ceasefires/"
     ]
    },
    {
     "fips": "RS",
     "country": "Russia",
-    "num_sources": 487,
-    "num_mentions": 1829,
-    "num_events": 460,
+    "num_sources": 476,
+    "num_mentions": 1935,
+    "num_events": 418,
     "cameo_roots": {
-     "19": 153,
-     "01": 56,
+     "19": 132,
+     "01": 55,
      "04": 50,
-     "18": 36,
-     "11": 34
+     "11": 34,
+     "03": 23
     },
     "top_places": [
      "Moscow, Moskva, Russia",
      "Russia",
      "Kremlin, Moskva, Russia",
      "Petersburg, Sankt-Peterburg, Russia",
-     "Pokrovsk, Mordoviya, Russia"
+     "Kaliningrad, Kaliningradskaya Oblast', Russia"
     ],
     "keywords": [
      "ukraine",
      "russia",
-     "bridge",
+     "military",
+     "killed",
      "ceasefire",
-     "russian",
+     "commander",
+     "suspect",
+     "charges",
+     "kyiv",
+     "bridge",
+     "bombing",
+     "attack",
+     "zelenskyy",
+     "holiday",
      "southeast",
      "russias",
-     "zelenskyy",
-     "attack",
+     "russian",
      "attacks",
-     "asians",
-     "holiday",
-     "offered",
-     "duped",
-     "fight",
-     "crimean",
-     "ceasefires",
-     "crimea",
-     "truces",
-     "offer"
+     "drone",
+     "truces"
     ],
     "sample_urls": [
+     "https://www.countytimes.co.uk/news/national/26832249.ukraine-charges-suspect-kyiv-car-bombing-killed-military-commander/",
      "https://www.theguardian.com/world/2026/dec/19/ukraine-war-briefing-zelenskyy-says-upcoming-truces-with-russia-offer-good-chance-for-longer-ceasefire",
      "https://www.asiaone.com:443/asia/offered-job-not-war-southeast-asians-duped-russias-fight-0",
      "https://georgiatoday.ge/ukraine-latest-ukraine-makes-territorial-gains-hopes-grow-for-holiday-ceasefires/",
-     "https://www.themoscowtimes.com/2026/12/18/russian-regions-slash-benefits-for-war-veterans-and-families-of-fallen-soldiers-a812563",
-     "https://www.nzherald.co.nz/world/russia-accuses-ukraine-of-fresh-drone-attack-on-crimea-bridge/JA36XVNBIFCDBOJJASPZMZ2W3M/"
-    ]
-   },
-   {
-    "fips": "IR",
-    "country": "Iran",
-    "num_sources": 446,
-    "num_mentions": 1899,
-    "num_events": 423,
-    "cameo_roots": {
-     "19": 132,
-     "04": 76,
-     "01": 40,
-     "14": 23,
-     "05": 20
-    },
-    "top_places": [
-     "Tehran, Tehran, Iran",
-     "Iran",
-     "Minab, Sistan va Baluchestan, Iran",
-     "Sakhar, Bushehr, Iran",
-     "Zirkuh, Hormozgan, Iran"
-    ],
-    "keywords": [
-     "iran",
-     "trump",
-     "countries",
-     "detail",
-     "warns",
-     "suicide",
-     "israel",
-     "attack",
-     "donald",
-     "bombed",
-     "celebrating",
-     "christmas",
-     "iranian",
-     "report",
-     "troops",
-     "force",
-     "strategic",
-     "call",
-     "backed",
-     "african"
-    ],
-    "sample_urls": [
-     "https://www.newsweek.com/how-countries-donald-trump-has-bombed-are-celebrating-christmas-12804620",
-     "https://www.presstv.co.uk/Detail/2026/12/19/783514/americas-troops-cant-stomach-war-crimes-iranian-official-reacts-to-soldiers-suicide-report",
-     "https://www.aol.co.uk/articles/miliband-warns-us-against-renewing-171744000.html",
-     "https://www.aljazeera.com/news/2026/12/18/why-iran-is-demanding-compensation-from-five-arab-countries-over-iran-war",
-     "https://www.ghanamma.com/2026/12/18/trump-warns-three-african-countries-over-strategic-iran-deal/"
+     "https://pakobserver.net/pakistan-to-brief-foreign-missions-on-reko-diq-attack-investigation/"
     ]
    },
    {
     "fips": "CA",
     "country": "Canada",
-    "num_sources": 426,
-    "num_mentions": 1880,
-    "num_events": 401,
+    "num_sources": 434,
+    "num_mentions": 1928,
+    "num_events": 410,
     "cameo_roots": {
-     "19": 123,
-     "04": 45,
-     "01": 45,
-     "02": 26,
-     "17": 25
+     "19": 115,
+     "04": 46,
+     "01": 40,
+     "02": 28,
+     "18": 27
     },
     "top_places": [
      "Ottawa, Ontario, Canada",
      "Canada",
-     "Quebec, Quebec, Canada",
      "Calgary, Alberta, Canada",
+     "Quebec, Quebec, Canada",
      "Toronto, Ontario, Canada"
     ],
     "keywords": [
@@ -396,310 +346,353 @@
      "hassan",
      "diab",
      "bombing",
+     "christmas",
      "calgary",
      "police",
-     "alberta",
      "bill",
      "indigenous",
+     "life",
+     "light",
      "warns",
      "association",
      "delaying",
      "major",
-     "projects",
-     "justice",
-     "predator"
+     "projects"
     ],
     "sample_urls": [
      "https://www.cp24.com/news/canada/2026/12/19/france-says-canada-declined-extradition-request-for-hassan-diab-over-1980-bombing/",
      "https://calgarysun.com/calgary-news/jail-warranted-for-city-man-who-meted-out-vigilante-justice-as-part-of-a-to-catch-a-predator-scheme",
+     "https://www.winnipegfreepress.com/arts-and-life/life/faith/2026/12/19/dutch-villages-to-light-candles-on-christmas-eve-for-thousands-of-canadas-war-dead",
      "https://www.wellandtribune.ca/news/canada/calgary-police-warn-public-after-high-risk-offender-released/article_ca5b0a8f-9a69-539b-bac9-2cf49ac15fc4.html",
-     "https://www.chroniclejournal.com/news/national/france-says-canada-declined-extradition-request-for-hassan-diab-over-1980-bombing/article_876ecca7-14c2-5284-b778-4f70f953a2a2.html",
-     "https://www.thepeterboroughexaminer.com/news/canada/france-says-canada-declined-extradition-request-for-hassan-diab-over-1980-bombing/article_070f53db-8239-5d8a-a991-348b7af87398.html"
+     "https://www.chroniclejournal.com/news/national/france-says-canada-declined-extradition-request-for-hassan-diab-over-1980-bombing/article_876ecca7-14c2-5284-b778-4f70f953a2a2.html"
+    ]
+   },
+   {
+    "fips": "IR",
+    "country": "Iran",
+    "num_sources": 369,
+    "num_mentions": 1608,
+    "num_events": 354,
+    "cameo_roots": {
+     "19": 99,
+     "01": 52,
+     "04": 49,
+     "14": 23,
+     "11": 20
+    },
+    "top_places": [
+     "Tehran, Tehran, Iran",
+     "Iran",
+     "Minab, Sistan va Baluchestan, Iran",
+     "Sakhar, Bushehr, Iran",
+     "Gulf Of Oman, Iran (general), Iran"
+    ],
+    "keywords": [
+     "iran",
+     "suicide",
+     "detail",
+     "iranian",
+     "trump",
+     "report",
+     "warns",
+     "attack",
+     "troops",
+     "israel",
+     "force",
+     "cant",
+     "stomach",
+     "crimes",
+     "official",
+     "reacts",
+     "soldiers",
+     "first",
+     "killing",
+     "kids"
+    ],
+    "sample_urls": [
+     "https://www.presstv.co.uk/Detail/2026/12/19/783514/americas-troops-cant-stomach-war-crimes-iranian-official-reacts-to-soldiers-suicide-report",
+     "https://www.aol.co.uk/articles/miliband-warns-us-against-renewing-171744000.html",
+     "https://www.aljazeera.com/news/2026/12/18/why-iran-is-demanding-compensation-from-five-arab-countries-over-iran-war",
+     "https://aa.com.tr/en/us-israel-iran-war/iran-s-top-diplomat-criticizes-european-bias-in-call-with-egyptian-german-counterparts/4164111",
+     "https://timesofindia.indiatimes.com/world/us/we-arent-defending-anything-were-killing-kids-us-airmans-suicide-raises-question-over-iran-war-toll-report/articleshow/136871079.cms"
     ]
    },
    {
     "fips": "NI",
     "country": "Nigeria",
-    "num_sources": 394,
-    "num_mentions": 1514,
-    "num_events": 394,
+    "num_sources": 341,
+    "num_mentions": 1389,
+    "num_events": 341,
     "cameo_roots": {
-     "19": 126,
-     "01": 47,
-     "04": 46,
-     "05": 36,
-     "18": 30
+     "19": 128,
+     "01": 39,
+     "18": 32,
+     "05": 27,
+     "14": 25
     },
     "top_places": [
-     "Lagos, Lagos, Nigeria",
-     "Abuja, Abuja Federal Capital Territory, Nigeria",
      "Nigeria",
-     "Kano, Kano, Nigeria",
-     "Rivers State, Rivers, Nigeria"
+     "Abuja, Abuja Federal Capital Territory, Nigeria",
+     "Lagos, Lagos, Nigeria",
+     "Rivers State, Rivers, Nigeria",
+     "Kano, Kano, Nigeria"
     ],
     "keywords": [
      "campaign",
-     "election",
      "osun",
      "plateau",
-     "nigeria",
-     "tinubus",
-     "surges",
+     "election",
      "support",
-     "kwankwaso",
-     "buhari",
-     "attack",
-     "warns",
+     "troops",
+     "tinubus",
+     "against",
      "adeleke",
      "promises",
      "families",
      "kidnapped",
      "travellers",
-     "bomb",
-     "armoured",
-     "bought"
+     "nigeria",
+     "wike",
+     "rivers",
+     "political",
+     "takes",
+     "churches",
+     "kwankwaso"
     ],
     "sample_urls": [
      "https://www.premiumtimesng.com/news/top-news/933551-adeleke-promises-support-for-families-of-kidnapped-osun-travellers.html",
-     "https://www.christianitytoday.com/2026/12/use-of-bible-apps-surges-in-parts-of-africa/",
      "https://leadership.ng/wike-takes-tinubus-2027-re-election-campaign-to-rivers-churches/",
      "https://www.opinionnigeria.com/kwankwaso-reveals-how-he-bought-buhari-armoured-car-that-protected-him-from-bomb-attack/",
-     "https://thesun.ng/oyo-2027-campaign-violence-mutual-accusations-threaten-political-peace-2/"
+     "https://thesun.ng/oyo-2027-campaign-violence-mutual-accusations-threaten-political-peace-2/",
+     "https://dailytrust.com/plateau-attacks-troops-deployed-as-govt-rebuilds-destroyed-homes/"
     ]
    },
    {
     "fips": "CH",
     "country": "China",
-    "num_sources": 382,
-    "num_mentions": 1558,
-    "num_events": 372,
+    "num_sources": 308,
+    "num_mentions": 1248,
+    "num_events": 298,
     "cameo_roots": {
-     "19": 101,
-     "04": 68,
-     "01": 41,
-     "11": 25,
-     "14": 20
+     "19": 83,
+     "04": 40,
+     "01": 33,
+     "14": 21,
+     "11": 18
     },
     "top_places": [
      "China",
      "Beijing, Beijing, China",
-     "Shenzhen, Guangdong, China",
      "Wan Shou, Anhui, China",
+     "Jiahao, Hainan, China",
      "Kang Wei, Fujian, China"
     ],
     "keywords": [
-     "lutnick",
      "china",
-     "howard",
      "jacky",
      "liang",
-     "nvidia",
+     "lutnick",
      "chinese",
+     "nvidia",
+     "howard",
      "chef",
-     "senate",
+     "york",
      "killed",
-     "mourners",
-     "funeral",
      "commerce",
-     "hearing",
+     "city",
+     "goodbye",
      "secretary",
+     "mourners",
      "dedicated",
      "father",
-     "attack",
-     "subway",
-     "york"
+     "opinion",
+     "aseanplus",
+     "senate"
     ],
     "sample_urls": [
-     "https://fortune.com/2026/12/18/howard-lutnick-senate-hearing-ceo-lessons/",
      "https://www.kitv.com/news/national/mourners-say-goodbye-to-jacky-liang-dedicated-father-and-chef-killed-in-new-york-city/article_5f11d906-ed85-5664-8629-94bc29e0cfe4.html",
      "https://www.nakedcapitalism.com/2026/12/commerce-secretary-howard-lutnick-flails-about-in-senate-hearing-as-kennedy-warren-and-others-call-for-resignation.html",
-     "https://www.theepochtimes.com/world/former-us-marine-corps-pilot-extradited-to-us-over-alleged-training-of-chinese-military-pilots-6138468",
-     "https://timesofindia.indiatimes.com/world/us/tributes-pour-in-as-chinese-chef-jacky-liang-laid-to-rest-mamdani-hochul-attend-funeral-watch/articleshow/136858975.cms"
+     "https://timesofindia.indiatimes.com/world/us/tributes-pour-in-as-chinese-chef-jacky-liang-laid-to-rest-mamdani-hochul-attend-funeral-watch/articleshow/136858975.cms",
+     "https://www.theepochtimes.com/opinion/doing-beijings-work-for-it-what-the-usaid-files-reveal-6131759",
+     "https://www.kten.com/news/national/mourners-say-goodbye-to-jacky-liang-dedicated-father-and-chef-killed-in-new-york-city/article_41c288f7-980a-57d1-aae9-93bebf6a13bd.html"
     ]
    },
    {
     "fips": "PK",
     "country": "Pakistan",
-    "num_sources": 330,
-    "num_mentions": 1405,
-    "num_events": 330,
+    "num_sources": 272,
+    "num_mentions": 1252,
+    "num_events": 272,
     "cameo_roots": {
-     "04": 81,
-     "19": 60,
-     "01": 43,
-     "05": 26,
-     "11": 22
+     "19": 56,
+     "04": 56,
+     "01": 38,
+     "02": 19,
+     "11": 15
     },
     "top_places": [
      "Pakistan",
      "Islamabad, Islamabad, Pakistan",
-     "Balochistan, Balochistan, Pakistan",
      "Lahore, Punjab, Pakistan",
-     "Peshawar, North-West Frontier, Pakistan"
+     "Reko Diq, Balochistan, Pakistan",
+     "Kasur, Punjab, Pakistan"
     ],
     "keywords": [
      "pakistan",
      "attack",
      "reko",
-     "steps",
-     "diplomatic",
-     "outreach",
-     "secures",
-     "support",
+     "foreign",
      "killed",
      "iran",
-     "foreign",
+     "missions",
+     "reaffirms",
+     "condemns",
      "december",
+     "saudi",
+     "indian",
+     "firing",
+     "kasur",
      "dossier",
-     "security",
      "examining",
      "truth",
      "fabrication",
      "eastern",
-     "front",
-     "workers"
+     "front"
     ],
     "sample_urls": [
-     "https://tribune.com.pk/story/2646218/pakistan-steps-up-diplomatic-outreach-after-reko-diq-attack-secures-international-support-fo",
      "https://pakobserver.net/war-1971-examining-truth-and-fabrication-eastern-front/",
+     "https://pakobserver.net/pakistan-to-brief-foreign-missions-on-reko-diq-attack-investigation/",
      "https://www.samaa.tv/2087362506-pakistan-condemns-indian-bsf-firing-in-kasur-that-killed-farmer",
      "https://dailyk2.com/pakistan-reaffirms-security-of-foreign-nationals-after-reko-diq-terrorist-attack/",
      "https://www.pakistantimes.com/pakistan-un-west-bank-settlements-gaza-ceasefire-december-2026-20060/"
     ]
    },
    {
-    "fips": "AS",
-    "country": "Australia",
-    "num_sources": 240,
-    "num_mentions": 1419,
-    "num_events": 229,
+    "fips": "SO",
+    "country": "Somalia",
+    "num_sources": 254,
+    "num_mentions": 843,
+    "num_events": 244,
     "cameo_roots": {
-     "19": 52,
-     "01": 35,
-     "04": 29,
-     "06": 22,
-     "18": 16
+     "11": 62,
+     "01": 37,
+     "19": 37,
+     "04": 22,
+     "02": 17
     },
     "top_places": [
-     "Australia",
-     "Sydney, New South Wales, Australia",
-     "Illawarra, Victoria, Australia",
-     "Canberra, Australian Capital Territory, Australia",
-     "Minderoo, Western Australia, Australia"
+     "Somalia",
+     "Mogadishu, Banaadir, Somalia",
+     "Baidoa, Bay, Somalia",
+     "Garowe, Nugaal, Somalia",
+     "Dawa, Somalia (general), Somalia"
     ],
     "keywords": [
-     "australia",
+     "somali",
+     "somalia",
+     "refugees",
+     "rubio",
+     "clears",
+     "without",
+     "warns",
+     "thousands",
+     "deported",
+     "deport",
+     "kenya",
+     "bakaal",
+     "mogadishu",
+     "deeper",
+     "diplomatic",
+     "isolation",
+     "deputy",
+     "permanent",
      "attack",
-     "christmas",
-     "shelves",
-     "cyber",
-     "woolworths",
-     "before",
-     "leaves",
-     "bare",
-     "warrior",
-     "adelaide",
-     "australian",
-     "crocodile",
-     "food",
-     "warwick",
-     "first",
-     "queensland",
-     "kmart",
-     "finds",
-     "australianz"
+     "deportation"
     ],
     "sample_urls": [
+     "https://www.garoweonline.com/en/news/somalia/politics/somalia-bakaal-warns-mogadishu-of-deeper-diplomatic-isolation",
+     "https://www.the-star.co.ke/news/2026-12-18-igad-deputy-condemns-attack-on-kenya-by-somali-speaker",
+     "https://www.inquisitr.com/rubio-somali-refugees-deportation-green-cards/",
+     "https://diplomat.so/articles/1649/Somali-MP-Says-Al-Shabaab-Occupied-His-Home-in-Baidoa",
+     "https://www.garoweonline.com/en/news/somalia/politics/somalia-deputy-pm-aide-abdullahi-macalin-barre-arrested"
+    ]
+   },
+   {
+    "fips": "AS",
+    "country": "Australia",
+    "num_sources": 241,
+    "num_mentions": 1404,
+    "num_events": 186,
+    "cameo_roots": {
+     "19": 42,
+     "01": 31,
+     "06": 22,
+     "04": 16,
+     "18": 13
+    },
+    "top_places": [
+     "Sydney, New South Wales, Australia",
+     "Australia",
+     "Illawarra, Victoria, Australia",
+     "Minderoo, Western Australia, Australia",
+     "Perth, Western Australia, Australia"
+    ],
+    "keywords": [
+     "sydney",
+     "awards",
+     "named",
+     "williams",
+     "host",
+     "city",
+     "earthshot",
+     "prize",
+     "australia",
+     "attack",
+     "cyber",
+     "christmas",
+     "shelves",
+     "woolworths",
+     "leaves",
+     "bare",
+     "before",
+     "warrior",
+     "crocodile",
+     "food"
+    ],
+    "sample_urls": [
+     "https://www.runcornandwidnesworld.co.uk/news/national/26832383.sydney-named-host-city-williams-earthshot-prize-awards/",
      "https://www.straitstimes.com/asia/australianz/international-student-attacked-by-large-crocodile-while-snorkelling-in-queensland-australia",
-     "https://www.hawkesburygazette.com/australia-at-a-crossroads-the-invisible-war-and-the-politics-of-distraction/",
      "https://www.juneesoutherncross.com.au/story/9412203/australia-star-head-creates-history-at-adelaide-oval/",
      "https://www.illawarramercury.com.au/story/9411745/advocates-call-for-halt-to-ndis-community-participation-cuts/",
      "https://if.com.au/production-underway-on-warwick-thorntons-first-warrior-with-jarron-andy-david-wenham-luke-hemsworth/"
     ]
    },
    {
-    "fips": "SO",
-    "country": "Somalia",
-    "num_sources": 198,
-    "num_mentions": 674,
-    "num_events": 188,
-    "cameo_roots": {
-     "11": 50,
-     "19": 37,
-     "01": 27,
-     "02": 16,
-     "17": 10
-    },
-    "top_places": [
-     "Somalia",
-     "Mogadishu, Banaadir, Somalia",
-     "Baidoa, Bay, Somalia",
-     "Dawa, Somalia (general), Somalia",
-     "Doolow, Gedo, Somalia"
-    ],
-    "keywords": [
-     "somali",
-     "refugees",
-     "rubio",
-     "thousands",
-     "deported",
-     "clears",
-     "somalia",
-     "kenya",
-     "without",
-     "permanent",
-     "trump",
-     "attack",
-     "residence",
-     "deport",
-     "speaker",
-     "shabaab",
-     "deportation",
-     "administration",
-     "begin",
-     "deporting"
-    ],
-    "sample_urls": [
-     "https://www.the-star.co.ke/news/2026-12-18-igad-deputy-condemns-attack-on-kenya-by-somali-speaker",
-     "https://www.inquisitr.com/rubio-somali-refugees-deportation-green-cards/",
-     "https://diplomat.so/articles/1649/Somali-MP-Says-Al-Shabaab-Occupied-His-Home-in-Baidoa",
-     "https://www.kdrv.com/news/social/trump-administration-clears-way-to-begin-deporting-thousands-of-somali-refugees/article_c745965f-3dcf-5651-b5b1-18c659a28d32.html",
-     "https://www.dw.com/en/somali-somalia-refugees-deported-us-rubio/a-80265534"
-    ]
-   },
-   {
     "fips": "GM",
     "country": "Germany",
-    "num_sources": 179,
-    "num_mentions": 878,
-    "num_events": 172,
+    "num_sources": 162,
+    "num_mentions": 815,
+    "num_events": 155,
     "cameo_roots": {
-     "04": 49,
-     "19": 38,
-     "01": 16,
-     "14": 12,
-     "03": 12
+     "04": 40,
+     "19": 39,
+     "03": 13,
+     "11": 11,
+     "14": 11
     },
     "top_places": [
      "Germany",
      "Berlin, Berlin, Germany",
-     "Magdeburg, Sachsen-Anhalt, Germany",
      "Munich, Bayern, Germany",
-     "Schleswig, Schleswig-Holstein, Germany"
+     "Schleswig, Schleswig-Holstein, Germany",
+     "Koblenz, Rheinland-Pfalz, Germany"
     ],
     "keywords": [
      "germany",
      "warns",
-     "attack",
-     "german",
+     "berlin",
+     "christmas",
      "awards",
-     "pakistan",
-     "steps",
-     "diplomatic",
-     "outreach",
-     "reko",
-     "secures",
-     "support",
      "israels",
      "elbit",
      "contracts",
@@ -707,38 +700,46 @@
      "protests",
      "miliband",
      "against",
-     "renewing"
+     "renewing",
+     "market",
+     "attack",
+     "terror",
+     "emergencies",
+     "disease",
+     "outbreak",
+     "item"
     ],
     "sample_urls": [
-     "https://tribune.com.pk/story/2646218/pakistan-steps-up-diplomatic-outreach-after-reko-diq-attack-secures-international-support-fo",
      "https://www.aol.co.uk/articles/miliband-warns-us-against-renewing-171744000.html",
      "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON633",
      "https://gulfnews.com/uae/middle-east-war-7-things-uae-residents-need-to-know-today-december-19-1.500789327",
-     "https://www.middleeasteye.net/news/germany-awards-israels-elbit-5bn-contracts-despite-protests-over-its-role-gaza-genocide"
+     "https://www.middleeasteye.net/news/germany-awards-israels-elbit-5bn-contracts-despite-protests-over-its-role-gaza-genocide",
+     "https://www.dw.com/en/berlin-christmas-market-attack-reshaped-how-germany-confronts-terror/a-80261988"
     ]
    },
    {
     "fips": "KE",
     "country": "Kenya",
-    "num_sources": 154,
-    "num_mentions": 709,
-    "num_events": 130,
+    "num_sources": 156,
+    "num_mentions": 706,
+    "num_events": 131,
     "cameo_roots": {
-     "19": 31,
-     "04": 26,
-     "01": 18,
+     "19": 25,
+     "04": 20,
+     "01": 20,
      "11": 15,
-     "02": 8
+     "02": 12
     },
     "top_places": [
      "Nairobi, Nairobi Area, Kenya",
      "Kilifi, Coast, Kenya",
-     "Meru, Eastern, Kenya",
      "Kenya",
+     "Meru, Eastern, Kenya",
      "Sabaki River, Kenya (general), Kenya"
     ],
     "keywords": [
      "kenya",
+     "warns",
      "somali",
      "anthrax",
      "outbreak",
@@ -747,22 +748,21 @@
      "meat",
      "leads",
      "fatalities",
-     "igad",
-     "deputy",
-     "condemns",
-     "attack",
-     "murder",
-     "warns",
-     "baidoa",
-     "safaricom",
-     "launches",
-     "lipa",
-     "kama"
+     "risks",
+     "billion",
+     "channelafrica",
+     "widening",
+     "digital",
+     "divide",
+     "people",
+     "remain",
+     "offline",
+     "igad"
     ],
     "sample_urls": [
      "http://www.zimbabwestar.com/news/279508084/anthrax-outbreak-in-hippo-meat-leads-to-fatalities-in-kenya",
+     "https://www.channelafrica.co.za/channelafrica/news/un-warns-ai-risks-widening-digital-divide-as-2-billion-people-remain-offline/",
      "https://www.the-star.co.ke/news/2026-12-18-igad-deputy-condemns-attack-on-kenya-by-somali-speaker",
-     "https://hapakenya.com/2026/12/18/safaricom-launches-lipa-kama-kawaida-for-m-pesa-payments-across-east-africa-the-uae/",
      "https://horseedmedia.net/somalias-federal-government-faces-questions-over-baidoa-crisis-as-dispute-with-kenya-threatens-regional-trade/428920/",
      "https://www.the-star.co.ke/news/2026-12-18-ruto-warns-politicians-against-interfering-with-iebc-ahead-of-2027-polls"
     ]
@@ -770,17 +770,6 @@
   ]
  },
  "gdacs": [
-  {
-   "event_type": "DR",
-   "event_id": 1023877,
-   "alert_level": "Orange",
-   "name": "Drought in Aruba, Bolivia, Brazil, Colombia, , French Guiana, Guyana, Panama, Peru, Suriname, Venezuela",
-   "country": "Aruba, Bolivia, Brazil, Colombia, , French Guiana, Guyana, Panama, Peru, Suriname, Venezuela",
-   "from_date": "2022-09-21",
-   "to_date": "2026-12-17",
-   "severity": "Medium impact for agricultural drought in 1704569 km2",
-   "url": "https://www.gdacs.org/report.aspx?eventid=1023877&episodeid=17&eventtype=DR"
-  },
   {
    "event_type": "DR",
    "event_id": 1018332,
@@ -805,6 +794,17 @@
   },
   {
    "event_type": "DR",
+   "event_id": 1023877,
+   "alert_level": "Orange",
+   "name": "Drought in Aruba, Bolivia, Brazil, Colombia, , French Guiana, Guyana, Panama, Peru, Suriname, Venezuela",
+   "country": "Aruba, Bolivia, Brazil, Colombia, , French Guiana, Guyana, Panama, Peru, Suriname, Venezuela",
+   "from_date": "2022-09-21",
+   "to_date": "2026-12-17",
+   "severity": "Medium impact for agricultural drought in 1704569 km2",
+   "url": "https://www.gdacs.org/report.aspx?eventid=1023877&episodeid=17&eventtype=DR"
+  },
+  {
+   "event_type": "DR",
    "event_id": 1027449,
    "alert_level": "Orange",
    "name": "Drought in Belize, Costa Rica, Dominican Republic, Guatemala, Honduras, Mexico, Nicaragua, El Salvador",
@@ -826,19 +826,7 @@
    "url": "https://www.gdacs.org/report.aspx?eventid=1027450&episodeid=16&eventtype=DR"
   }
  ],
- "usgs": [
-  {
-   "id": "us7000u727",
-   "title": "M 7.1 - East of Hokkaido, Japan",
-   "magnitude": 7.1,
-   "place": "East of Hokkaido, Japan",
-   "time_utc": "2026-12-18T12:54:45.853000Z",
-   "alert": "yellow",
-   "tsunami": 1,
-   "felt": 40,
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727"
-  }
- ],
+ "usgs": [],
  "wikipedia": {
   "note": "Wikipedia text is CC BY-SA 4.0. Use only to understand events; write prayer lines in our own words.",
   "in_the_news": [
@@ -971,7 +959,14 @@
    {
     "date": "2026-12-19",
     "page": "Portal:Current_events/2026_December_19",
-    "items": []
+    "items": [
+     {
+      "section": "Armed conflicts and attacks",
+      "topic": "Russo-Ukrainian war",
+      "text": "Ukrainian drones attack the Rostvertol military helicopter manufacturing plant.(Kyiv post)",
+      "links": []
+     }
+    ]
    }
   ]
  },
@@ -1035,7 +1030,12 @@
  ],
  "who": [
   {
-   "title": "Mpox clade Ia, Germany",
+   "title": "Nipah virus infection-India",
+   "published": "2026-12-19",
+   "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON634"
+  },
+  {
+   "title": "Mpox clade Ia-Germany",
    "published": "2026-12-18",
    "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON633"
   },
