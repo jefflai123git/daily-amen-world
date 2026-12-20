@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-20T11:04:22Z",
+ "generated_utc": "2026-12-20T15:14:22Z",
  "date": "2026-12-20",
  "note": "Raw candidates. Not prayer items. Write prayer lines in our own words; never copy source text.",
  "credits": {
@@ -13,56 +13,56 @@
  },
  "errors": {},
  "gdelt": {
-  "window_end_utc": "2026-12-20T11:00:00Z",
+  "window_end_utc": "2026-12-20T15:15:00Z",
   "files_read": 96,
-  "events_read": 55169,
+  "events_read": 55038,
   "countries": [
    {
     "fips": "US",
     "country": "United States",
-    "num_sources": 2823,
-    "num_mentions": 11986,
-    "num_events": 2654,
+    "num_sources": 2714,
+    "num_mentions": 11327,
+    "num_events": 2564,
     "cameo_roots": {
-     "19": 950,
-     "01": 296,
-     "04": 278,
-     "18": 219,
-     "11": 120
+     "19": 958,
+     "01": 279,
+     "04": 264,
+     "18": 214,
+     "02": 124
     },
     "top_places": [
      "Washington, District of Columbia, United States",
      "United States",
      "New York, United States",
      "White House, District of Columbia, United States",
-     "Florida, United States"
+     "California, United States"
     ],
     "keywords": [
      "trump",
      "killed",
      "shooting",
+     "officer",
      "crime",
+     "death",
      "assault",
      "nation",
-     "officer",
-     "county",
-     "death",
-     "murder",
-     "attack",
-     "iran",
-     "police",
-     "woman",
-     "true",
-     "investigation",
-     "refugees",
-     "illegal",
      "somali",
-     "thousands"
+     "refugees",
+     "attack",
+     "police",
+     "accused",
+     "county",
+     "illegal",
+     "woman",
+     "found",
+     "thousands",
+     "murder",
+     "true"
     ],
     "sample_urls": [
+     "https://www.marinecorpstimes.com/news/your-marine-corps/2018/05/23/pence-warns-coast-guard-graduates-of-the-perils-facing-us/",
      "https://cbs4local.com/news/nation-world/los-angeles-man-accused-of-kicking-ice-officer-in-face-stealing-bodycam-doj-immigration-and-customs-enforcement-assault-theft-hurt-attack-illegal-immigrants-crackdown-trump-administration-true-crime",
      "https://bakersfieldnow.com/news/nation-world/girl-17-allegedly-killed-by-illegal-immigrant-found-with-knife-stuck-in-neck-prosecutor-murder-homicide-stabbed-to-death-decapitation-decapitated-decapitation-true-crime-sexual-assault-investigation",
-     "https://www.newsweek.com/luigi-mangione-martha-stewart-nyc-courtroom-110-history-12841273",
      "https://www.nbcphiladelphia.com/news/local/woman-dies-weeks-after-being-hurt-in-nj-shootings-that-killed-children-officer/4515032/",
      "https://www.wyso.org/npr-news/2026-12-19/rubio-says-somali-refugees-are-a-threat-moves-to-deport-thousands"
     ]
@@ -70,43 +70,43 @@
    {
     "fips": "IS",
     "country": "Israel",
-    "num_sources": 1000,
-    "num_mentions": 4057,
-    "num_events": 883,
+    "num_sources": 1045,
+    "num_mentions": 4187,
+    "num_events": 907,
     "cameo_roots": {
-     "19": 235,
-     "14": 182,
-     "04": 81,
-     "18": 77,
-     "01": 68
+     "19": 270,
+     "14": 200,
+     "18": 86,
+     "01": 56,
+     "04": 56
     },
     "top_places": [
      "Gaza, Israel (general), Israel",
      "Tel Aviv, Tel Aviv, Israel",
      "Israel",
      "Jerusalem, Israel (general), Israel",
-     "Gaza City, Israel (general), Israel"
+     "Jordan Valley, Israel (general), Israel"
     ],
     "keywords": [
      "israeli",
-     "gaza",
      "eisenkot",
      "israel",
      "protest",
      "thousands",
+     "gaza",
      "government",
      "israels",
-     "killed",
-     "peacekeepers",
-     "netanyahu",
-     "west",
-     "syria",
      "attack",
+     "west",
+     "bank",
+     "netanyahu",
+     "protests",
      "biggest",
      "office",
      "hamas",
      "took",
-     "bank",
+     "violence",
+     "aviv",
      "since"
     ],
     "sample_urls": [
@@ -114,28 +114,28 @@
      "https://www.hngn.com/articles/274183/20261219/israel-seals-west-bank-checkpoints-after-warning-planned-attack.htm",
      "https://www.presstv.co.uk/Detail/2026/12/20/783625/israeli-settler-attack-leaves-palestinian-child-with-fractured-hand-in-west-bank",
      "https://www.greenocktelegraph.co.uk/news/national/26832928.violence-flares-thousands-stage-mass-protest-new-israeli-government/",
-     "https://www.aljazeera.com/news/2026/12/19/is-israel-funding-five-palestinian-armed-groups-accused-of-gaza-war-crimes"
+     "https://www.hurriyetdailynews.com/ukraine-war-iran-talks-gaza-discussed-at-r4-and-e4-meetings-fidan-230772"
     ]
    },
    {
     "fips": "IN",
     "country": "India",
-    "num_sources": 673,
-    "num_mentions": 2995,
-    "num_events": 649,
+    "num_sources": 686,
+    "num_mentions": 3196,
+    "num_events": 661,
     "cameo_roots": {
-     "19": 226,
-     "04": 96,
-     "01": 51,
+     "19": 231,
+     "04": 92,
+     "14": 64,
      "18": 43,
-     "14": 37
+     "01": 36
     },
     "top_places": [
-     "India",
      "New Delhi, Delhi, India",
+     "India",
      "Delhi, Delhi, India",
-     "Mumbai, Maharashtra, India",
-     "Shiv, Rajasthan, India"
+     "Kashmir, Jammu and Kashmir, India",
+     "Mumbai, Maharashtra, India"
     ],
     "keywords": [
      "killed",
@@ -143,41 +143,41 @@
      "bangladesh",
      "supporters",
      "hasina",
+     "injured",
      "security",
      "clash",
-     "injured",
      "police",
      "forces",
-     "delhi",
+     "court",
+     "high",
      "three",
+     "delhi",
      "leader",
-     "pawar",
-     "murder",
-     "case",
-     "mumbai",
      "sheikh",
+     "pakistan",
      "truck",
-     "hurt"
+     "clashes",
+     "report"
     ],
     "sample_urls": [
-     "https://www.dailyexcelsior.com/disagree-with-rahuls-remarks-on-pawar-says-raut-but-slams-ncp-sp-over-delimitation-bill-support/",
      "https://www.news4jax.com/news/world/2026/12/19/5-killed-scores-hurt-after-bangladesh-security-forces-clash-with-supporters-of-ex-leader-hasina/",
      "https://www.freepressjournal.in/mumbai/versova-senior-police-inspector-deepshikha-ware-transferred-after-maharashtra-govt-acknowledges-lapses-in-stroke-victims-case",
      "https://www.mangalorean.com/one-killed-several-injured-in-bus-truck-collision-in-haryanas-sonipat/",
-     "https://www.mangalorean.com/three-women-killed-as-suv-rams-into-truck-amid-dense-fog-in-jaipur/"
+     "https://www.mangalorean.com/three-women-killed-as-suv-rams-into-truck-amid-dense-fog-in-jaipur/",
+     "https://www.rediff.com/news/report/woman-killed-two-injured-in-manipur-firing-incident/20261219.htm"
     ]
    },
    {
     "fips": "RS",
     "country": "Russia",
-    "num_sources": 583,
-    "num_mentions": 2486,
-    "num_events": 518,
+    "num_sources": 595,
+    "num_mentions": 2244,
+    "num_events": 532,
     "cameo_roots": {
-     "19": 147,
-     "11": 70,
-     "04": 57,
-     "01": 53,
+     "19": 140,
+     "11": 77,
+     "01": 61,
+     "04": 59,
      "18": 40
     },
     "top_places": [
@@ -185,32 +185,32 @@
      "Russia",
      "Kremlin, Moskva, Russia",
      "Kaliningrad, Kaliningradskaya Oblast', Russia",
-     "Volgograd, Volgogradskaya Oblast', Russia"
+     "Rostov-On-Don, Rostovskaya Oblast', Russia"
     ],
     "keywords": [
      "ukraine",
      "russia",
-     "killed",
-     "military",
-     "attacks",
-     "suspect",
-     "kyiv",
-     "charges",
-     "commander",
      "russian",
-     "ships",
-     "nato",
-     "drone",
-     "romania",
-     "bombing",
-     "romanian",
-     "black",
+     "attacks",
      "peace",
-     "bomb",
-     "waters"
+     "ships",
+     "drone",
+     "bridge",
+     "nato",
+     "romania",
+     "attack",
+     "voices",
+     "pope",
+     "black",
+     "ceasefires",
+     "romanian",
+     "killed",
+     "hope",
+     "bring",
+     "lasting"
     ],
     "sample_urls": [
-     "https://www.countytimes.co.uk/news/national/26832249.ukraine-charges-suspect-kyiv-car-bombing-killed-military-commander/",
+     "https://www.penarthtimes.co.uk/news/national/26833330.pope-voices-hope-russian-ceasefires-ukraine-may-bring-lasting-peace/",
      "https://finchannel.com/russian-hybrid-attacks-test-nato-as-drones-strike-ships-in-romanian-waters/145763/world-2/2026/12/",
      "https://www.christianpost.com/voices/ukraines-christmas-truce-isnt-peace-russia-knows-it.html",
      "http://www.sierraleonetimes.com/news/279514277/rubio-says-there-still-work-to-be-done-for-permanent-peace-in-ukraine-war-welcomes-holiday-ceasefire",
@@ -218,221 +218,221 @@
     ]
    },
    {
-    "fips": "UP",
-    "country": "Ukraine",
-    "num_sources": 461,
-    "num_mentions": 1725,
-    "num_events": 389,
+    "fips": "BG",
+    "country": "Bangladesh",
+    "num_sources": 469,
+    "num_mentions": 2197,
+    "num_events": 438,
     "cameo_roots": {
-     "19": 115,
-     "04": 73,
-     "18": 32,
-     "01": 29,
-     "11": 22
+     "19": 148,
+     "04": 53,
+     "01": 50,
+     "18": 36,
+     "17": 33
     },
     "top_places": [
-     "Ukraine",
+     "Dhaka, Dhaka, Bangladesh",
+     "Bengali, Bangladesh (general), Bangladesh",
+     "Madaripur, Dhaka, Bangladesh",
+     "Gopalganj, Bangladesh (general), Bangladesh",
+     "Rajoir, Dhaka, Bangladesh"
+    ],
+    "keywords": [
+     "bangladesh",
+     "killed",
+     "hasina",
+     "supporters",
+     "clash",
+     "clashes",
+     "security",
+     "forces",
+     "injured",
+     "seven",
+     "police",
+     "hasinas",
+     "least",
+     "hurt",
+     "sheikh",
+     "massacre",
+     "crime",
+     "justice",
+     "awami",
+     "league"
+    ],
+    "sample_urls": [
+     "https://www.thedailystar.net/news/crime-justice/news/least-6-killed-al-men-clash-bgb-police-4365016",
+     "https://www.hindustantimes.com/world-news/us-news/hasina-accuses-bangladesh-government-of-massacre-warns-of-retaliation-101797763461764.html",
+     "https://www.khaama.com/bangladesh-clashes-seven-killed-hasina-supporters/",
+     "https://www.indiablooms.com/world/six-killed-many-hurt-in-bangladesh-clashes-as-hasinas-awami-league-calls-lockdown/details",
+     "https://www.inquisitr.com/bangladesh-clashes-sheikh-hasina-supporters-killed/"
+    ]
+   },
+   {
+    "fips": "UP",
+    "country": "Ukraine",
+    "num_sources": 445,
+    "num_mentions": 1548,
+    "num_events": 418,
+    "cameo_roots": {
+     "19": 122,
+     "04": 72,
+     "01": 36,
+     "18": 36,
+     "03": 27
+    },
+    "top_places": [
      "Kyiv, Kyyiv, Misto, Ukraine",
+     "Ukraine",
+     "Kramatorsk, Donets'ka Oblast', Ukraine",
      "Crimean Peninsula, Krym, Avtonomna Respublika, Ukraine",
-     "Cherkasy, Cherkas'ka Oblast', Ukraine",
-     "Izmail, Odes'ka Oblast, Ukraine"
+     "Crimea, Krym, Avtonomna Respublika, Ukraine"
     ],
     "keywords": [
      "ukraine",
      "russia",
-     "killed",
-     "kyiv",
-     "suspect",
-     "military",
-     "charges",
-     "commander",
-     "bombing",
+     "bridge",
      "peace",
-     "christmas",
-     "bomb",
-     "nato",
+     "attacks",
      "russian",
-     "talks",
-     "ukraines",
-     "iran",
+     "ceasefire",
+     "christmas",
+     "zaporizhzhia",
+     "kerch",
+     "nato",
      "drone",
-     "gaza",
-     "discussed"
+     "attack",
+     "kyiv",
+     "bomb",
+     "holiday",
+     "welcomes",
+     "crimea",
+     "romania",
+     "black"
     ],
     "sample_urls": [
-     "https://www.countytimes.co.uk/news/national/26832249.ukraine-charges-suspect-kyiv-car-bombing-killed-military-commander/",
-     "https://aa.com.tr/en/world/ukraine-war-iran-talks-gaza-discussed-at-r4-and-e4-meetings-turkish-foreign-minister/4164555",
+     "https://www.newsday.com/news/nation/russia-ukraine-war-zaporizhzhia-kerch-bridge-o68773",
+     "https://cruxnow.com/church-in-europe/2026/12/pope-leo-weclomes-peace-in-russia-ukraine-war/",
      "https://www.christianpost.com/voices/ukraines-christmas-truce-isnt-peace-russia-knows-it.html",
      "http://www.sierraleonetimes.com/news/279514277/rubio-says-there-still-work-to-be-done-for-permanent-peace-in-ukraine-war-welcomes-holiday-ceasefire",
      "https://www.bankingnews.gr/diethni/articles/918220/nato-tells-microsoft-and-google-to-prepare-for-war-as-us-blames-russia-for-serbia-blasts"
     ]
    },
    {
-    "fips": "SO",
-    "country": "Somalia",
-    "num_sources": 409,
-    "num_mentions": 1371,
-    "num_events": 262,
-    "cameo_roots": {
-     "19": 45,
-     "04": 44,
-     "11": 38,
-     "01": 33,
-     "08": 16
-    },
-    "top_places": [
-     "Somalia",
-     "Mogadishu, Banaadir, Somalia",
-     "Baidoa, Bay, Somalia",
-     "Garowe, Nugaal, Somalia",
-     "Somaliland, Somalia (general), Somalia"
-    ],
-    "keywords": [
-     "somali",
-     "refugees",
-     "somalia",
-     "rubio",
-     "deport",
-     "thousands",
-     "threat",
-     "moves",
-     "reports",
-     "baidoa",
-     "camp",
-     "clears",
-     "snipers",
-     "security",
-     "take",
-     "wajid",
-     "troops",
-     "bakaal",
-     "warns",
-     "mogadishu"
-    ],
-    "sample_urls": [
-     "https://www.wyso.org/npr-news/2026-12-19/rubio-says-somali-refugees-are-a-threat-moves-to-deport-thousands",
-     "https://www.wwno.org/npr-news/2026-12-19/rubio-says-somali-refugees-are-a-threat-moves-to-deport-thousands",
-     "https://www.garoweonline.com/en/news/somalia/politics/somalia-bakaal-warns-mogadishu-of-deeper-diplomatic-isolation",
-     "https://www.garoweonline.com/en/news/somalia/somalia-roundup-laftagareens-forces-take-wajid-some-reports-say-troops-withdraw-toward-hudur-madoobes-stronghold",
-     "https://www.garoweonline.com/en/news/somalia/security/somalia-reports-of-snipers-and-shoot-orders-at-baidoa-uk-camp"
-    ]
-   },
-   {
     "fips": "UK",
     "country": "United Kingdom",
-    "num_sources": 385,
-    "num_mentions": 1953,
-    "num_events": 348,
+    "num_sources": 389,
+    "num_mentions": 1921,
+    "num_events": 363,
     "cameo_roots": {
-     "19": 69,
-     "04": 51,
-     "01": 38,
-     "18": 36,
-     "05": 22
+     "19": 73,
+     "04": 49,
+     "18": 47,
+     "01": 36,
+     "05": 30
     },
     "top_places": [
-     "United Kingdom",
      "London, London, City of, United Kingdom",
-     "Northern Ireland, Craigavon, United Kingdom",
+     "United Kingdom",
      "Oxfordshire, Oxfordshire, United Kingdom",
-     "Buckingham Palace, Westminster, United Kingdom"
+     "Buckingham Palace, Westminster, United Kingdom",
+     "Cambridgeshire, Cambridgeshire, United Kingdom"
     ],
     "keywords": [
      "letter",
-     "attacks",
-     "warning",
      "bomb",
      "device",
      "intended",
      "psni",
      "station",
-     "wars",
-     "rape",
-     "harry",
-     "scottish",
+     "attacks",
      "forward",
-     "life",
-     "health",
+     "harry",
+     "wars",
+     "london",
+     "scottish",
+     "rape",
+     "peace",
+     "russell",
+     "brand",
      "victims",
      "coming",
      "biggest",
-     "ukhsa",
-     "week"
+     "burnham"
     ],
     "sample_urls": [
      "https://www.london-now.co.uk/news/national/26832366.latest-letter-bomb-device-intended-psni-station/",
      "https://www.dailyrecord.co.uk/news/scottish-news/rape-victims-put-coming-forward-37994923",
-     "https://www.walesonline.co.uk/news/health/ukhsa-6-week-warning-life-35078456",
+     "https://www.aol.co.uk/articles/russell-brand-bombshell-faces-us-114300000.html",
      "https://www.newarkadvertiser.co.uk/news/12-days-of-crimemas-harry-potter-inspired-drug-dealer-tried-9496287/",
-     "https://www.christianpost.com/news/burnham-plan-to-abolish-house-of-lords-threatens-bishops-seats.html"
+     "https://www.dailymail.com/crime-desk/article-16383461/Joanne-Young-reveals-devastating-moment-told-children-father-drugging-raping-inviting-men-sexually-assault-her.html"
     ]
    },
    {
-    "fips": "BG",
-    "country": "Bangladesh",
-    "num_sources": 383,
-    "num_mentions": 1791,
-    "num_events": 362,
+    "fips": "SO",
+    "country": "Somalia",
+    "num_sources": 374,
+    "num_mentions": 1277,
+    "num_events": 227,
     "cameo_roots": {
-     "19": 137,
-     "04": 44,
-     "18": 39,
-     "01": 36,
-     "17": 30
+     "19": 40,
+     "04": 30,
+     "11": 29,
+     "01": 26,
+     "08": 16
     },
     "top_places": [
-     "Dhaka, Dhaka, Bangladesh",
-     "Bengali, Bangladesh (general), Bangladesh",
-     "Gopalganj, Bangladesh (general), Bangladesh",
-     "Rajoir, Dhaka, Bangladesh",
-     "Madaripur, Dhaka, Bangladesh"
+     "Somalia",
+     "Baidoa, Bay, Somalia",
+     "Mogadishu, Banaadir, Somalia",
+     "Somaliland, Somalia (general), Somalia",
+     "Garowe, Nugaal, Somalia"
     ],
     "keywords": [
-     "killed",
-     "bangladesh",
-     "clash",
-     "supporters",
-     "clashes",
-     "hasina",
-     "security",
-     "forces",
-     "injured",
-     "hasinas",
-     "police",
-     "sheikh",
-     "seven",
-     "least",
-     "hurt",
-     "return",
-     "awami",
-     "league",
-     "crime",
-     "justice"
+     "somali",
+     "refugees",
+     "deport",
+     "rubio",
+     "moves",
+     "thousands",
+     "threat",
+     "somalia",
+     "trump",
+     "reports",
+     "snipers",
+     "baidoa",
+     "camp",
+     "clears",
+     "admin",
+     "wajid",
+     "troops",
+     "roundup",
+     "laftagareens",
+     "forces"
     ],
     "sample_urls": [
-     "https://www.thedailystar.net/news/crime-justice/news/least-6-killed-al-men-clash-bgb-police-4365016",
-     "https://www.indiablooms.com/world/six-killed-many-hurt-in-bangladesh-clashes-as-hasinas-awami-league-calls-lockdown/details",
-     "https://www.inquisitr.com/bangladesh-clashes-sheikh-hasina-supporters-killed/",
-     "https://kashmirlife.net/six-killed-over-50-injured-as-sheikh-hasinas-supporters-clash-with-security-forces-in-bangladesh-466110/",
-     "http://www.bignewsnetwork.com/news/279514331/bangaldesh-at-least-seven-killed-50-injured-as-awami-league-activists-clash-with-police"
+     "https://www.wyso.org/npr-news/2026-12-19/rubio-says-somali-refugees-are-a-threat-moves-to-deport-thousands",
+     "https://www.wwno.org/npr-news/2026-12-19/rubio-says-somali-refugees-are-a-threat-moves-to-deport-thousands",
+     "https://www.garoweonline.com/en/news/somalia/somalia-roundup-laftagareens-forces-take-wajid-some-reports-say-troops-withdraw-toward-hudur-madoobes-stronghold",
+     "https://www.garoweonline.com/en/news/somalia/security/somalia-reports-of-snipers-and-shoot-orders-at-baidoa-uk-camp",
+     "https://www.aljazeera.com/news/2026/12/20/trump-admin-moves-to-deport-somali-refugees-why-has-it-raised-alarm"
     ]
    },
    {
     "fips": "NI",
     "country": "Nigeria",
-    "num_sources": 293,
-    "num_mentions": 1322,
-    "num_events": 292,
+    "num_sources": 286,
+    "num_mentions": 1267,
+    "num_events": 285,
     "cameo_roots": {
-     "01": 54,
+     "01": 52,
+     "19": 42,
      "04": 42,
-     "19": 40,
-     "18": 36,
-     "02": 19
+     "18": 33,
+     "02": 21
     },
     "top_places": [
-     "Abuja, Abuja Federal Capital Territory, Nigeria",
      "Yobe, Yobe, Nigeria",
+     "Abuja, Abuja Federal Capital Territory, Nigeria",
      "Gaidam, Borno, Nigeria",
      "Nigeria",
      "Lagos, Lagos, Nigeria"
@@ -444,125 +444,125 @@
      "persecution",
      "mahamid",
      "arabs",
-     "tinubu",
      "accuse",
      "junta",
      "ethnic",
      "face",
      "homelessness",
-     "warns",
+     "tinubu",
+     "attack",
      "killed",
      "insurance",
-     "attack",
-     "inecs",
+     "kano",
      "refugees",
      "battle",
-     "crowded"
+     "crowded",
+     "homes"
     ],
     "sample_urls": [
      "https://leadership.ng/mahamid-arabs-accuse-niger-junta-of-ethnic-persecution-face-homelessness-hunger-in-yobe/",
      "https://leadership.ng/niger-refugees-battle-hunger-in-crowded-yobe-homes/",
      "https://thesun.ng/inecs-final-register-apc-opposition-in-fresh-war/",
      "https://punchng.com/abuja-insurance-manager-killed-during-marital-row/",
-     "https://leadership.ng/2027-cdd-warns-bloggers-against-hate-speech-fake-news/"
+     "https://punchng.com/retired-nscdc-chief-allegedly-killed-by-wife-buried-in-gombe/"
     ]
    },
    {
-    "fips": "AS",
-    "country": "Australia",
-    "num_sources": 260,
-    "num_mentions": 1321,
-    "num_events": 193,
+    "fips": "PK",
+    "country": "Pakistan",
+    "num_sources": 251,
+    "num_mentions": 1091,
+    "num_events": 240,
     "cameo_roots": {
-     "19": 51,
-     "04": 47,
-     "01": 16,
-     "02": 16,
-     "05": 12
+     "19": 83,
+     "04": 32,
+     "14": 32,
+     "01": 17,
+     "02": 17
     },
     "top_places": [
-     "Sydney, New South Wales, Australia",
-     "Australia",
-     "Bondi Beach, New South Wales, Australia",
-     "Monash, South Australia, Australia",
-     "Renmark, South Australia, Australia"
+     "Islamabad, Islamabad, Pakistan",
+     "Kasur, Punjab, Pakistan",
+     "Lahore, Punjab, Pakistan",
+     "Pakistan",
+     "Ferozepur, Punjab, Pakistan"
     ],
     "keywords": [
-     "sydney",
-     "named",
-     "host",
-     "city",
-     "williams",
-     "earthshot",
-     "prize",
-     "awards",
-     "attack",
-     "bondi",
-     "terror",
+     "pakistan",
+     "india",
+     "border",
+     "summons",
+     "punjab",
+     "killing",
+     "support",
+     "indian",
+     "summoned",
+     "seeks",
+     "quaid",
      "killed",
-     "cyber",
-     "life",
-     "technology",
-     "business",
-     "cuts",
-     "tech",
-     "jobs",
-     "even"
+     "protest",
+     "kasur",
+     "firing",
+     "diplomat",
+     "nation",
+     "diplomats",
+     "lodges",
+     "special"
     ],
     "sample_urls": [
-     "https://www.runcornandwidnesworld.co.uk/news/national/26832383.sydney-named-host-city-williams-earthshot-prize-awards/",
-     "https://www.brisbanetimes.com.au/technology/big-business-cuts-local-tech-jobs-even-as-cyberattacks-surge-20261220-p61loe.html",
-     "https://www.smh.com.au/national/victoria/perele-s-brother-was-killed-at-his-chanukah-event-a-year-on-she-s-changed-her-life-20261220-p61n6z.html",
-     "https://www.perthnow.com.au/news/politics/assistant-minister-admits-government-should-have-done-more-in-lead-up-to-bondi-terror-attack-c-23323610",
-     "https://www.abc.net.au/news/2026-12-20/bondi-terror-attack-hate-speech-antisemitism/107521092"
+     "https://www.newsday.com/news/nation/pakistan-india-summoned-diplomats-border-firing-punjab-a55214",
+     "https://tribune.com.pk/story/2646519/inp-seeks-special-na-session-for-quaid-iqbal-anniversaries",
+     "https://www.pakistantoday.com.pk/2026/12/19/pakistan-reaffirms-unwavering-support-for-saudi-sovereignty-amid-escalating-houthi-attacks",
+     "https://organiser.org/2026/12/20/433678/world/1971-war-yahya-privately-admitted-defeat-as-india-advanced-and-sought-us-support-before-dhaka-surrender-files-reveal/",
+     "https://tribune.com.pk/story/2646448/pakistan-issues-stern-warning-to-india-after-kasur-death"
     ]
    },
    {
     "fips": "IR",
     "country": "Iran",
-    "num_sources": 253,
-    "num_mentions": 1212,
-    "num_events": 249,
+    "num_sources": 248,
+    "num_mentions": 1144,
+    "num_events": 244,
     "cameo_roots": {
-     "19": 76,
-     "01": 44,
-     "11": 18,
-     "18": 16,
-     "04": 14
+     "19": 77,
+     "01": 38,
+     "18": 26,
+     "11": 16,
+     "14": 14
     },
     "top_places": [
      "Iran",
      "Tehran, Tehran, Iran",
      "Minab, Sistan va Baluchestan, Iran",
-     "Anbar, Sistan va Baluchestan, Iran",
-     "Basij, Fars, Iran"
+     "Mizan, Ardabil, Iran",
+     "Anbar, Sistan va Baluchestan, Iran"
     ],
     "keywords": [
      "iran",
-     "military",
-     "suicide",
-     "warns",
-     "demands",
-     "choice",
-     "answers",
-     "tragedy",
      "irans",
-     "attacks",
      "trump",
-     "detail",
+     "warns",
+     "israel",
+     "demands",
+     "killed",
+     "near",
+     "military",
      "arming",
      "dissidents",
-     "killing",
+     "suicide",
      "senate",
-     "against",
-     "israel",
+     "tehran",
+     "attacks",
      "claims",
-     "true"
+     "true",
+     "condemns",
+     "choice",
+     "airmans"
     ],
     "sample_urls": [
      "https://www.aljazeera.com/news/2026/12/19/iran-claims-the-us-is-arming-dissidents-is-it-true",
      "https://www.islamicinvitationturkey.com/iran-condemns-us-war-of-choice-after-airmans-suicide-demands-answers-over-his-tragedy/",
-     "https://www.military.com/amnesty-international-us-military-move-into-gulf-hotels-likely-broke-laws-of-war-iran",
+     "https://www.thehindu.com/news/international/two-killed-in-vehicle-explosion-near-irans-tehran-probe-on/article71838151.ece",
      "https://english.aawsat.com/arab-world/5354779-displaced-iraqis-return-home-west-after-kataib-hezbollah-withdrawal",
      "https://www.zerohedge.com/military/us-pilot-granted-first-honorable-discharge-conscientious-objector-over-iran-war"
     ]
@@ -570,15 +570,15 @@
    {
     "fips": "RO",
     "country": "Romania",
-    "num_sources": 250,
-    "num_mentions": 1106,
-    "num_events": 250,
+    "num_sources": 243,
+    "num_mentions": 1017,
+    "num_events": 240,
     "cameo_roots": {
-     "19": 68,
-     "11": 55,
-     "04": 53,
-     "09": 16,
-     "13": 13
+     "19": 63,
+     "11": 57,
+     "04": 45,
+     "09": 17,
+     "15": 13
     },
     "top_places": [
      "Bucharest, Bucuresti, Romania",
@@ -597,17 +597,17 @@
      "romania",
      "blames",
      "president",
-     "commercial",
-     "russian",
      "attack",
+     "russian",
      "nato",
-     "vessels",
+     "commercial",
      "escalation",
-     "condemns",
+     "vessels",
      "waters",
-     "three",
-     "accuses",
-     "ukraine"
+     "ukraine",
+     "condemns",
+     "strikes",
+     "jets"
     ],
     "sample_urls": [
      "https://www.foxnews.com/world/romanian-president-blames-russia-black-sea-drone-strikes-warns-wider-war-europe",
@@ -618,29 +618,127 @@
     ]
    },
    {
+    "fips": "AS",
+    "country": "Australia",
+    "num_sources": 208,
+    "num_mentions": 982,
+    "num_events": 183,
+    "cameo_roots": {
+     "19": 49,
+     "04": 38,
+     "01": 19,
+     "02": 17,
+     "11": 10
+    },
+    "top_places": [
+     "Australia",
+     "Sydney, New South Wales, Australia",
+     "Bondi Beach, New South Wales, Australia",
+     "Renmark, South Australia, Australia",
+     "Monash, South Australia, Australia"
+    ],
+    "keywords": [
+     "attack",
+     "bondi",
+     "terror",
+     "killed",
+     "tech",
+     "life",
+     "technology",
+     "business",
+     "cuts",
+     "jobs",
+     "even",
+     "cyberattacks",
+     "surge",
+     "cyber",
+     "affairs",
+     "sydney",
+     "named",
+     "host",
+     "city",
+     "williams"
+    ],
+    "sample_urls": [
+     "https://www.brisbanetimes.com.au/technology/big-business-cuts-local-tech-jobs-even-as-cyberattacks-surge-20261220-p61loe.html",
+     "https://www.smh.com.au/national/victoria/perele-s-brother-was-killed-at-his-chanukah-event-a-year-on-she-s-changed-her-life-20261220-p61n6z.html",
+     "https://www.perthnow.com.au/news/politics/assistant-minister-admits-government-should-have-done-more-in-lead-up-to-bondi-terror-attack-c-23323610",
+     "https://www.abc.net.au/news/2026-12-20/bondi-terror-attack-hate-speech-antisemitism/107521092",
+     "https://www.christianpost.com/news/australian-mom-settles-case-over-daughters-sex-ed-exposure.html"
+    ]
+   },
+   {
+    "fips": "CH",
+    "country": "China",
+    "num_sources": 186,
+    "num_mentions": 668,
+    "num_events": 183,
+    "cameo_roots": {
+     "19": 47,
+     "04": 32,
+     "18": 14,
+     "02": 12,
+     "01": 11
+    },
+    "top_places": [
+     "China",
+     "Beijing, Beijing, China",
+     "Guangdong, Jilin, China",
+     "Zhang Li, Shaanxi, China",
+     "Ningxia, Ningxia, China"
+    ],
+    "keywords": [
+     "lutnick",
+     "china",
+     "howard",
+     "trump",
+     "taiwan",
+     "pete",
+     "davidson",
+     "nvidia",
+     "open",
+     "beijing",
+     "warns",
+     "summit",
+     "offered",
+     "little",
+     "substance",
+     "distorting",
+     "policy",
+     "xinhua",
+     "headlines",
+     "warmth"
+    ],
+    "sample_urls": [
+     "https://www.theepochtimes.com/china/taiwan-says-trump-xi-summit-offered-little-substance-warns-beijing-is-distorting-us-policy-6139185",
+     "http://www.bignewsnetwork.com/news/279514689/xinhua-headlines-warmth-restored-in-quake-hit-gansu-as-relief-work-advances",
+     "https://deadline.com/2026/12/saturday-night-live-open-pete-davidson-howard-lutnick-1237255137/",
+     "https://radaronline.com/p/theyre-very-different-types-donald-trump-holds-mar-a-lago-peace-talks-between-feuding-cabinet-heavyweights-after-howard-lutnick-throws-scott-bessent-under-the-bus-over-nvidia-scandal/",
+     "https://www.eurasiareview.com/20122026-irans-war-in-space-previews-a-fight-over-taiwan-analysis/"
+    ]
+   },
+   {
     "fips": "CA",
     "country": "Canada",
-    "num_sources": 221,
-    "num_mentions": 1003,
-    "num_events": 220,
+    "num_sources": 182,
+    "num_mentions": 871,
+    "num_events": 181,
     "cameo_roots": {
-     "19": 40,
-     "04": 29,
-     "05": 20,
-     "01": 19,
-     "18": 18
+     "19": 33,
+     "01": 18,
+     "04": 16,
+     "05": 15,
+     "02": 12
     },
     "top_places": [
      "Ottawa, Ontario, Canada",
      "Canada",
      "Toronto, Ontario, Canada",
      "Montreal, Quebec, Canada",
-     "Fort William, Ontario, Canada"
+     "Winnipeg, Manitoba, Canada"
     ],
     "keywords": [
      "canada",
-     "christmas",
-     "canadas",
      "found",
      "guilty",
      "jewish",
@@ -652,119 +750,21 @@
      "professor",
      "synagogue",
      "bombing",
-     "life",
-     "dutch",
-     "villages",
-     "light",
-     "candles",
-     "thousands"
+     "security",
+     "nato",
+     "warnings",
+     "needs",
+     "peace",
+     "people",
+     "neither",
+     "weighs"
     ],
     "sample_urls": [
      "https://nationalpost.com/news/canada/jewish-groups-decry-ottawas-refusal-to-extradite-professor-found-guilty-of-synagogue-bombing/",
-     "https://www.winnipegfreepress.com/arts-and-life/life/faith/2026/12/19/dutch-villages-to-light-candles-on-christmas-eve-for-thousands-of-canadas-war-dead",
      "https://theprovince.com/news/canada/jewish-groups-decry-ottawas-refusal-to-extradite-professor-found-guilty-of-synagogue-bombing/",
      "https://www.aol.com/articles/canada-travel-warnings-mexico-thailand-164500000.html",
-     "https://www.cp24.com/news/canada/2026/12/20/analysis-what-will-this-trade-war-cost-canadians/"
-    ]
-   },
-   {
-    "fips": "PK",
-    "country": "Pakistan",
-    "num_sources": 218,
-    "num_mentions": 934,
-    "num_events": 218,
-    "cameo_roots": {
-     "19": 70,
-     "04": 33,
-     "14": 18,
-     "01": 17,
-     "02": 17
-    },
-    "top_places": [
-     "Islamabad, Islamabad, Pakistan",
-     "Kasur, Punjab, Pakistan",
-     "Pakistan",
-     "Lahore, Punjab, Pakistan",
-     "Balochistan, Balochistan, Pakistan"
-    ],
-    "keywords": [
-     "pakistan",
-     "kasur",
-     "indian",
-     "maldives",
-     "killing",
-     "india",
-     "attacks",
-     "seeks",
-     "quaid",
-     "reaffirms",
-     "support",
-     "saudi",
-     "sovereignty",
-     "houthi",
-     "killed",
-     "tonnes",
-     "relief",
-     "cyclone",
-     "civilians",
-     "special"
-    ],
-    "sample_urls": [
-     "https://tribune.com.pk/story/2646519/inp-seeks-special-na-session-for-quaid-iqbal-anniversaries",
-     "https://www.pakistantoday.com.pk/2026/12/19/pakistan-reaffirms-unwavering-support-for-saudi-sovereignty-amid-escalating-houthi-attacks",
-     "https://tribune.com.pk/story/2646376/pakistan-dispatches-100-tonnes-of-relief-to-cyclone-hit-maldives",
-     "https://www.geo.tv/latest/695682-at-berlin-summit-pakistan-reaffirms-full-support-for-saudi-sovereignty-amid-houthi-attacks",
-     "https://tribune.com.pk/story/2646448/pakistan-issues-stern-warning-to-india-after-kasur-death"
-    ]
-   },
-   {
-    "fips": "FR",
-    "country": "France",
-    "num_sources": 207,
-    "num_mentions": 884,
-    "num_events": 186,
-    "cameo_roots": {
-     "14": 44,
-     "19": 31,
-     "04": 16,
-     "01": 16,
-     "11": 13
-    },
-    "top_places": [
-     "Paris, France (general), France",
-     "France",
-     "Saint-Nicolas-De-Port, Lorraine, France",
-     "Barrot, Auvergne, France",
-     "Molsheim, Alsace, France"
-    ],
-    "keywords": [
-     "france",
-     "police",
-     "protests",
-     "jewish",
-     "living",
-     "cost",
-     "canada",
-     "groups",
-     "decry",
-     "ottawas",
-     "refusal",
-     "extradite",
-     "professor",
-     "found",
-     "guilty",
-     "synagogue",
-     "bombing",
-     "deploys",
-     "attacks",
-     "officers"
-    ],
-    "sample_urls": [
-     "https://theprovince.com/news/canada/jewish-groups-decry-ottawas-refusal-to-extradite-professor-found-guilty-of-synagogue-bombing/",
-     "https://www.hertsad.co.uk/news/national/26832384.france-deploys-70-000-police-officers-ahead-protests-cost-living/",
-     "https://nationalpost.com/news/canada/jewish-groups-decry-ottawas-refusal-to-extradite-professor-found-guilty-of-synagogue-bombing/",
-     "https://www.christiantoday.com/news/european-christians-must-not-be-overlooked-as-calls-grow-for-eu-action-against-anti-christian-hatred",
-     "https://www.middleeasteye.net/live-blog/live-blog-update/massacre-them-all-french-pupils-jewish-schools-sent-help-israeli-army"
+     "https://www.cp24.com/news/canada/2026/12/20/analysis-what-will-this-trade-war-cost-canadians/",
+     "https://nationalpost.com/news/christianity-is-in-decline-in-canada-as-cultural-christians-are-on-the-march/"
     ]
    }
   ]
@@ -969,7 +969,32 @@
    {
     "date": "2026-12-20",
     "page": "Portal:Current_events/2026_December_20",
-    "items": []
+    "items": [
+     {
+      "section": "Armed conflicts and attacks",
+      "topic": "Terrorism in Serbia / 2026 Barič explosions",
+      "text": "US intelligence believes Russia's military intelligence service, the GRU, was behind the deadly explosions at the Serbian explosives factory in Barič according to a New York Times report. [1]",
+      "links": [
+       "GRU (Russian Federation)",
+       "Serbia",
+       "Barič",
+       "New York Times"
+      ]
+     },
+     {
+      "section": "Armed conflicts and attacks",
+      "topic": "2026 Bangladesh political violence",
+      "text": "Border Guard Bangladesh deploys 132 platoons across nine districts amid deadly protests supporting former prime minister Sheikh Hasina's planned return from India. (AFP via France 24)",
+      "links": [
+       "Border Guard Bangladesh",
+       "Bangladesh",
+       "Platoon",
+       "Districts of Bangladesh",
+       "Prime Minister of Bangladesh",
+       "Sheikh Hasina"
+      ]
+     }
+    ]
    }
   ]
  },
