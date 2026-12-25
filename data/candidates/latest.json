@@ -1,6 +1,6 @@
 {
- "generated_utc": "2026-12-25T11:04:09Z",
- "date": "2026-12-25",
+ "generated_utc": "2026-12-25T16:34:22Z",
+ "date": "2026-12-26",
  "note": "Raw candidates. Not prayer items. Write prayer lines in our own words; never copy source text.",
  "credits": {
   "gdelt": "The GDELT Project (https://www.gdeltproject.org/)",
@@ -13,22 +13,22 @@
  },
  "errors": {},
  "gdelt": {
-  "window_end_utc": "2026-12-25T11:00:00Z",
-  "files_read": 94,
-  "events_read": 66626,
+  "window_end_utc": "2026-12-25T16:30:00Z",
+  "files_read": 96,
+  "events_read": 61141,
   "countries": [
    {
     "fips": "US",
     "country": "United States",
-    "num_sources": 3264,
-    "num_mentions": 13906,
-    "num_events": 3169,
+    "num_sources": 3051,
+    "num_mentions": 13191,
+    "num_events": 2933,
     "cameo_roots": {
-     "19": 999,
-     "04": 452,
-     "01": 316,
-     "13": 242,
-     "02": 191
+     "19": 950,
+     "04": 423,
+     "01": 267,
+     "02": 190,
+     "18": 171
     },
     "top_places": [
      "Washington, District of Columbia, United States",
@@ -41,244 +41,44 @@
      "christmas",
      "trump",
      "warning",
+     "warns",
+     "killed",
      "newstasks",
-     "flood",
-     "issued",
      "county",
      "shooting",
-     "storm",
-     "police",
-     "killed",
-     "warns",
      "woman",
-     "attack",
-     "flooding",
-     "church",
-     "nation",
+     "storm",
+     "flood",
+     "issued",
      "federal",
-     "murder",
-     "fire"
+     "trumps",
+     "iran",
+     "michigan",
+     "attack",
+     "police",
+     "georgia",
+     "flooding"
     ],
     "sample_urls": [
+     "https://www.denverpost.com/2026/12/25/medicaid-a-key-us-safety-net-is-already-fraying-under-trumps-work-rules/",
      "https://www.newschannel10.com/2026/12/24/year-review-homicides-suspicious-deaths-amarillo-area-2026/",
      "https://ctmirror.org/2026/12/24/connecticut-churches-clergy-immigrant-support/",
-     "https://scallywagandvagabond.com/2026/12/michigan-prosthetist-killed-in-shooting-at-maple-ridge-columbus-ga-home/",
-     "https://www.theblaze.com/columns/opinion/why-my-atheist-professor-took-alvin-plantingas-christianity-seriously",
-     "https://nypost.com/2026/12/24/us-news/mamdani-aides-activists-meet-after-feud-over-working-with-trump-it-doesnt-end-well/"
-    ]
-   },
-   {
-    "fips": "PK",
-    "country": "Pakistan",
-    "num_sources": 1044,
-    "num_mentions": 4922,
-    "num_events": 934,
-    "cameo_roots": {
-     "01": 198,
-     "19": 176,
-     "04": 129,
-     "11": 123,
-     "18": 69
-    },
-    "top_places": [
-     "Islamabad, Islamabad, Pakistan",
-     "Pakistan",
-     "Peshawar, North-West Frontier, Pakistan",
-     "Qambar Khel, Federally Administered Tribal Areas, Pakistan",
-     "Karachi, Sindh, Pakistan"
-    ],
-    "keywords": [
-     "pakistan",
-     "suicide",
-     "funeral",
-     "killed",
-     "least",
-     "bomber",
-     "kills",
-     "bombing",
-     "quaid",
-     "mourners",
-     "khyber",
-     "people",
-     "injured",
-     "detonates",
-     "device",
-     "blast",
-     "shehbaz",
-     "birth",
-     "anniversary",
-     "azams"
-    ],
-    "sample_urls": [
-     "https://www.hillingdontimes.co.uk/news/national/26845667.least-27-mourners-killed-suicide-bomber-detonates-device-funeral/",
-     "https://pjmedia.com/uzay-bulut/2026/12/24/advocates-urge-congress-to-address-religious-persecution-and-forced-conversions-in-pakistan-n4960770",
-     "http://www.dailyadvance.com/news/world/suicide-bomber-kills-27-people-wounds-about-20-at-a-funeral-in-northwestern-pakistan/article_36c9d9f3-36a6-555a-957c-6d12ea9ad05f.html",
-     "https://www.samaa.tv/2087362864-pm-shehbaz-visits-quaid-s-mausoleum-chairs-special-cabinet-meeting",
-     "https://www.geo.tv/latest/696457-shehbaz-calls-for-national-unity-on-quaid-e-azams-150th-birth-anniversary"
-    ]
-   },
-   {
-    "fips": "RS",
-    "country": "Russia",
-    "num_sources": 921,
-    "num_mentions": 3085,
-    "num_events": 817,
-    "cameo_roots": {
-     "19": 229,
-     "04": 127,
-     "02": 107,
-     "11": 78,
-     "01": 59
-    },
-    "top_places": [
-     "Moscow, Moskva, Russia",
-     "Russia",
-     "Kremlin, Moskva, Russia",
-     "Rostov, Rostovskaya Oblast', Russia",
-     "Pokrovsk, Mordoviya, Russia"
-    ],
-    "keywords": [
-     "ukraine",
-     "ceasefire",
-     "christmas",
-     "russia",
-     "russian",
-     "truce",
-     "strikes",
-     "kyiv",
-     "ukrainian",
-     "missile",
-     "trump",
-     "putin",
-     "violations",
-     "people",
-     "hours",
-     "killed",
-     "drone",
-     "holds",
-     "violating",
-     "brokered"
-    ],
-    "sample_urls": [
-     "https://newsroomamerica.com/a/RGCsPmjTtqjg1a7RbcRRGS4L5vO/ukrainian_and_russian_officials_acknowledged_the_truce_began_at_2301_kyiv_time_on_december_23_hours_after_russian_missile_and_drone_strikes_killed_at_least_eight_people_in_kyiv_city_and_oblast.html",
-     "https://www.chesterstandard.co.uk/news/national/26845912.ceasefire-largely-holds-ukrainian-cities-work-recover-missile-attack/",
-     "https://cbs12.com/news/nation-world/russia-and-ukraine-begin-christmas-ceasefire-after-deadly-wave-of-russian-strikes-president-putin-trump-zelenskyy-united-states-brokered-truce",
-     "https://www.dw.com/en/ukraine-christmas-ceasefire-largely-holding-despite-minor-violations/live-80289926",
-     "https://nypost.com/2026/12/24/world-news/russia-breaks-trump-brokered-christmas-cease-fire-zelensky-says-people-have-been-killed/"
-    ]
-   },
-   {
-    "fips": "UP",
-    "country": "Ukraine",
-    "num_sources": 847,
-    "num_mentions": 2881,
-    "num_events": 748,
-    "cameo_roots": {
-     "19": 209,
-     "04": 123,
-     "11": 78,
-     "02": 76,
-     "01": 74
-    },
-    "top_places": [
-     "Kyiv, Kyyiv, Misto, Ukraine",
-     "Kramatorsk, Donets'ka Oblast', Ukraine",
-     "Ukraine",
-     "Kiev, Ukraine (general), Ukraine",
-     "Kherson, Khersons'ka Oblast', Ukraine"
-    ],
-    "keywords": [
-     "ceasefire",
-     "ukraine",
-     "christmas",
-     "russia",
-     "russian",
-     "truce",
-     "ukrainian",
-     "violations",
-     "largely",
-     "putin",
-     "strikes",
-     "accuse",
-     "missile",
-     "attack",
-     "violating",
-     "holds",
-     "begins",
-     "cities",
-     "other",
-     "trump"
-    ],
-    "sample_urls": [
-     "https://www.chesterstandard.co.uk/news/national/26845912.ceasefire-largely-holds-ukrainian-cities-work-recover-missile-attack/",
-     "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-ceasefire-begins-history-suggests-these-deals-rarely-hold",
-     "https://www.dw.com/en/ukraine-christmas-ceasefire-largely-holding-despite-minor-violations/live-80289926",
-     "https://www.impartialreporter.com/news/national/26845912.russia-ukraine-accuse-violating-christmas-ceasefire/",
-     "https://www.bankingnews.gr/diethni/articles/919084/russia-shifts-to-capitulation-plan-with-massive-strikes-ahead-of-ceasefire"
-    ]
-   },
-   {
-    "fips": "IN",
-    "country": "India",
-    "num_sources": 762,
-    "num_mentions": 3793,
-    "num_events": 734,
-    "cameo_roots": {
-     "19": 205,
-     "14": 90,
-     "04": 82,
-     "01": 68,
-     "18": 50
-    },
-    "top_places": [
-     "Delhi, Delhi, India",
-     "Mumbai, Maharashtra, India",
-     "India",
-     "New Delhi, Delhi, India",
-     "Calcutta, West Bengal, India"
-    ],
-    "keywords": [
-     "india",
-     "mumbai",
-     "police",
-     "report",
-     "cases",
-     "delhi",
-     "attack",
-     "court",
-     "protests",
-     "office",
-     "warns",
-     "high",
-     "indian",
-     "punjab",
-     "killed",
-     "bharat",
-     "oman",
-     "bengal",
-     "missing",
-     "bank"
-    ],
-    "sample_urls": [
-     "https://www.dw.com/en/india-news-indian-sailors-missing-after-attack-off-oman/live-80290669",
-     "https://www.thehindu.com/society/india-year-of-anger-2026-protests/article71854446.ece",
-     "https://organiser.org/2026/12/24/434342/bharat/drugs-continue-to-haunt-punjab-nearly-95000-ndps-cases-police-arrests-and-cross-border-heroin-networks-exposed/",
-     "https://countercurrents.org/2026/12/keezhvenmani-massacre-a-historical-reappraisal/",
-     "https://www.asianage.com/opinion/columnists/mp-nathanael-false-conversion-cases-and-police-impunity-put-at-risk-christian-lives-2017239"
+     "https://truthout.org/articles/immigrants-at-georgia-ice-jail-staged-month-long-hunger-strike/",
+     "https://www.chicagotribune.com/2026/12/25/holy-land-churches-christmas/"
     ]
    },
    {
     "fips": "IS",
     "country": "Israel",
-    "num_sources": 683,
-    "num_mentions": 2720,
-    "num_events": 656,
+    "num_sources": 859,
+    "num_mentions": 3402,
+    "num_events": 791,
     "cameo_roots": {
-     "19": 180,
-     "14": 96,
-     "04": 80,
-     "18": 64,
-     "01": 50
+     "19": 199,
+     "04": 122,
+     "14": 98,
+     "18": 86,
+     "01": 63
     },
     "top_places": [
      "Gaza, Israel (general), Israel",
@@ -292,122 +92,372 @@
      "israel",
      "gaza",
      "israeli",
+     "likely",
+     "killed",
      "iran",
-     "eisenkot",
-     "bethlehem",
-     "hope",
      "trump",
-     "attacks",
-     "government",
-     "netanyahu",
-     "warns",
      "christians",
-     "gather",
-     "jewish",
-     "blog",
-     "israels",
-     "thousands",
-     "cautious"
+     "hostage",
+     "airstrike",
+     "eisenkot",
+     "attacks",
+     "hope",
+     "government",
+     "bethlehem",
+     "peace",
+     "netanyahu",
+     "palestinian",
+     "tamir"
     ],
     "sample_urls": [
+     "https://www.jns.org/news/israel-news/idf-probe-gaza-hostage-tamir-nimrodi-was-likely-killed-in-israeli-airstrike",
+     "https://athens-times.com/pope-leo-xiv-delivers-first-christmas-message-as-pontiff-urges-peace-amid-wars-in-gaza-ukraine-lebanon-and-syria/",
      "https://aa.com.tr/en/middle-east/gaza-s-christians-celebrate-christmas-amid-pain-of-war-and-hope-for-peace/4170533",
-     "https://www.kilburntimes.co.uk/news/national/26846161.thousands-gather-christmas-bethlehem-cautious-hope/",
-     "https://americanisraelite.com/golan-blames-netanyahu-for-jewish-terrorism-as-anti-government-rioters-attack-arabs/",
-     "https://www.hngn.com/articles/274232/20261224/israeli-general-tells-court-army-failing-stop-settler-attacks.htm",
-     "https://www.middleeasteye.net/news/israeli-rabbi-proposes-horrific-massacre-french-people-drive-islam-out-france"
+     "http://www.bostonstar.com/news/279524640/idf-confirms-hostage-held-by-hamas-likely-died-as-result-of-israeli-airstrike",
+     "https://www.kilburntimes.co.uk/news/national/26846161.thousands-gather-christmas-bethlehem-cautious-hope/"
+    ]
+   },
+   {
+    "fips": "IN",
+    "country": "India",
+    "num_sources": 785,
+    "num_mentions": 3769,
+    "num_events": 769,
+    "cameo_roots": {
+     "19": 216,
+     "14": 87,
+     "04": 71,
+     "01": 63,
+     "18": 48
+    },
+    "top_places": [
+     "Delhi, Delhi, India",
+     "India",
+     "New Delhi, Delhi, India",
+     "Mumbai, Maharashtra, India",
+     "Calcutta, West Bengal, India"
+    ],
+    "keywords": [
+     "india",
+     "report",
+     "high",
+     "court",
+     "police",
+     "warns",
+     "killed",
+     "mumbai",
+     "delhi",
+     "protests",
+     "cases",
+     "govt",
+     "abhishek",
+     "indian",
+     "calcutta",
+     "bombay",
+     "anti",
+     "bengal",
+     "bail",
+     "against"
+    ],
+    "sample_urls": [
+     "https://www.dw.com/en/india-news-indian-sailors-missing-after-attack-off-oman/live-80290669",
+     "https://www.thehindu.com/society/india-year-of-anger-2026-protests/article71854446.ece",
+     "https://www.rediff.com/news/report/manipur-ethnic-conflict-2026-violence-abductions-and-nrc-demands/20261225.htm",
+     "https://countercurrents.org/2026/12/keezhvenmani-massacre-a-historical-reappraisal/",
+     "https://www.asianage.com/opinion/columnists/mp-nathanael-false-conversion-cases-and-police-impunity-put-at-risk-christian-lives-2017239"
+    ]
+   },
+   {
+    "fips": "RS",
+    "country": "Russia",
+    "num_sources": 724,
+    "num_mentions": 2520,
+    "num_events": 694,
+    "cameo_roots": {
+     "19": 241,
+     "04": 113,
+     "11": 79,
+     "01": 62,
+     "05": 40
+    },
+    "top_places": [
+     "Moscow, Moskva, Russia",
+     "Russia",
+     "Kremlin, Moskva, Russia",
+     "Rostov, Rostovskaya Oblast', Russia",
+     "Pokrovsk, Mordoviya, Russia"
+    ],
+    "keywords": [
+     "ukraine",
+     "christmas",
+     "ceasefire",
+     "russia",
+     "russian",
+     "violations",
+     "truce",
+     "putin",
+     "peace",
+     "kyiv",
+     "holding",
+     "strikes",
+     "other",
+     "despite",
+     "trump",
+     "accuse",
+     "each",
+     "pope",
+     "missile",
+     "zelensky"
+    ],
+    "sample_urls": [
+     "https://www.dw.com/en/ukraine-christmas-ceasefire-largely-holding-despite-minor-violations/live-80289926",
+     "https://athens-times.com/pope-leo-xiv-delivers-first-christmas-message-as-pontiff-urges-peace-amid-wars-in-gaza-ukraine-lebanon-and-syria/",
+     "https://www.aljazeera.com/news/2026/12/25/russia-launches-blitz-on-ukraine-before-ceasefire-insists-it-is-winning",
+     "http://www.indiagazette.com/news/279523340/ukraine-reports-ceasefire-violations-despite-pause-in-russian-strikes",
+     "https://www.ghanamma.com/2026/12/24/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire-18/"
+    ]
+   },
+   {
+    "fips": "PK",
+    "country": "Pakistan",
+    "num_sources": 713,
+    "num_mentions": 3509,
+    "num_events": 710,
+    "cameo_roots": {
+     "01": 164,
+     "19": 103,
+     "04": 97,
+     "11": 86,
+     "05": 50
+    },
+    "top_places": [
+     "Islamabad, Islamabad, Pakistan",
+     "Pakistan",
+     "Karachi, Sindh, Pakistan",
+     "Lahore, Punjab, Pakistan",
+     "Qambar Khel, Federally Administered Tribal Areas, Pakistan"
+    ],
+    "keywords": [
+     "pakistan",
+     "quaid",
+     "suicide",
+     "funeral",
+     "bombing",
+     "khyber",
+     "kills",
+     "shehbaz",
+     "birth",
+     "anniversary",
+     "attack",
+     "azams",
+     "azam",
+     "christian",
+     "vision",
+     "urge",
+     "military",
+     "pakistani",
+     "killed",
+     "nation"
+    ],
+    "sample_urls": [
+     "https://pjmedia.com/uzay-bulut/2026/12/24/advocates-urge-congress-to-address-religious-persecution-and-forced-conversions-in-pakistan-n4960770",
+     "https://www.samaa.tv/2087362864-pm-shehbaz-visits-quaid-s-mausoleum-chairs-special-cabinet-meeting",
+     "https://www.lhrtimes.com/2026/12/25/hisham-elahi-zaheer-khyber-funeral-bombing-kabul-talks/",
+     "https://www.geo.tv/latest/696457-shehbaz-calls-for-national-unity-on-quaid-e-azams-150th-birth-anniversary",
+     "https://pakobserver.net/quaid-i-azams-kashmir-vision/"
+    ]
+   },
+   {
+    "fips": "UP",
+    "country": "Ukraine",
+    "num_sources": 705,
+    "num_mentions": 2552,
+    "num_events": 678,
+    "cameo_roots": {
+     "19": 211,
+     "04": 97,
+     "11": 76,
+     "01": 70,
+     "02": 57
+    },
+    "top_places": [
+     "Kyiv, Kyyiv, Misto, Ukraine",
+     "Ukraine",
+     "Kramatorsk, Donets'ka Oblast', Ukraine",
+     "Kherson, Khersons'ka Oblast', Ukraine",
+     "Kiev, Ukraine (general), Ukraine"
+    ],
+    "keywords": [
+     "ukraine",
+     "christmas",
+     "ceasefire",
+     "russia",
+     "violations",
+     "putin",
+     "russian",
+     "truce",
+     "holding",
+     "kyiv",
+     "peace",
+     "pope",
+     "other",
+     "accuse",
+     "each",
+     "despite",
+     "strikes",
+     "trump",
+     "largely",
+     "zelensky"
+    ],
+    "sample_urls": [
+     "https://www.dw.com/en/ukraine-christmas-ceasefire-largely-holding-despite-minor-violations/live-80289926",
+     "https://krdo.com/news/national-world/cnn-world/2026/12/25/ukrainians-doubtful-of-lasting-ceasefire-but-it-provides-a-glimmer-of-hope/",
+     "https://www.i24news.tv/en/news/international/artc-pope-leo-warns-of-ai-risks-in-christmas-sermon-decries-pursuit-of-power-over-human-life",
+     "https://www.ghanamma.com/2026/12/24/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire-18/",
+     "https://www.dw.com/en/ukraine-zelenskyy-putin-say-christmas-ceasefire-is-holding/live-80289926"
     ]
    },
    {
     "fips": "UK",
     "country": "United Kingdom",
-    "num_sources": 605,
-    "num_mentions": 2601,
-    "num_events": 589,
+    "num_sources": 625,
+    "num_mentions": 2528,
+    "num_events": 561,
     "cameo_roots": {
-     "19": 165,
-     "05": 105,
-     "02": 64,
-     "01": 60,
-     "04": 57
+     "19": 171,
+     "04": 84,
+     "05": 80,
+     "01": 69,
+     "18": 25
     },
     "top_places": [
      "United Kingdom",
      "London, London, City of, United Kingdom",
-     "Yorkshire, North Yorkshire, United Kingdom",
-     "Manchester, Manchester, United Kingdom",
-     "Glasgow, Glasgow City, United Kingdom"
+     "Buckingham Palace, Westminster, United Kingdom",
+     "Sandringham, Norfolk, United Kingdom",
+     "Sleaford, Lincolnshire, United Kingdom"
     ],
     "keywords": [
      "christmas",
-     "kyiv",
-     "russian",
-     "ceasefire",
+     "church",
+     "queen",
+     "service",
      "ukraine",
+     "ceasefire",
      "violations",
-     "killed",
-     "ukrainian",
-     "missile",
-     "city",
-     "time",
-     "people",
-     "drone",
-     "strikes",
-     "truce",
-     "hours",
-     "rgcspmjttqjg",
-     "rbcrrgs",
-     "officials",
-     "acknowledged"
+     "missing",
+     "royals",
+     "attend",
+     "miss",
+     "sandringham",
+     "warning",
+     "royal",
+     "recovers",
+     "warns",
+     "england",
+     "camilla",
+     "palace",
+     "putin"
     ],
     "sample_urls": [
      "https://www.worthynews.com/119986-ukraine-christmas-ceasefire-violations",
-     "https://newsroomamerica.com/a/RGCsPmjTtqjg1a7RbcRRGS4L5vO/ukrainian_and_russian_officials_acknowledged_the_truce_began_at_2301_kyiv_time_on_december_23_hours_after_russian_missile_and_drone_strikes_killed_at_least_eight_people_in_kyiv_city_and_oblast.html",
-     "https://www.aol.co.uk/articles/church-england-warns-world-teeters-005900000.html",
-     "https://www.hulldailymail.co.uk/news/hull-east-yorkshire-news/heartwarming-support-east-yorkshire-tesco-11291690",
-     "https://www.wbur.org/onpoint/2026/12/23/smartphone-killed-boredom-science"
+     "https://www.newburytoday.co.uk/national/flu-hit-queen-missing-as-royals-attend-christmas-day-church-service-175904/",
+     "https://www.theargus.co.uk/news/national/26847405.flu-hit-queen-missing-royals-attend-christmas-day-church-service/",
+     "https://www.warringtonguardian.co.uk/news/national/26847381.queen-miss-sandringham-service-recovers-flu-palace-says/",
+     "https://www.aol.co.uk/articles/church-england-warns-world-teeters-005900000.html"
+    ]
+   },
+   {
+    "fips": "NI",
+    "country": "Nigeria",
+    "num_sources": 576,
+    "num_mentions": 2301,
+    "num_events": 572,
+    "cameo_roots": {
+     "19": 98,
+     "04": 94,
+     "01": 76,
+     "05": 63,
+     "02": 43
+    },
+    "top_places": [
+     "Abuja, Abuja Federal Capital Territory, Nigeria",
+     "Nigeria",
+     "Plateau State, Plateau, Nigeria",
+     "Fulani, Zamfara, Nigeria",
+     "Rivers State, Rivers, Nigeria"
+    ],
+    "keywords": [
+     "christmas",
+     "christians",
+     "attack",
+     "violence",
+     "police",
+     "against",
+     "plateau",
+     "nigeria",
+     "regional",
+     "north",
+     "central",
+     "probe",
+     "tinubu",
+     "christian",
+     "warns",
+     "muslim",
+     "displaced",
+     "families",
+     "celebrate",
+     "away"
+    ],
+    "sample_urls": [
+     "https://www.premiumtimesng.com/regional/north-central/934558-plateau-violence-displaced-families-celebrate-christmas-away-from-home.html",
+     "https://dailytrust.com/christmas-matawalle-donates-n10m-10-cows-to-zamfara-christians/",
+     "https://www.gatestoneinstitute.org/23081/nigeria-christians-bleak-christmas",
+     "https://punchng.com/plateau-attacks-beware-christmas/",
+     "https://punchng.com/2027-gombe-christian-leaders-endorse-tinubu-gwamna/"
     ]
    },
    {
     "fips": "IR",
     "country": "Iran",
-    "num_sources": 508,
-    "num_mentions": 2086,
-    "num_events": 462,
+    "num_sources": 529,
+    "num_mentions": 2128,
+    "num_events": 485,
     "cameo_roots": {
-     "19": 104,
-     "04": 82,
-     "01": 58,
-     "11": 46,
-     "13": 33
+     "19": 94,
+     "04": 83,
+     "01": 76,
+     "11": 47,
+     "14": 42
     },
     "top_places": [
      "Tehran, Tehran, Iran",
      "Iran",
+     "Minab, Sistan va Baluchestan, Iran",
      "Jask, Hormozgan, Iran",
-     "Shahed, Fars, Iran",
-     "Karbala, Hormozgan, Iran"
+     "Isfahan, Esfahan, Iran"
     ],
     "keywords": [
      "iran",
-     "christmas",
      "trump",
+     "christmas",
      "warns",
      "attacks",
      "saudi",
      "arabia",
      "gaza",
-     "mideast",
-     "other",
+     "beiruts",
      "tree",
      "replaced",
+     "other",
+     "mideast",
      "iranian",
-     "beiruts",
-     "around",
-     "behave",
+     "detail",
      "cuba",
-     "israel",
-     "tehran",
-     "blog"
+     "behave",
+     "around",
+     "warning",
+     "strike"
     ],
     "sample_urls": [
      "http://www.rockymounttelegram.com/news/national/attacks-hit-gaza-and-saudi-arabia-beiruts-christmas-tree-is-replaced-and-other-mideast-news/article_10ac5b92-a2b2-5538-820c-e1ca009b24f9.html",
@@ -418,117 +468,17 @@
     ]
    },
    {
-    "fips": "NI",
-    "country": "Nigeria",
-    "num_sources": 504,
-    "num_mentions": 2062,
-    "num_events": 498,
-    "cameo_roots": {
-     "19": 86,
-     "04": 77,
-     "02": 51,
-     "05": 51,
-     "01": 49
-    },
-    "top_places": [
-     "Abuja, Abuja Federal Capital Territory, Nigeria",
-     "Nigeria",
-     "Plateau State, Plateau, Nigeria",
-     "Rivers State, Rivers, Nigeria",
-     "Lagos, Lagos, Nigeria"
-    ],
-    "keywords": [
-     "christmas",
-     "police",
-     "attack",
-     "plateau",
-     "violence",
-     "regional",
-     "north",
-     "central",
-     "against",
-     "tinubu",
-     "probe",
-     "convoy",
-     "alleged",
-     "displaced",
-     "families",
-     "celebrate",
-     "away",
-     "attacks",
-     "amaechis",
-     "christian"
-    ],
-    "sample_urls": [
-     "https://www.premiumtimesng.com/regional/north-central/934558-plateau-violence-displaced-families-celebrate-christmas-away-from-home.html",
-     "https://punchng.com/plateau-attacks-beware-christmas/",
-     "https://punchng.com/2027-gombe-christian-leaders-endorse-tinubu-gwamna/",
-     "https://punchng.com/lutheran-church-seeks-nuc-approval-for-proposed-university-in-adamawa/",
-     "https://www.riotimesonline.com/kogi-ekuechi-festival-clash-two-killed-ihima/"
-    ]
-   },
-   {
-    "fips": "AF",
-    "country": "Afghanistan",
-    "num_sources": 330,
-    "num_mentions": 1259,
-    "num_events": 252,
-    "cameo_roots": {
-     "19": 92,
-     "01": 49,
-     "11": 37,
-     "18": 32,
-     "04": 10
-    },
-    "top_places": [
-     "Kabul, Kabol, Afghanistan",
-     "Afghanistan",
-     "Paktika, Paktika, Afghanistan",
-     "Qambar, Ghazni, Afghanistan",
-     "Barmal, Daykondi, Afghanistan"
-    ],
-    "keywords": [
-     "funeral",
-     "suicide",
-     "pakistan",
-     "killed",
-     "least",
-     "bomber",
-     "mourners",
-     "detonates",
-     "device",
-     "kills",
-     "bombing",
-     "northwest",
-     "afghanistan",
-     "khyber",
-     "people",
-     "attack",
-     "injured",
-     "pakhtunkhwa",
-     "strikes",
-     "pakistani"
-    ],
-    "sample_urls": [
-     "https://www.wimbledonguardian.co.uk/news/national/26845667.least-27-mourners-killed-suicide-bomber-detonates-device-funeral/",
-     "https://www.hillingdontimes.co.uk/news/national/26845667.least-27-mourners-killed-suicide-bomber-detonates-device-funeral/",
-     "https://www.independent.co.uk/asia/south-asia/pakistan-afghanistan-attack-women-killed-b3107954.html",
-     "https://www.internazionale.it/ultime-notizie-reuters/2026/12/24/several-people-killed-in-bombing-in-northwest-pakistan-police-say",
-     "https://www.gdnonline.com:443/Details/1416819"
-    ]
-   },
-   {
     "fips": "CH",
     "country": "China",
-    "num_sources": 249,
-    "num_mentions": 1048,
-    "num_events": 249,
+    "num_sources": 288,
+    "num_mentions": 1174,
+    "num_events": 287,
     "cameo_roots": {
-     "19": 45,
-     "17": 26,
-     "02": 25,
-     "01": 24,
-     "04": 20
+     "19": 58,
+     "01": 29,
+     "17": 28,
+     "04": 24,
+     "02": 21
     },
     "top_places": [
      "China",
@@ -540,165 +490,215 @@
     "keywords": [
      "china",
      "trump",
+     "warns",
      "christmas",
-     "english",
      "arrests",
+     "bill",
+     "chip",
+     "english",
      "lawyer",
      "church",
-     "warns",
      "trade",
-     "chip",
      "military",
-     "bill",
      "chinese",
      "sign",
      "beijing",
-     "chinas",
-     "despite",
+     "countermeasures",
      "chips",
-     "export",
-     "access"
+     "another",
+     "chinas",
+     "despite"
     ],
     "sample_urls": [
      "https://www.rfa.org/english/china/2026/12/24/china-arrests-lawyer-church-christmas/",
      "https://www.rfa.org:443/english/china/2026/12/24/china-arrests-lawyer-church-christmas/",
+     "https://openthemagazine.com/world/china-warns-of-global-economic-chaos-over-trumps-ai-chip-bill-is-another-trade-war-coming",
      "https://www.moneycontrol.com/world/cease-threats-of-force-china-warns-us-over-trump-s-cuba-military-remarks-article-14111369.html",
-     "https://www.tomshardware.com/3d-printing/pentagon-bans-us-military-from-buying-bambu-lab-creality-and-elegoo-3d-printers-bars-military-purchases-of-popular-chinese-brands-with-no-expiration-date-no-general-waiver",
-     "https://www.zerohedge.com/geopolitical/us-pressures-beijing-humanitarian-release-hong-kong-activist-jimmy-lai-after"
+     "https://www.tomshardware.com/3d-printing/pentagon-bans-us-military-from-buying-bambu-lab-creality-and-elegoo-3d-printers-bars-military-purchases-of-popular-chinese-brands-with-no-expiration-date-no-general-waiver"
     ]
    },
    {
-    "fips": "CA",
-    "country": "Canada",
-    "num_sources": 186,
-    "num_mentions": 939,
-    "num_events": 181,
+    "fips": "SU",
+    "country": "Sudan",
+    "num_sources": 231,
+    "num_mentions": 1155,
+    "num_events": 221,
     "cameo_roots": {
-     "01": 39,
-     "19": 27,
-     "13": 17,
-     "02": 16,
-     "04": 13
+     "19": 76,
+     "02": 26,
+     "04": 25,
+     "13": 20,
+     "01": 19
     },
     "top_places": [
-     "Canada",
-     "Ottawa, Ontario, Canada",
-     "Toronto, Ontario, Canada",
-     "Quebec, Quebec, Canada",
-     "Canal Flats, British Columbia, Canada"
+     "Gedaref, Al Qa?arif, Sudan",
+     "Sudan",
+     "Khartoum, Al Khartum, Sudan",
+     "Blue Nile, An Nil al Azraq, Sudan",
+     "Wad Medani, Al Jazirah, Sudan"
     ],
     "keywords": [
-     "canada",
-     "christmas",
-     "warning",
-     "report",
-     "cash",
-     "warnings",
-     "canadian",
-     "columbia",
-     "river",
-     "headwaters",
-     "offer",
-     "connected",
-     "lands",
-     "wildlife",
-     "even",
-     "climate",
-     "warms",
-     "brunswick",
-     "shooting",
-     "warns"
+     "sudan",
+     "ethiopia",
+     "border",
+     "warns",
+     "pope",
+     "sudans",
+     "ethiopias",
+     "army",
+     "stay",
+     "abiy",
+     "attacks",
+     "away",
+     "paramilitary",
+     "drone",
+     "humanitarian",
+     "military",
+     "urbi",
+     "orbi",
+     "condemns",
+     "grave"
     ],
     "sample_urls": [
-     "https://news.mongabay.com/2026/12/columbia-river-headwaters-offer-connected-lands-for-wildlife-even-as-climate-warms/",
-     "https://www.ghanamma.com/2026/12/25/christmas-eve-storm-brings-flight-chaos-and-flood-warnings-to-us/",
-     "https://www.bankingnews.gr/diethni/articles/919089/canada-atms-face-cash-shortages-after-government-cyberattack-warning",
-     "https://www.cbc.ca/news/canada/new-brunswick/church-closing-memramcook-last-christmas-service-9.7471593",
-     "https://aa.com.tr/en/americas/canada-urges-households-to-prepare-for-cyberattacks-natural-disasters-report/4170451"
+     "https://www.riotimesonline.com/abiy-warns-sudan-rsf-off-ethiopia-border/",
+     "https://www.catholicworldreport.com/2026/12/25/urbi-et-orbi-pope-leo-xiv-condemns-grave-violations-of-international-humanitarian-law/",
+     "https://www.bendigoadvertiser.com.au/story/9414097/pope-leo-laments-childrens-suffering-in-war-zones/",
+     "https://leadership.ng/ethiopias-prime-minister-warns-sudans-paramilitary-rsf-to-stay-away-from-border/",
+     "https://organiser.org/2026/12/25/434508/international/sudan-two-families-flee-after-muslims-threaten-them-with-apostasy-charges-for-converting-from-islam-to-christianity/"
     ]
    },
    {
     "fips": "BG",
     "country": "Bangladesh",
-    "num_sources": 179,
-    "num_mentions": 856,
-    "num_events": 178,
+    "num_sources": 229,
+    "num_mentions": 942,
+    "num_events": 228,
     "cameo_roots": {
-     "19": 79,
-     "04": 25,
-     "01": 15,
-     "14": 11,
-     "18": 10
+     "19": 82,
+     "04": 38,
+     "14": 15,
+     "18": 13,
+     "01": 13
     },
     "top_places": [
      "Dhaka, Dhaka, Bangladesh",
      "Barguna, Barisal, Bangladesh",
-     "Bangladesh",
-     "Gopalganj, Bangladesh (general), Bangladesh",
-     "Bhaluka, Dhaka, Bangladesh"
+     "Manipur, Bangladesh (general), Bangladesh",
+     "Nazirhat, Chittagong, Bangladesh",
+     "Bangladesh"
     ],
     "keywords": [
      "bangladesh",
+     "return",
      "sheikh",
      "hasina",
-     "return",
      "warns",
-     "political",
-     "slpp",
+     "injured",
      "persecution",
-     "near",
-     "bank",
+     "hasinas",
+     "india",
+     "minority",
+     "human",
+     "rights",
+     "watch",
+     "clash",
+     "crime",
+     "justice",
+     "slpp",
      "rajapaksas",
      "against",
-     "injured",
-     "clashes",
-     "india",
-     "bombs",
-     "central",
-     "attacks",
-     "planned",
-     "hasinas"
+     "clashes"
     ],
     "sample_urls": [
      "https://www.tamilguardian.com/content/rajapaksas-slpp-warns-bangladesh-against-persecution-sheikh-hasina",
      "https://theindianawaaz.com/30-injured-in-bangladesh-political-clashes-bombs-go-off-near-central-bank/",
-     "http://www.malaysiasun.com/news/279524414/bangladesh-human-rights-watch-us-secy-gen-raises-alarm-over-minority-attacks-alleges-bid-to-eliminate-hindus",
-     "https://www.prokerala.com/news/articles/a1853126.html",
-     "https://www.moneycontrol.com/news/india/very-difficult-48-to-72-hours-ex-diplomat-warns-of-border-tensions-ahead-of-sheikh-hasina-s-planned-return-14111264.html"
+     "https://www.thedailystar.net/news/crime-justice/news/1-killed-mp-uno-oc-injured-clash-after-mosque-reopening-fatikchhari-section-144-imposed-4369361",
+     "https://organiser.org/2026/12/25/434560/international/hindu-population-shrinks-as-minority-persecution-targeted-violence-escalates-in-bangladesh-human-rights-watch/",
+     "http://www.malaysiasun.com/news/279524414/bangladesh-human-rights-watch-us-secy-gen-raises-alarm-over-minority-attacks-alleges-bid-to-eliminate-hindus"
+    ]
+   },
+   {
+    "fips": "CA",
+    "country": "Canada",
+    "num_sources": 192,
+    "num_mentions": 997,
+    "num_events": 187,
+    "cameo_roots": {
+     "01": 40,
+     "04": 28,
+     "19": 22,
+     "13": 17,
+     "05": 10
+    },
+    "top_places": [
+     "Toronto, Ontario, Canada",
+     "Ottawa, Ontario, Canada",
+     "Canada",
+     "Sussex, New Brunswick, Canada",
+     "Quebec, Quebec, Canada"
+    ],
+    "keywords": [
+     "canada",
+     "cyberattacks",
+     "christmas",
+     "canadian",
+     "warns",
+     "against",
+     "storm",
+     "business",
+     "report",
+     "warnings",
+     "lands",
+     "columbia",
+     "river",
+     "headwaters",
+     "offer",
+     "connected",
+     "wildlife",
+     "even",
+     "climate",
+     "warms"
+    ],
+    "sample_urls": [
+     "https://news.mongabay.com/2026/12/columbia-river-headwaters-offer-connected-lands-for-wildlife-even-as-climate-warms/",
+     "https://www.niagarafallsreview.ca/business/cashless-businesses-need-to-rethink-payment-model-amid-ai-enabled-cyberattacks-experts-say/article_2cd664b9-06b6-5f96-a66b-d1a46433a6fb.html",
+     "https://www.cbc.ca/news/canada/canadian-cyberattacks-2026-9.7471534",
+     "https://www.tatler.com/article/king-queen-sandringham-church-charles-camilla-princess-wales-catherine",
+     "https://www.ghanamma.com/2026/12/25/christmas-eve-storm-brings-flight-chaos-and-flood-warnings-to-us/"
     ]
    },
    {
     "fips": "IZ",
     "country": "Iraq",
-    "num_sources": 177,
-    "num_mentions": 676,
-    "num_events": 147,
+    "num_sources": 168,
+    "num_mentions": 677,
+    "num_events": 141,
     "cameo_roots": {
-     "19": 40,
+     "19": 39,
      "04": 36,
-     "01": 24,
+     "01": 22,
      "05": 15,
-     "11": 7
+     "09": 5
     },
     "top_places": [
      "Baghdad, Baghdad, Iraq",
      "Karbala, Karbala', Iraq",
      "Iraq",
-     "Zawiya, DiyaláZ, Iraq",
-     "Kirkuk, At Ta'mim, Iraq"
+     "Kirkuk, At Ta'mim, Iraq",
+     "Al-Awjah, Al MuthannáZ, Iraq"
     ],
     "keywords": [
      "christmas",
      "attacks",
-     "gaza",
-     "mideast",
      "saudi",
      "arabia",
-     "tree",
-     "replaced",
      "other",
      "iraq",
+     "gaza",
      "beiruts",
+     "tree",
+     "replaced",
+     "mideast",
      "iran",
      "strongman",
      "gaining",
@@ -718,53 +718,53 @@
     ]
    },
    {
-    "fips": "SA",
-    "country": "Saudi Arabia",
-    "num_sources": 158,
-    "num_mentions": 704,
-    "num_events": 149,
+    "fips": "AF",
+    "country": "Afghanistan",
+    "num_sources": 156,
+    "num_mentions": 687,
+    "num_events": 154,
     "cameo_roots": {
-     "19": 61,
-     "04": 36,
-     "11": 18,
-     "01": 9,
-     "05": 7
+     "19": 52,
+     "01": 27,
+     "11": 24,
+     "18": 13,
+     "04": 11
     },
     "top_places": [
-     "Saudi Arabia",
-     "Riyadh, Ar Riya?, Saudi Arabia",
-     "Yanbu, Al Madinah, Saudi Arabia",
-     "Shedgum, Ash Sharqiyah, Saudi Arabia",
-     "Jazan, Jizan, Saudi Arabia"
+     "Kabul, Kabol, Afghanistan",
+     "Afghanistan",
+     "Paktika, Paktika, Afghanistan",
+     "Bagram, Parvan, Afghanistan",
+     "Parwan, Parvan, Afghanistan"
     ],
     "keywords": [
-     "saudi",
-     "arabia",
-     "attacks",
-     "houthis",
-     "building",
-     "warships",
-     "yemens",
-     "claim",
-     "mumbai",
-     "against",
-     "houthi",
-     "mulls",
-     "turkey",
-     "lifestyle",
-     "taiz",
-     "warm",
-     "flydubai",
-     "smit",
-     "machchhar",
-     "yemeni"
+     "funeral",
+     "pakistan",
+     "suicide",
+     "khyber",
+     "kills",
+     "attack",
+     "killed",
+     "bombing",
+     "afghanistan",
+     "arrested",
+     "security",
+     "forces",
+     "pakistani",
+     "armed",
+     "clash",
+     "parwan",
+     "pakhtunkhwa",
+     "afghan",
+     "bomber",
+     "soviet"
     ],
     "sample_urls": [
-     "https://www.thecourier.com.au/story/9414055/yemens-houthis-claim-new-attacks-against-saudi-arabia/",
-     "https://www.eurasiareview.com/25122026-us-mulls-building-warships-in-turkey/",
-     "https://www.oneindia.com/mumbai/flydubai-hero-captain-smit-machchhar-gets-warm-welcome-in-mumbai-after-pm-modi-meeting-8299573.html",
-     "http://www.dailyadvance.com/news/national/attacks-hit-gaza-and-saudi-arabia-beiruts-christmas-tree-is-replaced-and-other-mideast-news/article_0e0e2d0d-3144-5565-a972-b0779fcbdbc1.html",
-     "https://www.dailysabah.com/business/economy/us-weighs-building-warships-in-turkiye-defense-ministry-says"
+     "https://pajhwok.com/2026/12/25/2-armed-men-killed-1-arrested-in-clash-with-security-forces-in-parwan/",
+     "https://timesca.com/tag/soviet-afghan-war/",
+     "https://www.gdnonline.com:443/Details/1416819",
+     "https://www.lhrtimes.com/2026/12/25/hisham-elahi-zaheer-khyber-funeral-bombing-kabul-talks/",
+     "https://leadership.ng/bomb-kills-27-people-at-funeral-ceremony-in-northwestern-pakistan/"
     ]
    }
   ]
@@ -885,9 +885,10 @@
      },
      {
       "section": "Armed conflicts and attacks",
-      "topic": "Middle Eastern crisis / Iraq in the 2026 Iran war",
-      "text": "Five people are killed after airstrikes against two vehicles targeting Kata'ib Hezbollah militants in Jurf al-Sakhar, Iraq. (Al Jazeera)",
+      "topic": "Middle Eastern crisis / 2026 Iran war",
+      "text": "Iraq in the 2026 Iran war Five people are killed after airstrikes against two vehicles targeting Kata'ib Hezbollah militants in Jurf al-Sakhar, Iraq. (Al Jazeera)",
       "links": [
+       "Iraq in the 2026 Iran war",
        "Airstrike",
        "Kata'ib Hezbollah",
        "Jurf al-Sakhar",
@@ -920,7 +921,7 @@
      {
       "section": "Armed conflicts and attacks",
       "topic": "Aftermath of the Syrian civil war",
-      "text": "At least three people are killed and seven others are injured in a car bombing in Mezzeh, Damascus, Syria. (Al Jazeera)",
+      "text": "Three people are killed and seven others are injured in a car bombing in Mezzeh, Damascus, Syria. (Al Jazeera)",
       "links": [
        "Car bomb",
        "Mezzeh",
@@ -931,7 +932,7 @@
      {
       "section": "Disasters and accidents",
       "topic": "2026 Kinshasa floods",
-      "text": "The death toll from significant flooding in recent days across Kinshasa, Democratic Republic of the Congo, rises to 115, with 12 others reported missing. (Xinhua)",
+      "text": "The toll from significant flooding in recent days across Kinshasa, Democratic Republic of the Congo, rises to 115 people killed and 12 others are missing. (Xinhua)",
       "links": [
        "Kinshasa",
        "Democratic Republic of the Congo"
@@ -976,7 +977,7 @@
      {
       "section": "Law and crime",
       "topic": "",
-      "text": "Nine illegal miners are found shot and killed Johannesburg, South Africa, with reports of a shootout with police. (AP)",
+      "text": "Nine illegal miners are found shot and killed in Johannesburg, South Africa, with reports of a shootout with police. (AP)",
       "links": [
        "Illegal mining",
        "Johannesburg",
@@ -1027,13 +1028,25 @@
     "items": [
      {
       "section": "Disasters and accidents",
-      "topic": "Wildfires in 2026",
+      "topic": "Wildfires in 2026 / 2026 Canterbury wildfires",
       "text": "A state of emergency is declared in Christchurch and neighbouring Selwyn District in New Zealand as a bushfire threatens the town of West Melton, burning through 2,300 hectares and destroying homes. (One News New Zealand)",
       "links": [
        "Christchurch",
        "Selwyn District",
        "New Zealand",
        "West Melton, New Zealand"
+      ]
+     },
+     {
+      "section": "Disasters and accidents",
+      "topic": "",
+      "text": "Nineteen people are killed and 12 more injured in a crowd crush in Calabar, Nigeria, amid an erroneous information circulated about a rice distribution. (Reuters)",
+      "links": [
+       "Crowd collapses and crushes",
+       "Calabar",
+       "Nigeria",
+       "Rice",
+       "Food distribution"
       ]
      },
      {
@@ -1151,22 +1164,22 @@
  ],
  "gospel": [
   {
-   "id": 28,
-   "place": "the Comoros",
-   "region": "Indian Ocean",
-   "url": "https://en.wikipedia.org/wiki/Christianity_in_the_Comoros"
+   "id": 31,
+   "place": "North Korea",
+   "region": "East Asia",
+   "url": "https://en.wikipedia.org/wiki/Religion_in_North_Korea"
   },
   {
-   "id": 29,
-   "place": "Azerbaijan",
-   "region": "Caucasus",
-   "url": "https://en.wikipedia.org/wiki/Christianity_in_Azerbaijan"
+   "id": 32,
+   "place": "Sudan",
+   "region": "Northeast Africa",
+   "url": "https://en.wikipedia.org/wiki/Christianity_in_Sudan"
   },
   {
-   "id": 30,
-   "place": "Senegal",
-   "region": "West Africa",
-   "url": "https://en.wikipedia.org/wiki/Religion_in_Senegal"
+   "id": 33,
+   "place": "Kyrgyzstan",
+   "region": "Central Asia",
+   "url": "https://en.wikipedia.org/wiki/Christianity_in_Kyrgyzstan"
   }
  ]
 }
