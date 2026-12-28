@@ -1,6 +1,6 @@
 {
- "generated_utc": "2026-12-28T11:04:13Z",
- "date": "2026-12-28",
+ "generated_utc": "2026-12-28T19:59:28Z",
+ "date": "2026-12-29",
  "note": "Raw candidates. Not prayer items. Write prayer lines in our own words; never copy source text.",
  "credits": {
   "gdelt": "The GDELT Project (https://www.gdeltproject.org/)",
@@ -13,72 +13,122 @@
  },
  "errors": {},
  "gdelt": {
-  "window_end_utc": "2026-12-28T11:00:00Z",
+  "window_end_utc": "2026-12-28T20:00:00Z",
   "files_read": 96,
-  "events_read": 62310,
+  "events_read": 81377,
   "countries": [
    {
     "fips": "US",
     "country": "United States",
-    "num_sources": 3075,
-    "num_mentions": 12443,
-    "num_events": 2926,
+    "num_sources": 4886,
+    "num_mentions": 19106,
+    "num_events": 4585,
     "cameo_roots": {
-     "19": 887,
-     "04": 396,
-     "01": 339,
-     "02": 215,
-     "13": 166
+     "19": 1340,
+     "04": 591,
+     "01": 508,
+     "11": 276,
+     "18": 272
     },
     "top_places": [
      "Washington, District of Columbia, United States",
-     "New York, United States",
-     "Florida, United States",
      "United States",
-     "California, United States"
+     "Florida, United States",
+     "New York, United States",
+     "White House, District of Columbia, United States"
     ],
     "keywords": [
      "cuba",
      "trump",
+     "attack",
      "shooting",
      "military",
-     "attack",
+     "strikes",
+     "strike",
      "killed",
-     "warn",
-     "against",
-     "iran",
      "california",
-     "injured",
-     "warning",
-     "lawmakers",
+     "iran",
+     "against",
      "warns",
      "police",
-     "action",
-     "crash",
-     "family",
+     "injured",
+     "condemns",
+     "havana",
      "county",
-     "christmas"
+     "democrats",
+     "attacks",
+     "trumps"
     ],
     "sample_urls": [
+     "https://www.dudleynews.co.uk/news/national/26849735.john-swinney-condemns-us-attack-cuba/",
      "https://www.postnewsgroup.com/a-new-history-of-civil-war-cotton-smuggling-finds-parallels-to-today/",
-     "http://www.iranherald.com/news/279520431/eisenkot-warns-iran-as-trump-plays-down-prospect-of-renewed-conflict",
+     "https://www.patheos.com/blogs/closetohome/2026/12/in-memoriam-christian-leadership-we-lost-in-2026/",
      "https://www.ocregister.com/2026/12/27/memorial-honors-fitness-trainer-killed-in-laguna-woods-gym/",
-     "https://www.wkyufm.org/news/2026-12-28/how-botched-executions-and-a-firing-squad-defined-the-death-penalty-in-2026",
-     "https://timesofsandiego.com/crime/2026/12/27/san-diego-police-failed-to-respond-to-mosque-attack-new-legal-claim-alleges/"
+     "https://www.wkyufm.org/news/2026-12-28/how-botched-executions-and-a-firing-squad-defined-the-death-penalty-in-2026"
+    ]
+   },
+   {
+    "fips": "CU",
+    "country": "Cuba",
+    "num_sources": 2689,
+    "num_mentions": 10018,
+    "num_events": 2429,
+    "cameo_roots": {
+     "19": 533,
+     "01": 344,
+     "11": 310,
+     "04": 279,
+     "13": 170
+    },
+    "top_places": [
+     "Havana, Ciudad de La Habana, Cuba",
+     "Cuba",
+     "Bay Of Pigs, Matanzas, Cuba",
+     "Versailles, Camagü, Cuba",
+     "Guimar, Camagü, Cuba"
+    ],
+    "keywords": [
+     "cuba",
+     "trump",
+     "attack",
+     "military",
+     "strike",
+     "strikes",
+     "against",
+     "havana",
+     "warns",
+     "attacks",
+     "warn",
+     "democrats",
+     "precision",
+     "condemns",
+     "cuban",
+     "trumps",
+     "lawmakers",
+     "republicans",
+     "action",
+     "calls"
+    ],
+    "sample_urls": [
+     "https://www.theadvocate.com.au/story/9414355/democrats-republicans-warn-against-us-attack-on-cuba/",
+     "https://openthemagazine.com/world/trump-says-us-has-a-chance-to-free-cuba-can-china-and-15-caribbean-nations-stop-a-war",
+     "https://www.wesh.com/article/mel-martinez-us-military-attacks-cuba/74802767",
+     "https://www.winnipegfreepress.com/world/2026/12/28/experts-see-us-attack-on-cuba-as-a-violation-of-international-law",
+     "https://www.dudleynews.co.uk/news/national/26849735.john-swinney-condemns-us-attack-cuba/"
     ]
    },
    {
     "fips": "IS",
     "country": "Israel",
-    "num_sources": 1085,
-    "num_mentions": 4135,
-    "num_events": 1067,
+    "num_sources": 996,
+    "num_mentions": 3794,
+    "num_events": 951,
     "cameo_roots": {
-     "19": 427,
-     "14": 125,
-     "01": 80,
-     "18": 73,
-     "04": 73
+     "19": 398,
+     "14": 101,
+     "18": 70,
+     "04": 63,
+     "01": 61
     },
     "top_places": [
      "Gaza, Israel (general), Israel",
@@ -89,602 +139,600 @@
     ],
     "keywords": [
      "israel",
-     "hezbollah",
      "israeli",
+     "hezbollah",
+     "gaza",
      "killed",
      "lebanon",
-     "gaza",
-     "military",
-     "commander",
+     "strike",
      "eisenkot",
-     "strikes",
-     "protests",
-     "chief",
-     "anti",
      "government",
-     "warns",
-     "strike",
-     "violent",
-     "hamas",
-     "beirut",
-     "including"
-    ],
-    "sample_urls": [
-     "https://www.hngn.com/articles/274250/20261227/hezbollah-confirms-military-chief-killed-israel-strikes-bekaa.htm",
-     "https://aa.com.tr/en/middle-east/israeli-army-arrests-37-palestinians-including-2-journalists-in-west-bank-raids/4172998",
-     "https://www.terrorism-info.org.il/en/jerusalem-and-al-aqsa-mosque-as-perceived-by-hamas-leading-up-to-the-october-7-2023-attack-including-information-from-captured-documents/",
-     "https://www.nwaonline.com/news/2026/dec/27/christian-minority-in-gaza-shrinking/",
-     "https://www.eurasiareview.com/28122026-international-stabilization-force-in-gaza-moroccos-contribution-between-securitization-and-humanitarianism-analysis/"
-    ]
-   },
-   {
-    "fips": "CU",
-    "country": "Cuba",
-    "num_sources": 1011,
-    "num_mentions": 4006,
-    "num_events": 906,
-    "cameo_roots": {
-     "19": 168,
-     "01": 153,
-     "04": 118,
-     "13": 115,
-     "11": 93
-    },
-    "top_places": [
-     "Havana, Ciudad de La Habana, Cuba",
-     "Cuba",
-     "Bay Of Pigs, Matanzas, Cuba",
-     "Villa Clara, Cienfuegos, Cuba",
-     "Santiago De Cuba, Santiago de Cuba, Cuba"
-    ],
-    "keywords": [
-     "cuba",
-     "trump",
-     "attack",
-     "against",
-     "warn",
+     "strikes",
+     "iran",
      "military",
-     "lawmakers",
-     "strike",
-     "action",
-     "democrats",
-     "warship",
-     "republicans",
-     "strikes",
-     "havana",
-     "warns",
-     "caribbean",
-     "warning",
-     "spotted",
-     "tensions",
-     "announces"
-    ],
-    "sample_urls": [
-     "https://www.theadvocate.com.au/story/9414355/democrats-republicans-warn-against-us-attack-on-cuba/",
-     "https://openthemagazine.com/world/trump-says-us-has-a-chance-to-free-cuba-can-china-and-15-caribbean-nations-stop-a-war",
-     "https://www.livemint.com/news/us-news/our-strike-on-cuba-was-completely-successful-trump-announces-us-attack-on-havana-military-facilities-11798444035624.html",
-     "https://www.inquirer.com/politics/cuba-us-trump-threat-atack-congress-warning-democrats-20261227.html",
-     "https://www.moneycontrol.com/world/why-did-us-attack-cuba-article-14112446.html"
-    ]
-   },
-   {
-    "fips": "RS",
-    "country": "Russia",
-    "num_sources": 833,
-    "num_mentions": 2802,
-    "num_events": 729,
-    "cameo_roots": {
-     "19": 318,
-     "11": 81,
-     "04": 58,
-     "01": 33,
-     "03": 32
-    },
-    "top_places": [
-     "Bryansk, Bryanskaya Oblast', Russia",
-     "Moscow, Moskva, Russia",
-     "Russia",
-     "Kremlin, Moskva, Russia",
-     "Kinzhal, Magadanskaya Oblast', Russia"
-    ],
-    "keywords": [
-     "ukraine",
-     "russian",
-     "russia",
-     "attacks",
-     "kill",
-     "drone",
-     "crashes",
-     "report",
-     "european",
-     "ceasefire",
-     "nations",
-     "missiles",
-     "strikes",
-     "first",
      "trump",
-     "zelensky",
-     "christmas",
-     "attack",
-     "warns",
-     "ballistic"
+     "commander",
+     "cuba",
+     "anti",
+     "protests",
+     "beirut",
+     "chief",
+     "violent"
     ],
     "sample_urls": [
-     "https://www.royston-crow.co.uk/news/national/26848682.russian-attacks-kill-12-ukraine-european-nations-report-drone-crashes/",
-     "https://www.thurrockgazette.co.uk/news/national/26848682.russian-attacks-kill-10-ukraine-european-nations-report-drone-crashes/",
-     "https://www.aol.co.uk/articles/ukraine-war-briefing-zelenskyy-hails-021243000.html",
-     "https://www.independent.co.uk/news/world/europe/ukraine-russia-war-live-trump-putin-zelensky-ceasefire-missiles-b3108793.html",
-     "https://www.zerohedge.com/geopolitical/zelensky-warns-massive-attack-new-years-ukraine-fires-its-own-ballistic-missiles"
+     "https://aa.com.tr/en/middle-east/israeli-army-arrests-37-palestinians-including-2-journalists-in-west-bank-raids/4172998",
+     "https://www.tspr.org/npr-news/2026-12-28/u-s-launched-strike-on-cuba-and-megaspeed-charged-for-alleged-illegal-chip-transfers",
+     "https://www.eurasiareview.com/28122026-international-stabilization-force-in-gaza-moroccos-contribution-between-securitization-and-humanitarianism-analysis/",
+     "https://www.clevelandjewishnews.com/jns/abraham-accords-proved-their-value-during-war-with-iran-danon-tells-jns/article_ffe4914e-5c55-56c7-8f9f-99e4bda41910.html",
+     "https://www.aljazeera.com/news/2026/12/28/israeli-attacks-on-gaza-kill-one-person-as-hospital-generators-fail"
     ]
    },
    {
     "fips": "IN",
     "country": "India",
-    "num_sources": 770,
-    "num_mentions": 3314,
-    "num_events": 750,
+    "num_sources": 922,
+    "num_mentions": 4034,
+    "num_events": 895,
     "cameo_roots": {
-     "19": 247,
-     "04": 136,
-     "14": 64,
-     "01": 55,
-     "18": 51
+     "19": 340,
+     "04": 102,
+     "14": 95,
+     "01": 64,
+     "18": 49
     },
     "top_places": [
      "New Delhi, Delhi, India",
+     "India",
      "Delhi, Delhi, India",
      "Kolkata, West Bengal, India",
-     "India",
-     "Dwarka, Gujarat, India"
+     "Mumbai, Maharashtra, India"
     ],
     "keywords": [
      "bangladesh",
      "hasina",
-     "return",
-     "delhi",
      "india",
-     "killed",
-     "activist",
+     "return",
      "police",
-     "sheikh",
+     "delhi",
+     "killed",
      "border",
-     "dead",
-     "dwarka",
-     "shot",
      "injured",
-     "three",
+     "sheikh",
+     "against",
+     "pradesh",
+     "bharat",
      "court",
-     "arrest",
-     "report",
-     "karnataka",
-     "against"
+     "murder",
+     "case",
+     "mumbai",
+     "government",
+     "crime",
+     "uttar"
     ],
     "sample_urls": [
-     "https://www.tamilguardian.com/content/s-c-chandrahasan-founder-eelam-refugee-organisation-oferr-dies-aged-84",
-     "https://www.justiceinfo.net/en/170716-bangladesh-cop-killed-as-hasina-faces-arrest-on-return.html",
+     "https://organiser.org/2026/12/28/435011/bharat/uttar-pradesh-from-mafia-raj-to-rule-of-law-how-cm-yogi-government-crushed-the-crime-empire/",
+     "https://www.newsx.com/regionals/kumbh-girl-monalisas-husband-mohd-farman-jumps-from-window-to-escape-mp-police-in-kerala-breaks-both-heels-why-was-transit-warrant-denied-301395/",
      "https://www.tribuneindia.com/news/delhi/delhi-rti-activist-murder-3-arrested-in-dwarka-one-injured-in-exchange-of-fire-with-police/",
-     "https://www.rediff.com/news/report/rti-activist-shot-dead-in-delhis-dwarka/20261227.htm",
-     "https://www.thehindu.com/news/cities/Delhi/rti-activist-shot-dead-by-three-motorcycle-borne-men-in-delhis-dwarka/article71861789.ece"
+     "http://www.calcuttanews.net/news/279529386/karnataka-cm-writes-to-pm-modi-seeking-time-for-all-party-delegation-urges-release-of-rs-22400-crore-drought-relief",
+     "https://www.legallyindia.com/the-bar-and-bench/opinion-big-data-analysis-must-aid-eminent-persons-in-judicial-appointments-under-njac-longread-20150515-5982/"
     ]
    },
    {
-    "fips": "UP",
-    "country": "Ukraine",
-    "num_sources": 705,
-    "num_mentions": 2322,
-    "num_events": 614,
+    "fips": "RS",
+    "country": "Russia",
+    "num_sources": 912,
+    "num_mentions": 3010,
+    "num_events": 878,
     "cameo_roots": {
-     "19": 275,
-     "11": 67,
-     "04": 60,
-     "01": 35,
-     "02": 26
+     "19": 323,
+     "11": 106,
+     "04": 84,
+     "01": 63,
+     "03": 41
     },
     "top_places": [
-     "Kyiv, Kyyiv, Misto, Ukraine",
-     "Ukraine",
-     "Odesa, Odes'ka Oblast, Ukraine",
-     "Kiev, Ukraine (general), Ukraine",
-     "Ivano-Frankivsk, Ivano-Frankivs'ka Oblast', Ukraine"
+     "Moscow, Moskva, Russia",
+     "Russia",
+     "Kremlin, Moskva, Russia",
+     "Bryansk, Bryanskaya Oblast', Russia",
+     "Kaliningrad, Kaliningradskaya Oblast', Russia"
     ],
     "keywords": [
      "ukraine",
-     "russian",
      "russia",
-     "kill",
-     "attacks",
+     "cuba",
+     "russian",
+     "attack",
      "ceasefire",
-     "drone",
-     "report",
-     "european",
-     "crashes",
-     "nations",
-     "missiles",
-     "christmas",
-     "zelensky",
-     "kyiv",
+     "trump",
      "strikes",
-     "warns",
+     "putin",
+     "missile",
+     "zelensky",
+     "ballistic",
+     "missiles",
      "truce",
-     "first",
-     "ballistic"
+     "attacks",
+     "kill",
+     "christmas",
+     "warns",
+     "strike",
+     "finland"
     ],
     "sample_urls": [
-     "https://www.royston-crow.co.uk/news/national/26848682.russian-attacks-kill-12-ukraine-european-nations-report-drone-crashes/",
+     "https://www.independent.co.uk/news/world/europe/ukraine-russia-war-live-trump-putin-zelensky-ballistic-missile-truce-b3108967.html",
+     "https://www.thedailybeast.com/even-trumps-friend-vladimir-putin-is-trashing-his-cuba-bombing",
+     "https://www.aol.co.uk/articles/ukraine-war-briefing-zelenskyy-hails-021243000.html",
      "https://www.zerohedge.com/geopolitical/zelensky-warns-massive-attack-new-years-ukraine-fires-its-own-ballistic-missiles",
-     "http://www.mexicostar.com/news/279526571/kyiv-hit-by-russian-missiles-as-ceasefire-ends",
-     "https://www.newsweek.com/inside-the-first-24-hours-after-the-russia-ukraine-ceasefire-ended-12878281",
-     "https://www.thurrockgazette.co.uk/news/national/26848682.russian-attacks-kill-10-ukraine-european-nations-report-drone-crashes/"
+     "https://redstate.com/wardclark/2026/12/27/american-recruit-in-putins-army-claims-his-first-battle-left-53-of-60-men-dead-n2210950"
     ]
    },
    {
-    "fips": "BG",
-    "country": "Bangladesh",
-    "num_sources": 587,
-    "num_mentions": 2499,
-    "num_events": 553,
+    "fips": "IR",
+    "country": "Iran",
+    "num_sources": 796,
+    "num_mentions": 2449,
+    "num_events": 714,
     "cameo_roots": {
-     "19": 298,
-     "18": 69,
-     "14": 63,
-     "04": 43,
-     "01": 17
+     "19": 186,
+     "04": 104,
+     "11": 97,
+     "01": 89,
+     "13": 47
     },
     "top_places": [
-     "Dhaka, Dhaka, Bangladesh",
-     "Benapole, Khulna, Bangladesh",
-     "Narail, Bangladesh (general), Bangladesh",
-     "Gopalganj, Bangladesh (general), Bangladesh",
-     "Jessore, Khulna, Bangladesh"
+     "Iran",
+     "Tehran, Tehran, Iran",
+     "Hezbollah, Kerman, Iran",
+     "Yazd, Yazd, Iran",
+     "Ghezelhesar, Ostan-e Alborz, Iran"
     ],
     "keywords": [
-     "bangladesh",
-     "hasina",
-     "return",
-     "sheikh",
-     "border",
-     "ousted",
-     "ahead",
-     "hasinas",
-     "awami",
-     "league",
-     "planned",
-     "security",
-     "arrest",
-     "india",
+     "cuba",
+     "iran",
+     "trump",
+     "attack",
+     "military",
+     "strike",
+     "condemns",
+     "donald",
+     "john",
      "warns",
      "killed",
-     "minister",
-     "prime",
-     "benapole",
-     "kolkata"
+     "strikes",
+     "talks",
+     "swinney",
+     "attacks",
+     "havana",
+     "president",
+     "vance",
+     "mideast",
+     "report"
     ],
     "sample_urls": [
-     "https://organiser.org/2026/12/27/434884/international/sheikh-hasina-return-bangladesh-ict-prosecutor-rushes-to-benapole-warns-arrest-amid-rising-protests-bnp-crackdown/",
-     "https://www.watfordobserver.co.uk/news/national/26849090.bangladeshs-ousted-prime-minister-turned-away-border/",
-     "http://www.calcuttanews.net/news/279528736/sheikh-hasina-in-kolkata-heading-towards-petrapole-awami-league-announces",
-     "https://newsindiatimes.com/bangladesh-human-rights-watch-us-secy-gen-raises-alarm-over-minority-attacks-alleges-bid-to-eliminate-hindus/",
-     "https://www.indiablooms.com/live-news/sheikh-hasinas-homecoming-live-ex-bangladesh-pm-in-kolkata-awami-league-leaders-reach-border/details"
+     "https://www.dudleynews.co.uk/news/national/26849735.john-swinney-condemns-us-attack-cuba/",
+     "http://www.idahostatejournal.com/news/national/12-killed-in-airstrike-at-yemeni-market-and-other-mideast-news/article_3b670273-e330-5c1a-9541-03b07725c3c8.html",
+     "https://middle-east-online.com/en/israel-keeps-iran-its-sights-while-us-assesses-cost-war",
+     "https://www.presstv.co.uk/Detail/2026/12/28/784269/tehran-any-attack-on-iran-or-its-allies-will-exact-heavier-price-from-enemies",
+     "https://www.watoday.com.au/world/north-america/iran-war-exposed-us-weaknesses-an-adversary-like-china-could-exploit-secret-military-report-finds-20261228-p61oxz.html"
     ]
    },
    {
     "fips": "UK",
     "country": "United Kingdom",
-    "num_sources": 462,
-    "num_mentions": 2111,
-    "num_events": 447,
+    "num_sources": 669,
+    "num_mentions": 2583,
+    "num_events": 580,
     "cameo_roots": {
-     "19": 137,
-     "04": 53,
-     "01": 46,
-     "18": 40,
-     "02": 30
+     "19": 171,
+     "01": 91,
+     "04": 56,
+     "18": 41,
+     "11": 36
     },
     "top_places": [
      "United Kingdom",
      "London, London, City of, United Kingdom",
      "Northern Ireland, Craigavon, United Kingdom",
      "Glasgow, Glasgow City, United Kingdom",
-     "Belfast, Belfast, United Kingdom"
+     "Burnham, Somerset, United Kingdom"
     ],
     "keywords": [
-     "warning",
-     "vodafone",
-     "northern",
-     "british",
-     "police",
-     "numbers",
-     "budget",
-     "people",
-     "ireland",
-     "customers",
-     "attack",
-     "cyberattack",
-     "irish",
-     "wined",
-     "dined",
-     "christmas",
-     "london",
-     "beware",
-     "blue",
-     "line"
-    ],
-    "sample_urls": [
-     "https://www.heraldscotland.com/politics/viewpoint/26848947.new-warning-right-protest-wake-people/",
-     "https://www.aol.co.uk/articles/uk-told-ufos-real-bombshell-173000000.html",
-     "https://www.irishnews.com/news/northern-ireland/uvf-wined-and-dined-by-irish-and-british-governments-despite-involvement-in-murders-riots-and-sectarian-attacks-lvf-complained-MDXDMLZCVRFSJAWSE6Z6AYL27E/",
-     "https://www.dailymail.com/news/royals/article-16397199/Savannah-Phillips-sister-Isla-raid-Zara-Tindall-wardrobe-Sandringham.html",
-     "https://www.glasgowtimes.co.uk/news/26848723.glasgow-police-officer-numbers-risk-amid-budget-warning/"
-    ]
-   },
-   {
-    "fips": "IR",
-    "country": "Iran",
-    "num_sources": 435,
-    "num_mentions": 1498,
-    "num_events": 421,
-    "cameo_roots": {
-     "19": 117,
-     "11": 54,
-     "04": 54,
-     "01": 53,
-     "13": 24
-    },
-    "top_places": [
-     "Tehran, Tehran, Iran",
-     "Iran",
-     "Hezbollah, Kerman, Iran",
-     "Kurdistan, Khuzestan, Iran",
-     "Bushehr, Bushehr, Iran"
-    ],
-    "keywords": [
-     "iran",
-     "trump",
      "cuba",
-     "military",
-     "hezbollah",
-     "talks",
-     "israel",
-     "report",
-     "direct",
-     "warns",
-     "attacks",
+     "attack",
+     "warning",
+     "trump",
+     "ireland",
      "strike",
-     "secret",
-     "killed",
-     "donald",
-     "vance",
-     "bessent",
-     "iraq",
-     "commander",
-     "dangerous"
-    ],
-    "sample_urls": [
-     "https://www.watoday.com.au/world/north-america/iran-war-exposed-us-weaknesses-an-adversary-like-china-could-exploit-secret-military-report-finds-20261228-p61oxz.html",
-     "https://www.cbsnews.com/news/iran-war-us-jd-vance-scott-bessent-talks-proposal-within-days/",
-     "https://news.antiwar.com/2026/12/27/vance-and-bessent-sent-letter-to-iran-urging-direct-talks-to-avoid-escalation/",
-     "https://aa.com.tr/en/americas/trump-warns-iran-treading-on-very-dangerous-territory-overplaying-their-hand/4172787",
-     "http://www.kenyastar.com/news/279528505/yearender-iran-through-2026-weathering-war-and-sanctions"
-    ]
-   },
-   {
-    "fips": "PK",
-    "country": "Pakistan",
-    "num_sources": 378,
-    "num_mentions": 1605,
-    "num_events": 373,
-    "cameo_roots": {
-     "19": 176,
-     "18": 34,
-     "01": 31,
-     "04": 25,
-     "11": 24
-    },
-    "top_places": [
-     "Islamabad, Islamabad, Pakistan",
-     "Pakistan",
-     "Reko Diq, Balochistan, Pakistan",
-     "Abdul Khan, Balochistan, Pakistan",
-     "Balochistan, Balochistan, Pakistan"
-    ],
-    "keywords": [
-     "pakistan",
-     "killed",
-     "three",
+     "northern",
+     "condemns",
+     "john",
+     "vodafone",
+     "people",
+     "month",
+     "swinney",
+     "experts",
+     "signs",
+     "everywhere",
+     "nature",
+     "irish",
      "attacks",
-     "injured",
-     "life",
-     "snowfall",
-     "police",
-     "terrorism",
-     "jazeera",
-     "attack",
-     "report",
-     "related",
-     "incidents",
-     "ravages",
-     "landslides",
-     "bridge",
-     "collapse",
-     "disrupt",
-     "terrorists"
+     "strikes"
     ],
     "sample_urls": [
-     "https://www.pakistantoday.com.pk/2026/12/28/snowfall-ravages-three-killed-six-injured-as-landslides-bridge-collapse-disrupt-life-in-ajk",
-     "https://www.rediff.com/news/report/three-police-officers-injured-in-separate-attacks-in-northwest-pakistan/20261227.htm",
-     "https://www.nottinghampost.com/news/nottingham-news/dangerous-rapists-sex-attackers-who-11207920",
-     "https://www.dailyexcelsior.com/at-least-549-people-killed-in-1740-terrorism-related-incidents-in-paks-kpk-in-2026/",
-     "https://tribune.com.pk/story/2647809/three-terrorists-killed-in-ibo-in-k-ps-hangu-security-sources"
+     "https://www.dudleynews.co.uk/news/national/26849735.john-swinney-condemns-us-attack-cuba/",
+     "https://www.birminghammail.co.uk/news/midlands-news/month-month-mega-list-birminghams-35055314",
+     "https://www.heraldscotland.com/politics/viewpoint/26848947.new-warning-right-protest-wake-people/",
+     "https://www.burytimes.co.uk/news/national/26849963.know-us-military-strikes-cuba/",
+     "https://www.dissexpress.co.uk/national/cuban-president-condemns-cowardly-us-strike-ordered-by-trump-175957/"
     ]
    },
    {
-    "fips": "NI",
-    "country": "Nigeria",
-    "num_sources": 352,
-    "num_mentions": 1473,
-    "num_events": 352,
+    "fips": "UP",
+    "country": "Ukraine",
+    "num_sources": 653,
+    "num_mentions": 2246,
+    "num_events": 629,
     "cameo_roots": {
-     "19": 95,
-     "01": 41,
-     "18": 35,
-     "02": 27,
-     "04": 26
+     "19": 244,
+     "04": 77,
+     "01": 58,
+     "11": 44,
+     "02": 29
     },
     "top_places": [
-     "Lagos, Lagos, Nigeria",
-     "Abuja, Abuja Federal Capital Territory, Nigeria",
-     "Nigeria",
-     "Lake Chad, Nigeria (general), Nigeria",
-     "Rivers State, Rivers, Nigeria"
+     "Kyiv, Kyyiv, Misto, Ukraine",
+     "Ukraine",
+     "Odesa, Odes'ka Oblast, Ukraine",
+     "Kiev, Ukraine (general), Ukraine",
+     "Karachev, Kharkivs'ka Oblast', Ukraine"
     ],
     "keywords": [
-     "against",
-     "stampede",
-     "seeks",
-     "atiku",
-     "violence",
-     "tinubu",
-     "security",
-     "warns",
-     "attack",
-     "political",
-     "attacks",
-     "nigeria",
-     "police",
-     "aide",
-     "chad",
-     "killed",
-     "gunmen",
-     "election",
-     "buratai",
-     "binding"
-    ],
-    "sample_urls": [
-     "https://thesun.ng/2027-noa-storms-774-lgas-mobilises-nigerians-against-election-apathy/",
-     "https://blueprint.ng/jim-okolo-bags-diplomacy-champion-award-for-empowering-nigerian-students/",
-     "https://thesun.ng/buratai-seeks-binding-regional-security-pact-after-deadly-lake-chad-attacks/",
-     "https://punchng.com/soldiers-arrest-more-suspects-linked-to-plateau-attack/",
-     "https://www.riotimesonline.com/gunmen-attack-ipom-benue-nigeria/"
-    ]
-   },
-   {
-    "fips": "FI",
-    "country": "Finland",
-    "num_sources": 346,
-    "num_mentions": 1098,
-    "num_events": 142,
-    "cameo_roots": {
-     "19": 74,
-     "04": 27,
-     "11": 17,
-     "02": 11,
-     "01": 5
-    },
-    "top_places": [
-     "Finland",
-     "Pyhajarvi, Landskapet Sodra Savolax, Finland",
-     "Antti, Southwest Finland, Finland",
-     "Helsinki, Eteläuomen Läi, Finland",
-     "Porvoo, Uusimaa Region, Finland"
-    ],
-    "keywords": [
-     "russian",
      "ukraine",
-     "drone",
-     "report",
-     "attacks",
-     "kill",
-     "european",
-     "crashes",
-     "nations",
-     "entered",
-     "poland",
-     "warns",
-     "missiles",
-     "officials",
-     "massive",
-     "strikes",
-     "finland",
+     "russia",
+     "ceasefire",
+     "russian",
+     "putin",
      "truce",
-     "carrying",
-     "warhead"
+     "zelensky",
+     "ballistic",
+     "christmas",
+     "missile",
+     "attack",
+     "missiles",
+     "kill",
+     "attacks",
+     "kyiv",
+     "trump",
+     "finland",
+     "strikes",
+     "massive",
+     "warns"
     ],
     "sample_urls": [
-     "https://www.royston-crow.co.uk/news/national/26848682.russian-attacks-kill-12-ukraine-european-nations-report-drone-crashes/",
-     "https://www.thurrockgazette.co.uk/news/national/26848682.russian-attacks-kill-10-ukraine-european-nations-report-drone-crashes/",
-     "https://www.newsweek.com/russian-drone-entered-poland-carrying-warhead-officials-12877282",
-     "https://www.keighleynews.co.uk/news/national/26848682.russian-attacks-kill-12-ukraine-european-nations-report-drone-crashes/",
-     "https://jowhar.com/will-rising-cyberattacks-drive-consumers-to-rely-more-on-cash/"
+     "https://www.independent.co.uk/news/world/europe/ukraine-russia-war-live-trump-putin-zelensky-ballistic-missile-truce-b3108967.html",
+     "https://www.zerohedge.com/geopolitical/zelensky-warns-massive-attack-new-years-ukraine-fires-its-own-ballistic-missiles",
+     "https://www.cosmopolitan.com/relationships/a74772429/ukraine-war-onlyfans-donations/",
+     "https://www.ketv.com/article/putin-russian-missile-finland-unintentional-incident/74804786",
+     "https://www.newsweek.com/inside-the-first-24-hours-after-the-russia-ukraine-ceasefire-ended-12878281"
+    ]
+   },
+   {
+    "fips": "BG",
+    "country": "Bangladesh",
+    "num_sources": 619,
+    "num_mentions": 2559,
+    "num_events": 579,
+    "cameo_roots": {
+     "19": 332,
+     "18": 67,
+     "14": 60,
+     "04": 48,
+     "05": 16
+    },
+    "top_places": [
+     "Dhaka, Dhaka, Bangladesh",
+     "Benapole, Khulna, Bangladesh",
+     "Narail, Bangladesh (general), Bangladesh",
+     "Gopalganj, Bangladesh (general), Bangladesh",
+     "Padma, Barisal, Bangladesh"
+    ],
+    "keywords": [
+     "bangladesh",
+     "hasina",
+     "return",
+     "sheikh",
+     "border",
+     "awami",
+     "league",
+     "ousted",
+     "hasinas",
+     "india",
+     "killed",
+     "ahead",
+     "leader",
+     "police",
+     "minister",
+     "kolkata",
+     "prime",
+     "homecoming",
+     "turned",
+     "injured"
+    ],
+    "sample_urls": [
+     "https://www.watfordobserver.co.uk/news/national/26849090.bangladeshs-ousted-prime-minister-turned-away-border/",
+     "https://www.thedailystar.net/news/bangladesh/armed-forces/news/bangladesh-eyes-turkish-attack-helicopters-air-force-prepares-sign-defence-deal-4372056",
+     "https://www.thedailystar.net/news/crime-justice/news/tati-dal-leader-killed-after-awami-league-activists-open-fire-teknaf-police-4371951",
+     "http://www.calcuttanews.net/news/279528736/sheikh-hasina-in-kolkata-heading-towards-petrapole-awami-league-announces",
+     "https://newsindiatimes.com/bangladesh-human-rights-watch-us-secy-gen-raises-alarm-over-minority-attacks-alleges-bid-to-eliminate-hindus/"
     ]
    },
    {
     "fips": "CH",
     "country": "China",
-    "num_sources": 302,
-    "num_mentions": 1341,
-    "num_events": 287,
+    "num_sources": 438,
+    "num_mentions": 1811,
+    "num_events": 397,
     "cameo_roots": {
-     "19": 71,
-     "01": 40,
-     "13": 33,
-     "11": 27,
-     "04": 17
+     "11": 82,
+     "19": 69,
+     "13": 47,
+     "01": 37,
+     "02": 33
     },
     "top_places": [
      "Beijing, Beijing, China",
      "China",
      "Shanghai, Shanghai, China",
-     "Xiaomi, Fujian, China",
-     "Xinjiang, Jiangxi, China"
+     "Xinjiang, Jiangxi, China",
+     "Wuhan, Hubei, China"
     ],
     "keywords": [
+     "cuba",
      "china",
+     "attack",
      "trump",
      "chip",
-     "warns",
      "taiwan",
-     "bill",
-     "cuba",
+     "warns",
      "export",
-     "iran",
-     "report",
+     "bill",
+     "experts",
+     "violation",
      "warning",
+     "iran",
+     "leaders",
+     "military",
+     "condemnation",
      "curbs",
      "despite",
-     "attack",
-     "secret",
-     "risks",
-     "study",
-     "chinese",
-     "republicans",
-     "attacking"
+     "global",
+     "against"
     ],
     "sample_urls": [
+     "https://www.winnipegfreepress.com/world/2026/12/28/experts-see-us-attack-on-cuba-as-a-violation-of-international-law",
+     "https://yalibnan.com/2026/12/28/has-trumps-attack-on-cuba-opened-the-door-for-xi-to-invade-taiwan/",
      "https://www.theguardian.com/global-development/2026/dec/28/i-miss-my-family-after-fleeing-persecution-in-china-uyghur-muslims-see-little-hope-of-a-return-home",
      "https://nypost.com/2026/12/27/world-news/china-warns-us-against-attacking-cuba-despite-balking-at-backward-struggling-island/",
-     "https://wcyb.com/news/nation-world/report-secret-study-says-air-force-wasnt-ready-for-iran-war-risks-china-conflict",
-     "https://www.moneycontrol.com/world/trump-calls-taiwan-part-of-china-warns-us-ai-chip-curbs-could-spark-world-war-iii-article-14112213.html",
-     "https://redstate.com/ben-smith/2026/12/27/trump-has-a-rather-ominous-warning-for-republicans-over-china-chip-bill-n2210952"
+     "https://www.moneycontrol.com/world/trump-calls-taiwan-part-of-china-warns-us-ai-chip-curbs-could-spark-world-war-iii-article-14112213.html"
+    ]
+   },
+   {
+    "fips": "NI",
+    "country": "Nigeria",
+    "num_sources": 431,
+    "num_mentions": 1721,
+    "num_events": 431,
+    "cameo_roots": {
+     "19": 94,
+     "01": 54,
+     "02": 42,
+     "18": 41,
+     "04": 37
+    },
+    "top_places": [
+     "Abuja, Abuja Federal Capital Territory, Nigeria",
+     "Nigeria",
+     "Lagos, Lagos, Nigeria",
+     "Lake Chad, Nigeria (general), Nigeria",
+     "Gusau, Zamfara, Nigeria"
+    ],
+    "keywords": [
+     "against",
+     "aide",
+     "attack",
+     "gunmen",
+     "warns",
+     "security",
+     "benue",
+     "bandits",
+     "kwara",
+     "seeks",
+     "nigeria",
+     "atiku",
+     "tinubu",
+     "letter",
+     "obis",
+     "releases",
+     "fidelity",
+     "political",
+     "chad",
+     "monarch"
+    ],
+    "sample_urls": [
+     "https://punchng.com/kwara-monarch-seeks-sustained-security-operations-on-bandits/",
+     "https://thesun.ng/2027-noa-storms-774-lgas-mobilises-nigerians-against-election-apathy/",
+     "https://punchng.com/evening-recap-obis-aide-releases-fidelity-letter-lagos-cp-denies-bias-in-pastor-bolaji-obinnas-bail-other-top-stories/",
+     "https://www.premiumtimesng.com/regional/north-central/935241-gunmen-kill-10-injure-six-in-fresh-benue-attack.html",
+     "https://dailytrust.com/zamfara-govt-warns-youths-against-carrying-weapons-to-political-rallies/"
+    ]
+   },
+   {
+    "fips": "SU",
+    "country": "Sudan",
+    "num_sources": 268,
+    "num_mentions": 1107,
+    "num_events": 268,
+    "cameo_roots": {
+     "19": 98,
+     "04": 37,
+     "02": 23,
+     "05": 22,
+     "01": 14
+    },
+    "top_places": [
+     "Gedaref, Al Qa?arif, Sudan",
+     "Sudan",
+     "Khartoum, Al Khartum, Sudan",
+     "Gallabat, Al Qa?arif, Sudan",
+     "Blue Nile, An Nil al Azraq, Sudan"
+    ],
+    "keywords": [
+     "sudan",
+     "ethiopia",
+     "border",
+     "ethiopian",
+     "ambassador",
+     "recalls",
+     "conflict",
+     "sudans",
+     "escalation",
+     "state",
+     "accuses",
+     "warn",
+     "aircraft",
+     "attacking",
+     "territory",
+     "aggressor",
+     "gedaref",
+     "eastern",
+     "five",
+     "ceasefire"
+    ],
+    "sample_urls": [
+     "https://www.aljazeera.com/news/2026/12/28/can-sudans-war-finally-end-in-2027",
+     "https://aa.com.tr/en/middle-east/sudan-says-5-000-fighters-attacked-its-eastern-border-with-ethiopian-backing/4172832",
+     "https://www.geo.tv/latest/696726-pakistan-five-countries-warn-ethiopia-border-could-become-new-flashpoint-in-sudan-war",
+     "https://www.dabangasudan.org/en/all-news/article/un-warns-escalation-of-sudan-conflict-in-el-gedaref-poses-direct-threat-to-civilians",
+     "https://www.cameroon-concord.com/headlines/sudan-ethiopia-aggressor-state-au-ceasefire-call-gallabat"
+    ]
+   },
+   {
+    "fips": "PK",
+    "country": "Pakistan",
+    "num_sources": 259,
+    "num_mentions": 1120,
+    "num_events": 255,
+    "cameo_roots": {
+     "19": 105,
+     "04": 34,
+     "01": 26,
+     "11": 16,
+     "18": 14
+    },
+    "top_places": [
+     "Pakistan",
+     "Islamabad, Islamabad, Pakistan",
+     "Lahore, Punjab, Pakistan",
+     "Karachi, Sindh, Pakistan",
+     "Balochistan, Balochistan, Pakistan"
+    ],
+    "keywords": [
+     "killed",
+     "pakistan",
+     "three",
+     "terrorists",
+     "security",
+     "attack",
+     "hangu",
+     "snowfall",
+     "life",
+     "ravages",
+     "injured",
+     "landslides",
+     "bridge",
+     "collapse",
+     "disrupt",
+     "operation",
+     "sources",
+     "calls",
+     "sudan",
+     "police"
+    ],
+    "sample_urls": [
+     "https://www.pakistantoday.com.pk/2026/12/28/snowfall-ravages-three-killed-six-injured-as-landslides-bridge-collapse-disrupt-life-in-ajk",
+     "https://tribune.com.pk/story/2647809/three-terrorists-killed-in-ibo-in-k-ps-hangu-security-sources",
+     "https://tribune.com.pk/story/2647804/mqm-p-criticises-president-zardaris-remarks-calls-them-threat-and-direct-attack-on-pakistan",
+     "https://dunyanews.tv/en/Crime/990490-four-members-of-kaggi-butt-gang-killed-in-balochistan-encounter-",
+     "https://www.geo.tv/latest/696783-pms-aide-sanaullah-cautions-against-extremes-as-new-provinces-debate-heats-up"
+    ]
+   },
+   {
+    "fips": "VE",
+    "country": "Venezuela",
+    "num_sources": 225,
+    "num_mentions": 729,
+    "num_events": 204,
+    "cameo_roots": {
+     "19": 66,
+     "18": 26,
+     "01": 18,
+     "11": 17,
+     "17": 16
+    },
+    "top_places": [
+     "Venezuela",
+     "Caracas, Distrito Federal, Venezuela",
+     "Valencia, Carabobo, Venezuela"
+    ],
+    "keywords": [
+     "cuba",
+     "trump",
+     "attack",
+     "military",
+     "attacks",
+     "against",
+     "strikes",
+     "donald",
+     "democrats",
+     "strike",
+     "warn",
+     "finished",
+     "warns",
+     "bombs",
+     "republicans",
+     "history",
+     "threat",
+     "havana",
+     "president",
+     "global"
+    ],
+    "sample_urls": [
+     "https://www.worcesternews.co.uk/news/national/26850173.donald-trump-says-were-not-finished-us-attack-cuba/",
+     "https://www.wbaa.org/npr-news/2026-12-28/trump-invokes-the-monroe-doctrine-to-justify-attacking-cuba-heres-its-history",
+     "https://punchng.com/cuba-attack-us-history-of-military-interventions-in-latin-america/",
+     "https://www.theadvocate.com.au/story/9414355/democrats-republicans-warn-against-us-attack-on-cuba/",
+     "https://www.dw.com/en/trump-threatens-cuba-with-crippling-attack-if-it-retaliates/live-80303551"
     ]
    },
    {
     "fips": "LE",
     "country": "Lebanon",
-    "num_sources": 297,
-    "num_mentions": 1141,
-    "num_events": 293,
+    "num_sources": 215,
+    "num_mentions": 886,
+    "num_events": 213,
     "cameo_roots": {
-     "19": 119,
-     "14": 33,
-     "18": 29,
-     "01": 25,
-     "11": 19
+     "19": 102,
+     "14": 27,
+     "18": 17,
+     "04": 15,
+     "03": 10
     },
     "top_places": [
      "Beirut, Beyrouth, Lebanon",
      "Lebanon",
-     "Bekaa, Béa, Lebanon",
      "Bekaa Valley, Béa, Lebanon",
+     "Bekaa, Béa, Lebanon",
      "Beqaa, Béa, Lebanon"
     ],
     "keywords": [
@@ -692,79 +740,29 @@
      "israel",
      "lebanon",
      "israeli",
-     "military",
-     "commander",
-     "killed",
-     "chief",
      "beirut",
+     "military",
      "strike",
      "strikes",
-     "kills",
-     "near",
+     "killed",
+     "chief",
      "lebanese",
+     "commander",
+     "kills",
      "warns",
      "protests",
+     "attack",
+     "commanded",
      "dangerous",
-     "eastern",
-     "killing",
-     "detail"
+     "three",
+     "major"
     ],
     "sample_urls": [
+     "https://www.thejournal.ie/hezbollah-top-commanded-killed-in-strike-7269529-Dec2026/",
      "https://www.ghanamma.com/2026/12/27/israel-kills-hezbollah-military-chief-in-major-attack-in-lebanon-18/",
-     "https://yalibnan.com/2026/12/27/funeral-of-hezbollah-commander-killed-in-israeli-strike-is-taking-place/",
-     "https://en.dailypakistan.com.pk/27-Dec-2026/hezbollahs-military-chief-bilal-abu-issa-killed-near-beirut-as-fragile-ceasefire-faces-new-test",
+     "https://yalibnan.com/2026/12/28/three-explosions-s-rock-hezbollahs-beirut-stronghold/",
      "https://aa.com.tr/en/middle-east/8-lebanese-security-personnel-injured-in-grenade-attack-during-hezbollah-protests-in-beirut/4172775",
      "https://yalibnan.com/2026/12/27/hezbollah-warns-commanders-slaying-will-have-dangerous-consequences/"
-    ]
-   },
-   {
-    "fips": "SU",
-    "country": "Sudan",
-    "num_sources": 241,
-    "num_mentions": 947,
-    "num_events": 241,
-    "cameo_roots": {
-     "19": 103,
-     "04": 31,
-     "05": 19,
-     "02": 18,
-     "11": 16
-    },
-    "top_places": [
-     "Gedaref, Al Qa?arif, Sudan",
-     "Sudan",
-     "Khartoum, Al Khartum, Sudan",
-     "Gallabat, Al Qa?arif, Sudan",
-     "Gedaref State, Al Qa?arif, Sudan"
-    ],
-    "keywords": [
-     "sudan",
-     "ethiopia",
-     "border",
-     "ethiopian",
-     "flee",
-     "ambassador",
-     "recalls",
-     "sudans",
-     "warn",
-     "eastern",
-     "gallabat",
-     "five",
-     "accuses",
-     "aircraft",
-     "attacking",
-     "territory",
-     "thousands",
-     "countries",
-     "pakistan",
-     "nearly"
-    ],
-    "sample_urls": [
-     "https://aa.com.tr/en/middle-east/sudan-says-5-000-fighters-attacked-its-eastern-border-with-ethiopian-backing/4172832",
-     "https://www.geo.tv/latest/696726-pakistan-five-countries-warn-ethiopia-border-could-become-new-flashpoint-in-sudan-war",
-     "https://www.middleeasteye.net/news/sudans-war-reaches-ethiopian-border-nearly-5000-flee-gallabat",
-     "https://wardheernews.com/sudan-recalls-ambassador-to-ethiopia-accuses-ethiopian-aircraft-of-attacking-its-territory/",
-     "https://www.aljazeera.com/news/2026/12/27/thousands-flee-sudans-gallabat-as-army-rsf-battle-near-ethiopia-border"
     ]
    }
   ]
@@ -831,10 +829,16 @@
   "note": "Wikipedia text is CC BY-SA 4.0. Use only to understand events; write prayer lines in our own words.",
   "in_the_news": [
    {
-    "text": "Following a stalemate in the Security Council, the General Assembly appoints Catherine Pollard of Guyana as caretaker secretary-general of the United Nations.",
+    "text": "The United States launches airstrikes against targets in Havana, Cuba.",
+    "links": [
+     "2026 Havana Harbor bombing",
+     "Havana"
+    ]
+   },
+   {
+    "text": "Catherine Pollard of Guyana is appointed as caretaker secretary-general of the United Nations following a stalemate in the Security Council.",
     "links": [
      "2026 United Nations Secretary-General selection",
-     "United Nations General Assembly",
      "Catherine Pollard",
      "Secretary-General of the United Nations"
     ]
@@ -854,13 +858,6 @@
      "Benjamin Netanyahu",
      "Gadi Eisenkot"
     ]
-   },
-   {
-    "text": "A coal mine explosion in West Bengal, India, leaves at least 50 people dead.",
-    "links": [
-     "2026 Kulti coal mine disaster",
-     "West Bengal"
-    ]
    }
   ],
   "current_events": [
@@ -871,20 +868,20 @@
      {
       "section": "Armed conflicts and attacks",
       "topic": "Middle Eastern crisis / Yemeni civil war",
-      "text": "2026 Yemen offensives Siege of Taiz At least 18 people are killed near Taiz, Yemen, by a ballistic missile. The Houthis accuse Saudi Arabia of the attack; Yemen's internationally-recognized government accuses the Houthis. (Reuters) (Al Jazeera) Houthi–Saudi conflict A Houthi missile hits a transformer at a power station in Jeddah, Saudi Arabia. (Middle East Eye)",
+      "text": "2026 Yemen offensives Houthi–Saudi conflict A Houthi missile hits a transformer at a power station in Jeddah, Saudi Arabia. (Middle East Eye) Siege of Taiz At least 18 people are killed near Taiz, Yemen, by a ballistic missile. The Houthis accuse Saudi Arabia of the attack, while Yemen's internationally-recognized government accuses the Houthis. (Reuters) (Al Jazeera)",
       "links": [
        "2026 Yemen offensives",
-       "Siege of Taiz",
-       "Taiz",
-       "Yemen",
-       "Ballistic missile",
-       "Houthis"
+       "Houthi–Saudi conflict",
+       "Houthi",
+       "Transformer",
+       "Power station",
+       "Jeddah"
       ]
      },
      {
       "section": "Armed conflicts and attacks",
       "topic": "Middle Eastern crisis / 2026 Lebanon war",
-      "text": "Three airstrikes are carried out against a building in Dahieh, Beirut, Lebanon. Israeli media sources deny responsibility. (Al Jazeera)",
+      "text": "Three airstrikes hit a building in Dahieh, Beirut, Lebanon. Israeli media sources deny responsibility. (Al Jazeera)",
       "links": [
        "Airstrike",
        "Dahieh",
@@ -896,10 +893,11 @@
      {
       "section": "Armed conflicts and attacks",
       "topic": "Middle Eastern crisis / 2026 Lebanon war",
-      "text": "Israel launches airstrikes on Hezbollah infrastructure in the Beqaa Valley, Lebanon, including a building in Nabi Chit. (The Guardian)",
+      "text": "Israel launches airstrikes on Hezbollah infrastructure in the Beqaa Valley, Lebanon, including a building in Al-Nabi Shayth. (The Guardian)",
       "links": [
+       "Hezbollah",
        "Beqaa Valley",
-       "Nabi Chit"
+       "Al-Nabi Shayth"
       ]
      },
      {
@@ -918,7 +916,7 @@
      {
       "section": "Armed conflicts and attacks",
       "topic": "2026 Bangladesh political violence",
-      "text": "A Detective Branch sub-inspector is killed and five others, including four police personnel, are critically injured when Awami League activists open fire and detonate bombs at a police patrol in Jessore. (The Daily Star)",
+      "text": "A Detective Branch sub-inspector is killed and five others, including four police personnel, are critically injured when Awami League (BAL) activists open fire and detonate bombs at a police patrol in Jessore, Bangladesh. (The Daily Star)",
       "links": [
        "Detective Branch",
        "Sub-inspector",
@@ -931,14 +929,12 @@
      {
       "section": "Armed conflicts and attacks",
       "topic": "2026 Bangladesh political violence",
-      "text": "A local Bangladesh Nationalist Party leader is killed and two others are injured when over 200 armed Awami League supporters attack a sit-in protest in Pangsha Upazila, Rajbari District, Bangladesh. (bdnews24)",
+      "text": "A local Bangladesh Nationalist Party leader is killed and two others are injured when over 200 armed BAL supporters attack a sit-in protest in Pangsha Upazila, Rajbari District, Bangladesh. (bdnews24)",
       "links": [
        "Bangladesh Nationalist Party",
-       "Awami League",
        "Sit-in",
        "Pangsha Upazila",
-       "Rajbari District",
-       "Bangladesh"
+       "Rajbari District"
       ]
      },
      {
@@ -957,7 +953,7 @@
      {
       "section": "Law and crime",
       "topic": "2026 California Sikh temple shooting",
-      "text": "A mass shooting occurs at a Gurdwara in San Joaquin County, California, United States. Six people are injured and hospitalized, and a suspect is arrested. (CBS News) (NDTV)",
+      "text": "Six people are injured and hospitalized in a mass shooting at a gurdwara in San Joaquin County, California, United States, with the suspect being arrested. (CBS News) (NDTV)",
       "links": [
        "Mass shootings in the United States",
        "Gurdwara",
@@ -971,7 +967,7 @@
       "topic": "Trial of Sheikh Hasina",
       "text": "Bangladeshi chief prosecutor Aminul Islam says authorities will arrest former prime minister Sheikh Hasina if she returns from exile in India. Hasina received a death sentence in absentia for crimes against humanity in 2025. (AFP)",
       "links": [
-       "Bangladesh",
+       "Judiciary of Bangladesh",
        "Prime Minister of Bangladesh",
        "Sheikh Hasina",
        "India",
@@ -982,7 +978,7 @@
      {
       "section": "Law and crime",
       "topic": "",
-      "text": "The Maldivian government reverses restrictions on Christmas and New Year celebrations at tourist resorts following US criticism. (AFP via Malay Mail)",
+      "text": "The Maldivian government reverses restrictions on Christmas and New Year celebrations at tourist resorts following U.S. criticism. (AFP via Malay Mail)",
       "links": [
        "Maldives",
        "Government of the Maldives",
@@ -994,7 +990,7 @@
      {
       "section": "International relations",
       "topic": "",
-      "text": "The 5th Lancang–Mekong Cooperation Leaders' Meeting is taking place in Guilin, China. (Voice of Vietnam)",
+      "text": "The 5th Lancang–Mekong Cooperation Leaders' Meeting takes place in Guilin, China. (Voice of Vietnam)",
       "links": [
        "Lancang–Mekong Cooperation",
        "Guilin",
@@ -1004,7 +1000,7 @@
      {
       "section": "Politics and elections",
       "topic": "2026 Serbian presidential election",
-      "text": "Serbians vote to elect a president. There are three candidates on the ballot, with the Student List candidate Radomir Saičić facing both Socialist leader Ivica Dačić and Strength of Serbia leader Bogoljub Karić. (AFP via France 24) (Reuters)",
+      "text": "Serbians vote to elect a president between three candidates, Student List candidate Radomir Saičić, Socialist leader Ivica Dačić and Strength of Serbia leader Bogoljub Karić. (AFP via France 24) (Reuters)",
       "links": [
        "Serbia",
        "President of Serbia",
@@ -1017,8 +1013,10 @@
      {
       "section": "Politics and elections",
       "topic": "2026 Serbian presidential election",
-      "text": "Saičić wins the election with at least 85% of the vote, followed by Dačić in second place with under 10% of the vote. (AP)",
-      "links": []
+      "text": "Student List candidate Radomir Saičić wins the election in a landslide victory with at least 85% of the vote, followed by Dačić in second place with under 10% of the vote. (AP)",
+      "links": [
+       "Landslide victory"
+      ]
      },
      {
       "section": "Politics and elections",
@@ -1054,21 +1052,30 @@
     "items": [
      {
       "section": "Armed conflicts and attacks",
-      "topic": "2026 United States attack on Cuba",
-      "text": "The United States launches a military strike on the Port of Havana, Cuba, with President Donald Trump claiming the operation destroyed Cuban offensive drone and missile programs. (CNN)",
+      "topic": "2026 Cuban crisis / 2026 United States attack on Cuba",
+      "text": "The United States launches a military strike on the Havana Harbor in Havana, Cuba, with U.S. president Donald Trump claiming the operation destroyed Cuban offensive drone and missile programs. One person is injured in the strikes. (CNN)",
       "links": [
        "United States",
-       "Port of Havana",
+       "United States Armed Forces",
+       "Havana Harbor",
+       "Havana",
        "Cuba",
-       "President of the United States",
-       "Donald Trump",
-       "Unmanned aerial vehicle"
+       "President of the United States"
+      ]
+     },
+     {
+      "section": "Armed conflicts and attacks",
+      "topic": "2026 Cuban crisis / 2026 United States attack on Cuba",
+      "text": "The U.S. Federal Aviation Administration issues restrictions on U.S. aircraft operating in Cuban airspace following the U.S. strikes. [https://www.cnbc.com/2026/12/28/cuba-flights-halted-after-us-attack.html (CNBC)",
+      "links": [
+       "Federal Aviation Administration",
+       "Airspace"
       ]
      },
      {
       "section": "Armed conflicts and attacks",
       "topic": "2026 Bangladesh political violence",
-      "text": "At least seven people are killed and at least 50 others are injured, mostly by gunfire, in clashes between Awami League supporters, Bangladesh Nationalist Party supporters, and law enforcement near the Kalna Bridge in Kashiani Upazila, Gopalganj District, and in Lohagara Upazila, Narail District, Bangladesh, as they attempt to travel to the Benapole Border Crossing. (The Business Standard) (Prothom Alo)",
+      "text": "At least seven people are killed and over 80 others are injured, mostly by gunfire, in clashes between Awami League supporters, Bangladesh Nationalist Party (BNP) supporters, and law enforcement near the Kalna Bridge in Kashiani Upazila, Gopalganj District, and in Lohagara Upazila, Narail District, Bangladesh, as they attempt to travel to the Benapole Border Crossing. (The Daily Star) (The Business Standard)",
       "links": [
        "Awami League",
        "Bangladesh Nationalist Party",
@@ -1081,48 +1088,43 @@
      {
       "section": "Armed conflicts and attacks",
       "topic": "2026 Bangladesh political violence",
-      "text": "At least 10 journalists, including reporters from Agence France-Presse and Channel One, are injured and several television network vehicles are vandalised when armed Bangladesh Nationalist Party and Bangladesh Jamaat-e-Islami supporters attack media personnel near the Benapole Border Crossing in Jessore, Bangladesh. (The Business Standard) (The Daily Star)",
+      "text": "At least ten journalists are injured and several television network vehicles are vandalised when armed BNP and Jamaat-e-Islami supporters attack media personnel near the Benapole Border Crossing in Jessore, Bangladesh. (The Business Standard) (The Daily Star)",
       "links": [
-       "Journalist",
-       "Agence France-Presse",
-       "Channel 1 (Bangladesh)",
-       "Bangladesh Nationalist Party",
+       "Mass media in Bangladesh",
        "Bangladesh Jamaat-e-Islami",
-       "Benapole Border Crossing"
+       "Benapole Border Crossing",
+       "Jashore District"
+      ]
+     },
+     {
+      "section": "Armed conflicts and attacks",
+      "topic": "Gaza war",
+      "text": "The Gazan health ministry reports that the total death toll of people killed in Israeli military operations in the Gaza Strip since the start of the war in 2023 has surpassed 75,000 people. This number does not include those killed from cold, malnutrition, disease, severe weather, or building collapses. (Gulf Times)",
+      "links": [
+       "Gaza Strip",
+       "Israel",
+       "Israel Defense Forces",
+       "Gaza humanitarian crisis",
+       "Gaza Strip famine"
+      ]
+     },
+     {
+      "section": "Business and economy",
+      "topic": "",
+      "text": "American Airlines and Delta Air Lines cancels flights to Cuba following the U.S. strikes. (CBS News)",
+      "links": [
+       "American Airlines",
+       "Delta Air Lines",
+       "Cuba"
       ]
      },
      {
       "section": "Disasters and accidents",
-      "topic": "2026 Leverkusen building collapse",
-      "text": "A residential building collapses in Leverkusen, Germany. Several people are missing. (RP Online)",
+      "topic": "",
+      "text": "A residential building collapses in Leverkusen, Germany, killing two people and wounding others. (RP Online)",
       "links": [
-       "Leverkusen"
-      ]
-     },
-     {
-      "section": "Law and crime",
-      "topic": "Trial of Sheikh Hasina, Bangladesh–India relations",
-      "text": "Ousted Prime Minister of Bangladesh Sheikh Hasina arrives at the Petrapole border crossing in West Bengal, India, addresses the media for the first time since her 2024 ouster, and is denied entry into Bangladesh after waiting at the immigration check post, despite facing a death sentence for her role in the July massacre, and announces she will return to New Delhi. (The Hindu) (Al Jazeera) (The New York Times)",
-      "links": [
-       "Prime Minister of Bangladesh",
-       "Sheikh Hasina",
-       "Petrapole",
-       "West Bengal",
-       "India",
-       "Resignation of Sheikh Hasina"
-      ]
-     },
-     {
-      "section": "Law and crime",
-      "topic": "Trial of Sheikh Hasina, Bangladesh–India relations",
-      "text": "West Bengal Police arrest three men with two pistols and 15 rounds of ammunition in Bongaon, India, after uncovering an alleged plot by a Benapole-based Bangladesh Nationalist Party leader to pay for the assassination of Hasina ahead of her planned return through the Petrapole–Benapole Border Crossing. (The Hindu) (The Tribune)",
-      "links": [
-       "West Bengal Police",
-       "Pistol",
-       "Cartridge (firearms)",
-       "Ammunition",
-       "Bongaon",
-       "India"
+       "Leverkusen",
+       "Germany"
       ]
      },
      {
@@ -1136,6 +1138,32 @@
        "Assisted living",
        "Sagamihara",
        "Kanagawa Prefecture"
+      ]
+     },
+     {
+      "section": "Law and crime",
+      "topic": "Trial of Sheikh Hasina, Bangladesh–India relations",
+      "text": "Former Bangladeshi prime minister Sheikh Hasina arrives at the Petrapole border crossing in West Bengal, India, addresses the media for the first time since her 2024 ousting, and is denied entry into Bangladesh after waiting at the immigration check post, despite facing a death sentence for her role in the July massacre, and announces she will return to New Delhi. (The Hindu) (Al Jazeera) (The New York Times)",
+      "links": [
+       "Prime Minister of Bangladesh",
+       "Sheikh Hasina",
+       "Petrapole",
+       "West Bengal",
+       "India",
+       "Resignation of Sheikh Hasina"
+      ]
+     },
+     {
+      "section": "Law and crime",
+      "topic": "Trial of Sheikh Hasina, Bangladesh–India relations",
+      "text": "West Bengal Police arrest three men with two pistols and 15 rounds of ammunition in Bongaon, India, after uncovering an alleged plot by a Benapole-based BNP leader to pay for the assassination of Hasina ahead of her planned return through the border crossing. (The Hindu) (The Tribune)",
+      "links": [
+       "West Bengal Police",
+       "Pistol",
+       "Cartridge (firearms)",
+       "Ammunition",
+       "Bongaon",
+       "India"
       ]
      }
     ]
@@ -1184,20 +1212,6 @@
     "religious freedom"
    ],
    "url": "https://morningstarnews.org/2026/12/christian-convert-families-flee-sudan-after-mounting-threats/"
-  },
-  {
-   "title": "Knife-Wielding Muslim Threatens, Vandalizes Pork Stalls in Indonesia",
-   "published_utc": "2026-12-21T18:07:53Z",
-   "summary": "SURABAYA, Indonesia (Morning Star News) – Two weeks after a knife-wielding Muslim vandalized two Christian-owned food stalls and threatened workers in Central Java Province, Indonesia, the eateries remain closed. The owners, employees and residents who depended on the eateries that serve pork in the Exit Tol Prambanan area in Jogonalan District, Klaten, remained in hardship after […] The post Knif",
-   "categories": [
-    "Spotlight",
-    "religious freedom",
-    "Central Java Province",
-    "pork",
-    "persecution",
-    "islam"
-   ],
-   "url": "https://morningstarnews.org/2026/12/knife-wielding-muslim-threatens-vandalizes-pork-stalls-in-indonesia/"
   }
  ],
  "who": [
@@ -1244,22 +1258,22 @@
  ],
  "gospel": [
   {
-   "id": 37,
-   "place": "Jordan",
-   "region": "Middle East",
-   "url": "https://en.wikipedia.org/wiki/Christianity_in_Jordan"
+   "id": 40,
+   "place": "Xinjiang",
+   "region": "Central Asia",
+   "url": "https://en.wikipedia.org/wiki/Christianity_in_Xinjiang"
   },
   {
-   "id": 38,
-   "place": "India",
-   "region": "South Asia",
-   "url": "https://en.wikipedia.org/wiki/Christianity_in_India"
+   "id": 41,
+   "place": "Dagestan",
+   "region": "Caucasus",
+   "url": "https://en.wikipedia.org/wiki/Christianity_in_Dagestan"
   },
   {
-   "id": 39,
-   "place": "Tibet",
-   "region": "East Asia",
-   "url": "https://en.wikipedia.org/wiki/Religion_in_Tibet"
+   "id": 1,
+   "place": "Afghanistan",
+   "region": "Central Asia",
+   "url": "https://en.wikipedia.org/wiki/Christianity_in_Afghanistan"
   }
  ]
 }
