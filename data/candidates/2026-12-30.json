@@ -1,0 +1,1229 @@
+{
+ "generated_utc": "2026-12-29T17:14:15Z",
+ "date": "2026-12-30",
+ "note": "Raw candidates. Not prayer items. Write prayer lines in our own words; never copy source text.",
+ "credits": {
+  "gdelt": "The GDELT Project (https://www.gdeltproject.org/)",
+  "gdacs": "Global Disaster Alert and Coordination System, GDACS",
+  "usgs": "U.S. Geological Survey",
+  "wikipedia": "Wikipedia, Portal:Current events and In the news (CC BY-SA 4.0)",
+  "morning_star": "Morning Star News (https://morningstarnews.org)",
+  "who": "World Health Organization, Disease Outbreak News (https://www.who.int/emergencies/disease-outbreak-news)",
+  "gospel": "Wikipedia (CC BY-SA 4.0), pages on Christianity and religion by place"
+ },
+ "errors": {},
+ "gdelt": {
+  "window_end_utc": "2026-12-29T17:15:00Z",
+  "files_read": 96,
+  "events_read": 102528,
+  "countries": [
+   {
+    "fips": "US",
+    "country": "United States",
+    "num_sources": 7645,
+    "num_mentions": 28636,
+    "num_events": 7112,
+    "cameo_roots": {
+     "19": 2159,
+     "04": 770,
+     "01": 769,
+     "11": 473,
+     "14": 445
+    },
+    "top_places": [
+     "Washington, District of Columbia, United States",
+     "Florida, United States",
+     "New York, United States",
+     "United States",
+     "White House, District of Columbia, United States"
+    ],
+    "keywords": [
+     "cuba",
+     "attack",
+     "trump",
+     "strikes",
+     "military",
+     "shooting",
+     "trumps",
+     "havana",
+     "attacks",
+     "police",
+     "emergency",
+     "killed",
+     "warns",
+     "county",
+     "strike",
+     "against",
+     "meeting",
+     "state",
+     "california",
+     "powers"
+    ],
+    "sample_urls": [
+     "https://city.udn.com/2976/7295372?raid=7301783",
+     "https://www.wsiu.org/politics-elections/2026-12-29/u-n-security-council-to-hold-emergency-meeting-on-trumps-cuba-attack",
+     "https://www.wypr.org/2026-12-28/trump-invokes-the-monroe-doctrine-to-justify-attacking-cuba-heres-its-history",
+     "https://www.presstv.co.uk/Detail/2026/12/29/784322/protests-erupt-around-world-against-us-military-attack-on-cuba",
+     "https://whsm.com/news/2026/12/28/wisconsins-democratic-congressional-delegation-calls-for-a-return-to-washington-to-immediately-prevent-more-attacks-on-cuba"
+    ]
+   },
+   {
+    "fips": "CU",
+    "country": "Cuba",
+    "num_sources": 4556,
+    "num_mentions": 17415,
+    "num_events": 4015,
+    "cameo_roots": {
+     "19": 747,
+     "14": 514,
+     "01": 485,
+     "04": 428,
+     "11": 420
+    },
+    "top_places": [
+     "Havana, Ciudad de La Habana, Cuba",
+     "Cuba",
+     "Bay Of Pigs, Matanzas, Cuba",
+     "Versailles, Camagü, Cuba",
+     "Matanzas, Matanzas, Cuba"
+    ],
+    "keywords": [
+     "cuba",
+     "attack",
+     "trump",
+     "strikes",
+     "havana",
+     "trumps",
+     "military",
+     "strike",
+     "attacks",
+     "warns",
+     "against",
+     "protest",
+     "president",
+     "emergency",
+     "meeting",
+     "cuban",
+     "condemns",
+     "nation",
+     "security",
+     "rubio"
+    ],
+    "sample_urls": [
+     "https://www.hampshirechronicle.co.uk/news/national/26850374.crowds-gather-london-protest-us-attack-cuba/",
+     "https://www.wsiu.org/politics-elections/2026-12-29/u-n-security-council-to-hold-emergency-meeting-on-trumps-cuba-attack",
+     "https://wach.com/news/nation-world/f-35s-bomb-havana-facility-and-naval-shipyard-targeting-alleged-drone-missile-program-pete-hegseth-marco-rubio-america",
+     "https://www.kmbc.com/article/why-did-president-trump-attack-cuba-what-we-know-and-what-could-happen-next/74805790",
+     "https://www.dailykos.com/stories/2026/12/28/800147681/news/tracing-us-cuba-tensions-from-revolution-to-trumps-attack/"
+    ]
+   },
+   {
+    "fips": "UK",
+    "country": "United Kingdom",
+    "num_sources": 900,
+    "num_mentions": 3597,
+    "num_events": 809,
+    "cameo_roots": {
+     "19": 179,
+     "01": 142,
+     "04": 117,
+     "14": 69,
+     "02": 53
+    },
+    "top_places": [
+     "United Kingdom",
+     "London, London, City of, United Kingdom",
+     "Whitehall, Orkney Islands, United Kingdom",
+     "Manchester, Manchester, United Kingdom",
+     "Belfast, Belfast, United Kingdom"
+    ],
+    "keywords": [
+     "cuba",
+     "attack",
+     "trump",
+     "london",
+     "attacks",
+     "protest",
+     "gather",
+     "crowds",
+     "strikes",
+     "against",
+     "trumps",
+     "donald",
+     "killed",
+     "warns",
+     "british",
+     "change",
+     "cyber",
+     "manchester",
+     "finished",
+     "warning"
+    ],
+    "sample_urls": [
+     "https://www.hampshirechronicle.co.uk/news/national/26850374.crowds-gather-london-protest-us-attack-cuba/",
+     "https://www.readingchronicle.co.uk/news/national/26850404.tony-blair-rejected-demands-examine-files-dublin-bombings/",
+     "https://www.moneycontrol.com/education/politician-by-day-army-soldier-by-night-who-is-chris-coghlan-the-46-year-old-british-mp-ready-to-leave-parliament-to-fight-in-a-war-article-14113106.html",
+     "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/manchester-airport-thug-rapist-who-35050285",
+     "https://www.mirror.co.uk/news/uk-news/dog-attacks-rise-hospital-cases-37992738"
+    ]
+   },
+   {
+    "fips": "RS",
+    "country": "Russia",
+    "num_sources": 870,
+    "num_mentions": 2763,
+    "num_events": 727,
+    "cameo_roots": {
+     "19": 256,
+     "04": 104,
+     "11": 66,
+     "01": 56,
+     "05": 43
+    },
+    "top_places": [
+     "Moscow, Moskva, Russia",
+     "Russia",
+     "Kremlin, Moskva, Russia",
+     "Rassvet, Kaliningradskaya Oblast', Russia",
+     "Pantsir, Saratovskaya Oblast', Russia"
+    ],
+    "keywords": [
+     "missile",
+     "ukraine",
+     "cuba",
+     "russia",
+     "putin",
+     "trump",
+     "finland",
+     "russian",
+     "warns",
+     "attack",
+     "kyiv",
+     "swap",
+     "strike",
+     "pows",
+     "major",
+     "attacks",
+     "unintentional",
+     "crossed",
+     "incident",
+     "week"
+    ],
+    "sample_urls": [
+     "https://www.oxfordmail.co.uk/news/national/26852831.russia-ukraine-will-swap-pows-kyiv-warns-major-missile-strike/",
+     "https://www.theguardian.com/world/2026/dec/29/ukraine-war-briefing-putin-apology-cruise-missile-finland",
+     "https://www.moneycontrol.com/world/cuban-missile-crisis-when-us-and-soviet-union-came-close-to-nuclear-war-in-1962-article-14112942.html",
+     "https://www.newsandstar.co.uk/news/national/26850321.putin-says-missile-crossed-finland-last-week-unintentional-incident/",
+     "https://www.independent.co.uk/news/world/europe/ukraine-russia-war-live-trump-putin-zelensky-finland-missile-b3109375.html"
+    ]
+   },
+   {
+    "fips": "IS",
+    "country": "Israel",
+    "num_sources": 819,
+    "num_mentions": 2964,
+    "num_events": 786,
+    "cameo_roots": {
+     "19": 350,
+     "18": 95,
+     "01": 76,
+     "14": 61,
+     "04": 49
+    },
+    "top_places": [
+     "Gaza, Israel (general), Israel",
+     "Israel",
+     "Jerusalem, Israel (general), Israel",
+     "Tel Aviv, Tel Aviv, Israel",
+     "Shifa, Ha?afon, Israel"
+    ],
+    "keywords": [
+     "gaza",
+     "israel",
+     "palestinian",
+     "death",
+     "toll",
+     "israeli",
+     "killed",
+     "hamas",
+     "reaches",
+     "girl",
+     "eisenkot",
+     "hezbollah",
+     "detail",
+     "iran",
+     "other",
+     "mideast",
+     "health",
+     "gunfire",
+     "cuba",
+     "forces"
+    ],
+    "sample_urls": [
+     "https://www.clickorlando.com/news/world/2026/12/29/10-year-old-palestinian-girl-killed-by-gunfire-in-gaza-and-other-mideast-news/",
+     "https://www.aljazeera.com/news/2026/12/29/moroccos-israel-ties-face-public-opposition-over-gaza-war",
+     "https://aa.com.tr/en/middle-east/israeli-prime-minister-backs-2-year-state-budget-warns-of-security-challenges/4174103",
+     "https://www.middleeasteye.net/news/hamas-leader-khalil-al-hayya-not-moved-fortified-istanbul-site-turkish-daily-disputes-bbc-report",
+     "https://www.clevelandjewishnews.com/jns/abraham-accords-proved-their-value-during-war-with-iran-danon-tells-jns/article_ffe4914e-5c55-56c7-8f9f-99e4bda41910.html"
+    ]
+   },
+   {
+    "fips": "IN",
+    "country": "India",
+    "num_sources": 790,
+    "num_mentions": 3757,
+    "num_events": 777,
+    "cameo_roots": {
+     "19": 281,
+     "14": 91,
+     "04": 62,
+     "01": 60,
+     "11": 52
+    },
+    "top_places": [
+     "India",
+     "Delhi, Delhi, India",
+     "New Delhi, Delhi, India",
+     "Tamil Nadu, Tamil Nadu, India",
+     "Mumbai, Maharashtra, India"
+    ],
+    "keywords": [
+     "india",
+     "killed",
+     "attack",
+     "delhi",
+     "seven",
+     "cuba",
+     "manipur",
+     "report",
+     "indias",
+     "police",
+     "court",
+     "violence",
+     "indian",
+     "case",
+     "bangladesh",
+     "dead",
+     "ethnic",
+     "flares",
+     "warns",
+     "against"
+    ],
+    "sample_urls": [
+     "https://tribune.com.pk/story/2648001/seven-killed-as-ethnic-violence-flares-in-indias-manipur",
+     "https://www.siasat.com/hate-crime-tracker-38-cases-across-india-in-november-nine-dead-3610140/",
+     "https://www.orissapost.com/kharge-slams-dimagi-naxal-label-warns-centre-over-chhattisgarh-unrest/",
+     "https://www.hindustantimes.com/india-news/plea-in-sc-challenges-madras-hc-order-striking-down-quota-for-christian-fishers-101798536522072.html",
+     "http://www.bignewsnetwork.com/news/279530410/man-shot-dead-by-three-unidentified-assailants-in-delhi-dwarka"
+    ]
+   },
+   {
+    "fips": "IR",
+    "country": "Iran",
+    "num_sources": 786,
+    "num_mentions": 2634,
+    "num_events": 676,
+    "cameo_roots": {
+     "19": 169,
+     "04": 110,
+     "11": 78,
+     "01": 77,
+     "05": 44
+    },
+    "top_places": [
+     "Iran",
+     "Tehran, Tehran, Iran",
+     "Minab, Sistan va Baluchestan, Iran",
+     "Shahed, Fars, Iran",
+     "Bandar Abbas, Hormozgan, Iran"
+    ],
+    "keywords": [
+     "cuba",
+     "attack",
+     "iran",
+     "trump",
+     "trumps",
+     "security",
+     "emergency",
+     "meeting",
+     "council",
+     "hold",
+     "elections",
+     "strikes",
+     "killed",
+     "military",
+     "attacks",
+     "warns",
+     "airstrike",
+     "drone",
+     "strike",
+     "hostage"
+    ],
+    "sample_urls": [
+     "https://www.wsiu.org/politics-elections/2026-12-29/u-n-security-council-to-hold-emergency-meeting-on-trumps-cuba-attack",
+     "https://www.siasat.com/12-killed-in-airstrike-in-yemen-houthis-blame-saudi-arabia-3610040/",
+     "http://www.bignewsnetwork.com/news/279530857/us-senator-coons-seeks-rubio-testimony-on-jan-27-over-cuba-strikes-iran-war-broader-foreign-policy-concerns",
+     "https://econotimes.com/Iran-Tied-Possible-Help-for-Irish-Hostage-to-Book-Removal-Request-1790310",
+     "https://www.aol.co.uk/articles/iranians-caught-between-war-repression-170256000.html"
+    ]
+   },
+   {
+    "fips": "NI",
+    "country": "Nigeria",
+    "num_sources": 629,
+    "num_mentions": 2839,
+    "num_events": 618,
+    "cameo_roots": {
+     "19": 144,
+     "01": 115,
+     "04": 66,
+     "18": 56,
+     "05": 41
+    },
+    "top_places": [
+     "Abuja, Abuja Federal Capital Territory, Nigeria",
+     "Bukkuyum, Zamfara, Nigeria",
+     "Nigeria",
+     "Lagos, Lagos, Nigeria",
+     "Owerri, Imo, Nigeria"
+    ],
+    "keywords": [
+     "nigeria",
+     "gunmen",
+     "attack",
+     "least",
+     "killed",
+     "lawmaker",
+     "kill",
+     "residents",
+     "warns",
+     "kills",
+     "against",
+     "village",
+     "people",
+     "northwestern",
+     "crash",
+     "troops",
+     "aide",
+     "nigerias",
+     "tinubu",
+     "police"
+    ],
+    "sample_urls": [
+     "https://punchng.com/lawmaker-donates-n20m-rice-to-bauchi-christians/",
+     "https://punchng.com/evening-recap-obis-aide-releases-fidelity-letter-lagos-cp-denies-bias-in-pastor-bolaji-obinnas-bail-other-top-stories/",
+     "https://www.premiumtimesng.com/news/top-news/935426-ex-acf-spokesperson-warns-against-moves-to-stop-atiku-from-contesting-2027-election.html",
+     "https://www.ghanamma.com/2026/12/29/the-collapse-of-the-altar-nigerias-jesus-industry-state-cowardice-and-the-rot-beneath-the-cassock-15/",
+     "https://japantoday.com/category/world/an-attack-by-gunmen-kills-at-least-18-people-in-northwestern-nigeria-a-lawmaker-and-residents-say"
+    ]
+   },
+   {
+    "fips": "UP",
+    "country": "Ukraine",
+    "num_sources": 550,
+    "num_mentions": 2096,
+    "num_events": 390,
+    "cameo_roots": {
+     "19": 146,
+     "01": 41,
+     "11": 32,
+     "08": 21,
+     "05": 21
+    },
+    "top_places": [
+     "Kyiv, Kyyiv, Misto, Ukraine",
+     "Ukraine",
+     "Kharkiv, Kharkivs'ka Oblast', Ukraine",
+     "Kiev, Ukraine (general), Ukraine",
+     "Crimean Peninsula, Krym, Avtonomna Respublika, Ukraine"
+    ],
+    "keywords": [
+     "ukraine",
+     "russia",
+     "missile",
+     "kyiv",
+     "warns",
+     "swap",
+     "major",
+     "strike",
+     "pows",
+     "russian",
+     "putin",
+     "attack",
+     "finland",
+     "cuba",
+     "ceasefire",
+     "trump",
+     "strikes",
+     "kill",
+     "attacks",
+     "drone"
+    ],
+    "sample_urls": [
+     "https://www.oxfordmail.co.uk/news/national/26852831.russia-ukraine-will-swap-pows-kyiv-warns-major-missile-strike/",
+     "https://www.cosmopolitan.com/relationships/a74772429/ukraine-war-onlyfans-donations/",
+     "https://www.tamilguardian.com/content/russia-rules-out-permanent-ceasefire-ukraine",
+     "https://www.ketv.com/article/putin-russian-missile-finland-unintentional-incident/74804786",
+     "https://news.az/news/what-is-behind-russias-continuing-aerial-attacks-on-ukraine-as-2027-approaches"
+    ]
+   },
+   {
+    "fips": "CH",
+    "country": "China",
+    "num_sources": 438,
+    "num_mentions": 1569,
+    "num_events": 421,
+    "cameo_roots": {
+     "19": 94,
+     "11": 69,
+     "02": 42,
+     "01": 40,
+     "05": 35
+    },
+    "top_places": [
+     "Beijing, Beijing, China",
+     "China",
+     "Turing, Xizang, China",
+     "Yangtse, Henan, China",
+     "Xiaomi, Fujian, China"
+    ],
+    "keywords": [
+     "cuba",
+     "attack",
+     "china",
+     "trump",
+     "taiwan",
+     "warns",
+     "strikes",
+     "russia",
+     "trumps",
+     "military",
+     "urges",
+     "despite",
+     "warnings",
+     "ties",
+     "security",
+     "leaders",
+     "chip",
+     "council",
+     "global",
+     "emergency"
+    ],
+    "sample_urls": [
+     "https://yalibnan.com/2026/12/28/has-trumps-attack-on-cuba-opened-the-door-for-xi-to-invade-taiwan/",
+     "https://www.endtime.com/prophecy-news/u-s-strikes-cuba-despite-russian-and-chinese-warnings-raising-fears-of-a-wider-war/",
+     "https://www.naturalnews.com/2026-12-28-china-warns-disruption-us-chip-export-legislation.html",
+     "https://www.dailymail.com/news/article-16399735/China-urges-Trump-stop-military-action-Cuba-warns-heading-dangerous-path.html",
+     "https://www.nbcnews.com/world/asia/china-historic-year-us-ties-cuba-attack-trump-taiwan-xi-rcna616874"
+    ]
+   },
+   {
+    "fips": "VE",
+    "country": "Venezuela",
+    "num_sources": 372,
+    "num_mentions": 1197,
+    "num_events": 345,
+    "cameo_roots": {
+     "19": 90,
+     "01": 34,
+     "14": 33,
+     "04": 33,
+     "17": 30
+    },
+    "top_places": [
+     "Venezuela",
+     "Caracas, Distrito Federal, Venezuela",
+     "Ramo Verde, Miranda, Venezuela",
+     "Valencia, Carabobo, Venezuela"
+    ],
+    "keywords": [
+     "cuba",
+     "trump",
+     "attack",
+     "venezuela",
+     "strikes",
+     "strike",
+     "attacking",
+     "history",
+     "yare",
+     "hunger",
+     "doctrine",
+     "invokes",
+     "monroe",
+     "justify",
+     "heres",
+     "trumps",
+     "warns",
+     "global",
+     "giuliani",
+     "prison"
+    ],
+    "sample_urls": [
+     "https://www.riotimesonline.com/venezuela-giuliani-hunger-strike-yare-prison/",
+     "https://www.wypr.org/2026-12-28/trump-invokes-the-monroe-doctrine-to-justify-attacking-cuba-heres-its-history",
+     "https://venezuelanalysis.com/news/global-outrage-over-us-bombing-of-cuba-venezuela-silent/",
+     "https://www.riotimesonline.com/venezuela-yare-ii-prisoners-hunger-strike-pardon/",
+     "https://www.newsweek.com/trump-cuba-strikes-may-be-first-step-toward-regime-change-12885624"
+    ]
+   },
+   {
+    "fips": "AS",
+    "country": "Australia",
+    "num_sources": 353,
+    "num_mentions": 1842,
+    "num_events": 307,
+    "cameo_roots": {
+     "19": 101,
+     "04": 50,
+     "01": 23,
+     "11": 23,
+     "02": 20
+    },
+    "top_places": [
+     "Canberra, Australian Capital Territory, Australia",
+     "Australia",
+     "Sydney, New South Wales, Australia",
+     "Melbourne, Victoria, Australia",
+     "Australian Capital Territory, Australian Capital Territory, Australia"
+    ],
+    "keywords": [
+     "australia",
+     "cuba",
+     "attack",
+     "joins",
+     "condemnation",
+     "trump",
+     "murder",
+     "cyberattack",
+     "under",
+     "allows",
+     "competitors",
+     "coordinate",
+     "responses",
+     "competition",
+     "exemption",
+     "charge",
+     "grisly",
+     "freezer",
+     "find",
+     "strikes"
+    ],
+    "sample_urls": [
+     "https://world.medianama.com/australia-allows-competitors-to-coordinate-cyberattack-responses-under-competition-law-exemption/",
+     "https://www.bordermail.com.au/story/9414788/australia-joins-condemnation-of-us-attack-on-cuba/",
+     "https://www.armidaleexpress.com.au/story/9414765/jet-ski-double-fatality-scene-was-like-a-war-zone/",
+     "https://www.begadistrictnews.com.au/story/9414788/australia-joins-condemnation-of-us-attack-on-cuba/",
+     "https://www.nzherald.co.nz/nz/australia-brain-drain-phd-student-to-software-engineer-who-is-actually-leaving/5YUV24BVFNEE5HKNEWZKDICHAE/"
+    ]
+   },
+   {
+    "fips": "BG",
+    "country": "Bangladesh",
+    "num_sources": 351,
+    "num_mentions": 1421,
+    "num_events": 345,
+    "cameo_roots": {
+     "19": 165,
+     "18": 67,
+     "04": 31,
+     "14": 22,
+     "01": 16
+    },
+    "top_places": [
+     "Dhaka, Dhaka, Bangladesh",
+     "Benapole, Khulna, Bangladesh",
+     "Bangladesh",
+     "Narail, Bangladesh (general), Bangladesh",
+     "Rajbari, Rangpur, Bangladesh"
+    ],
+    "keywords": [
+     "bangladesh",
+     "hasina",
+     "return",
+     "violence",
+     "killed",
+     "least",
+     "sheikh",
+     "awami",
+     "hurt",
+     "league",
+     "hasinas",
+     "failed",
+     "india",
+     "continues",
+     "jatiya",
+     "border",
+     "party",
+     "dhaka",
+     "attack",
+     "helicopters"
+    ],
+    "sample_urls": [
+     "https://www.thedailystar.net/news/bangladesh/news/least-15-killed-180-hurt-violence-4372246",
+     "https://www.rediff.com/news/report/turmoil-continues-in-bangladesh-after-hasina-return-bid/20261229.htm",
+     "https://www.tamilguardian.com/content/hasina-turned-back-bangladesh-border-least-15-killed-clashes",
+     "https://www.thedailystar.net/news/bangladesh/armed-forces/news/bangladesh-eyes-turkish-attack-helicopters-air-force-prepares-sign-defence-deal-4372056",
+     "https://www.moneycontrol.com/world/sheikh-hasina-must-be-allowed-to-return-jatiya-party-chief-warns-of-civil-war-like-situation-in-bangladesh-article-14113284.html"
+    ]
+   },
+   {
+    "fips": "CA",
+    "country": "Canada",
+    "num_sources": 348,
+    "num_mentions": 1538,
+    "num_events": 345,
+    "cameo_roots": {
+     "19": 70,
+     "04": 56,
+     "01": 55,
+     "02": 30,
+     "18": 29
+    },
+    "top_places": [
+     "Canada",
+     "Ottawa, Ontario, Canada",
+     "Toronto, Ontario, Canada",
+     "Quebec, Quebec, Canada",
+     "Winnipeg, Manitoba, Canada"
+    ],
+    "keywords": [
+     "cuba",
+     "attack",
+     "canada",
+     "trump",
+     "midcoast",
+     "canadian",
+     "toronto",
+     "canadas",
+     "warning",
+     "storm",
+     "bombing",
+     "alberta",
+     "response",
+     "havana",
+     "culture",
+     "roseway",
+     "maine",
+     "schooner",
+     "controversy",
+     "joam"
+    ],
+    "sample_urls": [
+     "https://www.bangordailynews.com/2026/12/29/midcoast/midcoast-culture/roseway-maine-schooner-controversy-storm-joam40zk0w/",
+     "https://www.hilltimes.com/2026/12/28/carney-avoids-condemning-u-s-attack-on-cuba-as-former-diplomats-call-canadas-response-inadequate/531591/",
+     "https://torontosun.com/news/canada/canadian-politics/us-attack-on-cuba-pspp-reaction/",
+     "https://www.winnipegfreepress.com/breakingnews/2026/12/28/havana-born-winnipegger-fears-for-family-friends-after-u-s-attack-on-cuba",
+     "https://www.thewrap.com/media-platforms/politics/trump-plays-dumb-cuba-attack-outcry-press-conference/"
+    ]
+   },
+   {
+    "fips": "PK",
+    "country": "Pakistan",
+    "num_sources": 317,
+    "num_mentions": 1352,
+    "num_events": 310,
+    "cameo_roots": {
+     "19": 87,
+     "04": 59,
+     "18": 35,
+     "14": 32,
+     "01": 21
+    },
+    "top_places": [
+     "Islamabad, Islamabad, Pakistan",
+     "Pakistan",
+     "Balochistan, Balochistan, Pakistan",
+     "Peshawar, North-West Frontier, Pakistan",
+     "Lakki Marwat, North-West Frontier, Pakistan"
+    ],
+    "keywords": [
+     "pakistan",
+     "killed",
+     "attack",
+     "post",
+     "jazeera",
+     "attacks",
+     "hamid",
+     "mirs",
+     "links",
+     "ahmad",
+     "zaidan",
+     "connection",
+     "controversial",
+     "role",
+     "khalid",
+     "khawaja",
+     "case",
+     "policeman",
+     "abducted",
+     "check"
+    ],
+    "sample_urls": [
+     "https://dnd.com.pk/hamid-mirs-al-jazeera-links-ahmad-zaidan-connection-and-controversial-role-in-khalid-khawaja-case/331067/",
+     "https://organiser.org/2026/12/29/435165/international/pakistan-policeman-killed-4-abducted-by-ttp-men-after-attack-on-check-post-in-kohat-district-of-khyber-pakhtunkhwa/",
+     "https://pakobserver.net/quaids-islamia-college-peshawar/",
+     "https://www.jpost.com:443/international/article-919665",
+     "https://www.christiandaily.com/news/pakistan-pledges-equality-as-christians-celebrate-christmas"
+    ]
+   }
+  ]
+ },
+ "gdacs": [
+  {
+   "event_type": "DR",
+   "event_id": 1023877,
+   "alert_level": "Orange",
+   "name": "Drought in Aruba, Bolivia, Brazil, Colombia, , Ecuador, Guyana, Panama, Peru, Suriname, Trinidad  and  Tobago, Venezuela",
+   "country": "Aruba, Bolivia, Brazil, Colombia, , Ecuador, Guyana, Panama, Peru, Suriname, Trinidad & Tobago, Venezuela",
+   "from_date": "2026-04-21",
+   "to_date": "2026-12-27",
+   "severity": "Medium impact for agricultural drought in 3207231 km2",
+   "url": "https://www.gdacs.org/report.aspx?eventid=1023877&episodeid=19&eventtype=DR"
+  },
+  {
+   "event_type": "DR",
+   "event_id": 1027450,
+   "alert_level": "Orange",
+   "name": "Drought in Democratic Republic of Congo, Cameroon, Ethiopia, Kenya, Nigeria, Rwanda, Sudan, South Sudan, Chad, Tanzania, Uganda",
+   "country": "Democratic Republic of Congo, Cameroon, Ethiopia, Kenya, Nigeria, Rwanda, Sudan, South Sudan, Chad, Tanzania, Uganda",
+   "from_date": "2026-05-21",
+   "to_date": "2026-12-27",
+   "severity": "Medium impact for agricultural drought in 765904 km2",
+   "url": "https://www.gdacs.org/report.aspx?eventid=1027450&episodeid=18&eventtype=DR"
+  },
+  {
+   "event_type": "DR",
+   "event_id": 1027449,
+   "alert_level": "Orange",
+   "name": "Drought in Belize, Costa Rica, Dominican Republic, Guatemala, Honduras, Mexico, Nicaragua, Panama, El Salvador",
+   "country": "Belize, Costa Rica, Dominican Republic, Guatemala, Honduras, Mexico, Nicaragua, Panama, El Salvador",
+   "from_date": "2026-05-21",
+   "to_date": "2026-12-27",
+   "severity": "Medium impact for agricultural drought in 303811 km2",
+   "url": "https://www.gdacs.org/report.aspx?eventid=1027449&episodeid=19&eventtype=DR"
+  },
+  {
+   "event_type": "DR",
+   "event_id": 1018545,
+   "alert_level": "Orange",
+   "name": "Drought in Brunei, Indonesia, Cambodia, Laos, Malaysia, Papua New Guinea, Philippines, Vietnam",
+   "country": "Brunei, Indonesia, Cambodia, Laos, Malaysia, Papua New Guinea, Philippines, Vietnam",
+   "from_date": "2026-03-21",
+   "to_date": "2026-12-27",
+   "severity": "Medium impact for agricultural drought in 860054 km2",
+   "url": "https://www.gdacs.org/report.aspx?eventid=1018545&episodeid=25&eventtype=DR"
+  },
+  {
+   "event_type": "EQ",
+   "event_id": 1584449,
+   "alert_level": "Orange",
+   "name": "Earthquake in China",
+   "country": "China",
+   "from_date": "2026-12-26",
+   "to_date": "2026-12-26",
+   "severity": "Magnitude 5.1M, Depth:10km",
+   "url": "https://www.gdacs.org/report.aspx?eventid=1584449&episodeid=1754545&eventtype=EQ"
+  }
+ ],
+ "usgs": [],
+ "wikipedia": {
+  "note": "Wikipedia text is CC BY-SA 4.0. Use only to understand events; write prayer lines in our own words.",
+  "in_the_news": [
+   {
+    "text": "The United States launches airstrikes against targets in Havana, Cuba.",
+    "links": [
+     "2026 United States attack on Cuba",
+     "Havana"
+    ]
+   },
+   {
+    "text": "Catherine Pollard of Guyana is appointed as caretaker secretary-general of the United Nations following a stalemate in the Security Council.",
+    "links": [
+     "2026 United Nations Secretary-General selection",
+     "Catherine Pollard",
+     "Secretary-General of the United Nations",
+     "United Nations Security Council"
+    ]
+   },
+   {
+    "text": "American actor and filmmaker Clint Eastwood dies at the age of 96.",
+    "links": [
+     "Clint Eastwood"
+    ]
+   },
+   {
+    "text": "Following the formation of Israel's 38th government, far-right protests backed by Benjamin Netanyahu erupt in opposition to newly elected prime minister Gadi Eisenkot.",
+    "links": [
+     "Protests against the Eisenkot government",
+     "2026 Israeli government formation",
+     "Thirty-eighth government of Israel",
+     "Benjamin Netanyahu",
+     "Gadi Eisenkot"
+    ]
+   }
+  ],
+  "current_events": [
+   {
+    "date": "2026-12-28",
+    "page": "Portal:Current_events/2026_December_28",
+    "items": [
+     {
+      "section": "Armed conflicts and attacks",
+      "topic": "Middle Eastern crisis / Yemeni civil war",
+      "text": "Houthi–Saudi conflict Saudi Arabia intercepts three drones over its airspace fired by the Houthis from the Houthi-controlled territory of Yemen. (Al Jazeera) The Houthi-run Saba News Agency reports that 28 people were killed, twelve were wounded and several others are missing following a Saudi Arabian airstrike in Mocha, Yemen. (Reuters)",
+      "links": [
+       "Houthi–Saudi conflict",
+       "Saudi Arabia",
+       "Houthis",
+       "Houthi-controlled territory of Yemen",
+       "Saba News Agency",
+       "Airstrike"
+      ]
+     },
+     {
+      "section": "Armed conflicts and attacks",
+      "topic": "Middle Eastern crisis / Yemeni civil war",
+      "text": "Siege of Taiz At least three civilians are killed during fighting in Taiz, Yemen, between the Houthis and Yemen's internationally-recognized government backed by the Saudi-led coalition. (Al Jazeera)",
+      "links": [
+       "Siege of Taiz",
+       "Taiz",
+       "Yemen",
+       "Presidential Leadership Council",
+       "Saudi-led intervention in the Yemeni civil war"
+      ]
+     },
+     {
+      "section": "Armed conflicts and attacks",
+      "topic": "Middle Eastern crisis / Gaza war",
+      "text": "The Gazan health ministry reports that the total death toll of people killed in Israeli military operations in the Gaza Strip since the start of the war in 2023 has surpassed 75,000 people. This number does not include those killed from cold, malnutrition, disease, severe weather, or building collapses. (AFP via Gulf Times)",
+      "links": [
+       "Gaza Strip",
+       "Gaza Health Ministry",
+       "Israel",
+       "Israel Defense Forces",
+       "Gaza humanitarian crisis",
+       "Gaza Strip famine"
+      ]
+     },
+     {
+      "section": "Armed conflicts and attacks",
+      "topic": "Operation Southern Spear / 2026 United States fuel blockade on Cuba",
+      "text": "2026 United States attack on Cuba The United States launches an attack on Havana Harbor in Havana, Cuba, triggering widespread international concern and condemnation. One person is injured in the strikes. (CNN) The U.S. Federal Aviation Administration issues restrictions on U.S. aircraft operating in Cuban airspace following the U.S. strikes. (CNBC) American Airlines and Delta Air Lines cancel flights to Cuba following the U.S. strikes. (CBS News) Cuba severs diplomatic relations with the United States in response to the attacks, and expels U.S. personnel and suspends deportation flights. (The Wall Street Journal)",
+      "links": [
+       "2026 United States attack on Cuba",
+       "United States",
+       "Havana Harbor",
+       "Havana",
+       "Cuba",
+       "Federal Aviation Administration"
+      ]
+     },
+     {
+      "section": "Armed conflicts and attacks",
+      "topic": "Russo-Ukrainian war / Kyiv strikes, Kharkiv strikes",
+      "text": "Eight people are killed in Russian drone strikes in Kyiv and Barvinkove, Kharkiv Oblast, Ukraine. DTEK reports that the attacks caused power outages across Kyiv Oblast. (AFP via France 24) (Al Jazeera)",
+      "links": [
+       "Unmanned Systems Forces of Russia",
+       "Drone strikes",
+       "Kyiv",
+       "Barvinkove",
+       "Kharkiv Oblast",
+       "Ukraine"
+      ]
+     },
+     {
+      "section": "Armed conflicts and attacks",
+      "topic": "Russo-Ukrainian war / Russian attacks on civilians in the Russo-Ukrainian war",
+      "text": "Three people are killed in a Russian drone strike on a bomb shelter in Shostka, Sumy Oblast, Ukraine. (The Kyiv Independent)",
+      "links": [
+       "Bomb shelter",
+       "Shostka",
+       "Sumy Oblast"
+      ]
+     },
+     {
+      "section": "Armed conflicts and attacks",
+      "topic": "2026 Bangladesh political violence",
+      "text": "At least seven people are killed and over 80 others are injured, mostly by gunfire, in clashes between Awami League supporters, Bangladesh Nationalist Party (BNP) supporters, and law enforcement in Gopalganj and Narail, Bangladesh, as they attempt to travel to the Benapole Border Crossing. (The Business Standard) (The Daily Star)",
+      "links": [
+       "Awami League",
+       "Bangladesh Nationalist Party",
+       "Law enforcement in Bangladesh",
+       "Gopalganj District, Bangladesh",
+       "Narail District",
+       "Bangladesh"
+      ]
+     },
+     {
+      "section": "Armed conflicts and attacks",
+      "topic": "Sudanese civil war, Amhara war",
+      "text": "At least 23 civilians are killed and 33 others are injured in clashes between the Sudanese Armed Forces and Rapid Support Forces in and around Metemma, Amhara Region, Ethiopia. The Amhara Fano National Movement claims an unverified casualty count of over 102 killed and 160 injured. (Mereja)",
+      "links": [
+       "Sudanese Armed Forces",
+       "Rapid Support Forces",
+       "Metemma",
+       "Amhara Region",
+       "Ethiopia",
+       "Amhara Fano National Movement"
+      ]
+     },
+     {
+      "section": "Disasters and accidents",
+      "topic": "2026 Lapai-Lambata truck crash",
+      "text": "At least 41 people are killed and over 70 more are injured after a truck crashes along the Lapai–Lambata road in Niger State, Nigeria. (Reuters)",
+      "links": [
+       "Niger State",
+       "Nigeria"
+      ]
+     },
+     {
+      "section": "Disasters and accidents",
+      "topic": "2026 XEJet Embraer ERJ-145 crash",
+      "text": "Four occupants are killed and the remaining survivor is injured after a Embraer 145 crashes near the Sam Mbakwe Airport, Owerri, Nigeria. (The Punch)",
+      "links": [
+       "Embraer 145",
+       "Sam Mbakwe Airport",
+       "Owerri"
+      ]
+     },
+     {
+      "section": "Disasters and accidents",
+      "topic": "",
+      "text": "Six people are killed and ten others are injured when a vehicle carrying cricket players collides with a truck in Kurnool district, Andhra Pradesh, India. (ThePrint)",
+      "links": [
+       "Cricket",
+       "Kurnool district",
+       "Andhra Pradesh",
+       "India"
+      ]
+     },
+     {
+      "section": "Disasters and accidents",
+      "topic": "",
+      "text": "Three people are killed and 34 others are injured in a head-on collision between two government buses in Sriperumbudur, Tamil Nadu, India. (The New Indian Express)",
+      "links": [
+       "Sriperumbudur",
+       "Tamil Nadu"
+      ]
+     },
+     {
+      "section": "Disasters and accidents",
+      "topic": "",
+      "text": "Three people are killed and 22 others are injured when a bus overturns in El Menia, Algeria. (NessmaTV)",
+      "links": [
+       "El Menia",
+       "Algeria"
+      ]
+     },
+     {
+      "section": "Disasters and accidents",
+      "topic": "",
+      "text": "Two people are killed and ten others are missing following a residential building collapse in Leverkusen, North Rhine-Westphalia, Germany. (DPA via The Korea Times)",
+      "links": [
+       "Leverkusen",
+       "North Rhine-Westphalia",
+       "Germany"
+      ]
+     },
+     {
+      "section": "Law and crime",
+      "topic": "2024 Thai Senate election scandal",
+      "text": "The Supreme Court of Thailand suspends 25 senators from their legislative duties pending a ruling on an Election Commission petition accusing 77 individuals of manipulating the results of the 2024 Senate election. (AFP via The Philippine Star)",
+      "links": [
+       "Supreme Court of Thailand",
+       "Thailand",
+       "Senate of Thailand",
+       "Election Commission of Thailand",
+       "Electoral fraud",
+       "2024 Thai Senate election"
+      ]
+     },
+     {
+      "section": "Law and crime",
+      "topic": "Capital punishment in Japan",
+      "text": "Japan executes Satoshi Uematsu, convicted of 19 counts of murder in a 2016 stabbing attack on residents of an assisted living facility in Sagamihara, Kanagawa Prefecture, and Shozo Nishiyama, convicted of murdering a woman during a robbery in 1992. (AFP via France 24) (AP)",
+      "links": [
+       "Japan",
+       "Satoshi Uematsu",
+       "Murder in Japanese law",
+       "Sagamihara stabbings",
+       "Assisted living",
+       "Sagamihara"
+      ]
+     },
+     {
+      "section": "Law and crime",
+      "topic": "Trial of Sheikh Hasina, Bangladesh–India relations",
+      "text": "Former Bangladeshi prime minister Sheikh Hasina arrives at the Petrapole border crossing in West Bengal, India, addresses the media for the first time since her 2024 ousting, and is denied entry into Bangladesh after waiting at the immigration check post, despite facing a death sentence for her role in the July massacre, and announces she will return to New Delhi. (Al Jazeera) (The Hindu) (The New York Times)",
+      "links": [
+       "Prime Minister of Bangladesh",
+       "Sheikh Hasina",
+       "Petrapole",
+       "West Bengal",
+       "India",
+       "Resignation of Sheikh Hasina"
+      ]
+     },
+     {
+      "section": "Law and crime",
+      "topic": "Trial of Sheikh Hasina, Bangladesh–India relations",
+      "text": "West Bengal Police arrest three men with two pistols and 15 rounds of ammunition in Bongaon, India, after uncovering an alleged plot by a Benapole-based BNP leader to pay for the assassination of Hasina ahead of her planned return through the border crossing. (The Hindu) (The Tribune)",
+      "links": [
+       "West Bengal Police",
+       "Pistol",
+       "Cartridge (firearms)",
+       "Ammunition",
+       "Bongaon",
+       "India"
+      ]
+     },
+     {
+      "section": "Politics and elections",
+      "topic": "Libyan crisis",
+      "text": "Saddam Haftar is sworn in as the commander-in-chief of the Libyan Arab Armed Forces, succeeding his father Khalifa Haftar to become the de facto leader of the Government of National Stability. (MENA via The New Arab)",
+      "links": [
+       "Saddam Haftar",
+       "Libyan Arab Armed Forces",
+       "Khalifa Haftar",
+       "Government of National Stability"
+      ]
+     }
+    ]
+   },
+   {
+    "date": "2026-12-29",
+    "page": "Portal:Current_events/2026_December_29",
+    "items": [
+     {
+      "section": "Business and economy",
+      "topic": "",
+      "text": "The Philippine labor and employment department, announcing its jurisdiction over a dispute involving AirAsia Philippines, suspends the airline's planned layoff of 235 employees on January 1, 2027, as well as a labor strike by the pilots' union scheduled on December 31. (Philippine Daily Inquirer) (The Philippine Star)",
+      "links": [
+       "Philippines",
+       "Department of Labor and Employment (Philippines)",
+       "AirAsia Philippines",
+       "Layoff",
+       "Labor strike"
+      ]
+     },
+     {
+      "section": "Disasters and accidents",
+      "topic": "",
+      "text": "Four people are killed and twelve others are injured when a bus collides with a truck in Nadi, Ba Province, Fiji. (Fiji Times)",
+      "links": [
+       "Nadi",
+       "Ba Province",
+       "Fiji"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "morning_star": [
+  {
+   "title": "Attack Leaves Pastor in Uganda with Broken Leg",
+   "published_utc": "2026-12-26T14:17:15Z",
+   "summary": "NAIROBI, Kenya (Morning Star News) – The Muslim brother of a pastor in eastern Uganda led three men to attack the convert from Islam for trying to construct a church building on family land, sources said. Pastor Ahamada Hasakya was hospitalized at Ebenezer Clinic in Mbale City with a broken leg after the Dec. 15 attack in […] The post Attack Leaves Pastor in Uganda with Broken Leg appeared first o",
+   "categories": [
+    "Breaking News",
+    "persecution",
+    "islam",
+    "Christianity",
+    "religious freedom",
+    "apostasy"
+   ],
+   "url": "https://morningstarnews.org/2026/12/attack-leaves-pastor-in-uganda-with-broken-leg-in-uganda/"
+  },
+  {
+   "title": "Christian in Somalia Hospitalized after Muslim Relatives Assault Him",
+   "published_utc": "2026-12-23T19:07:25Z",
+   "summary": "NAIROBI, Kenya (Morning Star News) – A 19-year-old Christian in Somalia was hospitalized after his father summoned his cousins on Dec. 14 to assault him for leaving Islam, the new convert said. Mohammed Ahmed of Hawina, in Lower Juba Region, suffered a knife wound to his arm in the attack. Ahmed put his faith in Christ […] The post Christian in Somalia Hospitalized after Muslim Relatives Assault H",
+   "categories": [
+    "Breaking News",
+    "persecution",
+    "islam",
+    "Christianity",
+    "religious freedom",
+    "apostasy"
+   ],
+   "url": "https://morningstarnews.org/2026/12/christian-in-somalia-hospitalized-after-muslim-relatives-assault-him/"
+  },
+  {
+   "title": "Christian Convert Families Flee Sudan after Mounting Threats",
+   "published_utc": "2026-12-22T18:09:09Z",
+   "summary": "JUBA, South Sudan (Morning Star News) – Two Christian families in Sudan fled the country this month after Muslim extremists threatened them upon discovering they were converts from Islam, area Christians said. Police officer Yaqoub Hassan Bakhit Hassan fled with his family from Wad Medani, Al Jazirah state, to another country on Dec. 10. Local police […] The post Christian Convert Families Flee Su",
+   "categories": [
+    "Spotlight",
+    "apostasy",
+    "persecution",
+    "islam",
+    "Christianity",
+    "religious freedom"
+   ],
+   "url": "https://morningstarnews.org/2026/12/christian-convert-families-flee-sudan-after-mounting-threats/"
+  }
+ ],
+ "who": [
+  {
+   "title": "Middle East respiratory syndrome (MERS) - China",
+   "published": "2026-12-20",
+   "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON638"
+  },
+  {
+   "title": "Nipah virus infection-India",
+   "published": "2026-12-19",
+   "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON634"
+  },
+  {
+   "title": "Mpox clade Ia-Germany",
+   "published": "2026-12-18",
+   "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON633"
+  },
+  {
+   "title": "Yellow fever - WHO African Region",
+   "published": "2026-12-18",
+   "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON637"
+  },
+  {
+   "title": "Ebola disease caused by Bundibugyo virus- Democratic Republic of the Congo",
+   "published": "2026-12-18",
+   "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON636"
+  },
+  {
+   "title": "WHO’s Global Public Health Intelligence Activities – 2025",
+   "published": "2026-12-15",
+   "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON635"
+  },
+  {
+   "title": "Ebola disease caused by Bundibugyo virus- Democratic Republic of the Congo",
+   "published": "2026-12-04",
+   "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON632"
+  },
+  {
+   "title": "Arboviral diseases (chikungunya, dengue, Zika) - Global",
+   "published": "2026-12-03",
+   "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON631"
+  }
+ ],
+ "gospel": [
+  {
+   "id": 2,
+   "place": "Morocco",
+   "region": "North Africa",
+   "url": "https://en.wikipedia.org/wiki/Christianity_in_Morocco"
+  },
+  {
+   "id": 3,
+   "place": "Japan",
+   "region": "East Asia",
+   "url": "https://en.wikipedia.org/wiki/Christianity_in_Japan"
+  },
+  {
+   "id": 4,
+   "place": "Somalia",
+   "region": "Horn of Africa",
+   "url": "https://en.wikipedia.org/wiki/Christianity_in_Somalia"
+  }
+ ]
+}
