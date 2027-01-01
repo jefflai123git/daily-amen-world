@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-31T17:10:26Z",
+ "generated_utc": "2027-01-01T11:03:52Z",
  "date": "2027-01-01",
  "note": "Raw candidates. Not prayer items. Write prayer lines in our own words; never copy source text.",
  "credits": {
@@ -13,222 +13,72 @@
  },
  "errors": {},
  "gdelt": {
-  "window_end_utc": "2026-12-31T17:15:00Z",
+  "window_end_utc": "2027-01-01T11:00:00Z",
   "files_read": 96,
-  "events_read": 89320,
+  "events_read": 75936,
   "countries": [
    {
     "fips": "US",
     "country": "United States",
-    "num_sources": 5738,
-    "num_mentions": 24288,
-    "num_events": 5502,
+    "num_sources": 4575,
+    "num_mentions": 18990,
+    "num_events": 4434,
     "cameo_roots": {
-     "19": 1810,
-     "04": 594,
-     "01": 572,
-     "18": 426,
-     "11": 272
+     "19": 1524,
+     "04": 470,
+     "18": 406,
+     "01": 388,
+     "02": 192
     },
     "top_places": [
      "Washington, District of Columbia, United States",
      "New York, United States",
-     "United States",
      "Florida, United States",
-     "White House, District of Columbia, United States"
+     "White House, District of Columbia, United States",
+     "United States"
     ],
     "keywords": [
      "trump",
+     "iran",
      "cuba",
      "county",
-     "attack",
-     "police",
-     "killed",
+     "strikes",
      "shooting",
-     "iran",
+     "attack",
+     "killed",
+     "state",
+     "warns",
+     "police",
+     "california",
+     "crime",
      "murder",
      "storm",
-     "warning",
-     "report",
-     "strikes",
-     "death",
-     "nation",
-     "epstein",
-     "fire",
-     "crime",
-     "warns",
-     "arrested"
+     "attacks",
+     "israel",
+     "against",
+     "trumps",
+     "emergency"
     ],
     "sample_urls": [
      "https://city.udn.com/2976/7295372?raid=7301817",
-     "https://www.smh.com.au/world/north-america/the-end-of-the-affair-a-spy-warning-trump-s-silence-and-the-undoing-of-jensen-huang-20261231-p61pfq.html",
      "https://www.fox5atlanta.com/news/atlanta-area-homicides-2026-major-cases-arrests",
-     "https://nbcmontana.com/news/nation-world/a-remote-ranch-signed-ndas-and-missed-warnings-epstein-report-details-alleged-abuse",
-     "https://13wham.com/news/local/13wham-top-stories-of-2026-tornado-severe-weather-monroe-orleans-seneca-wyoming-wayne-livingston-ontario-genesee-county-snow-rain-wind-storm-sam-nordquist-murder-rochester-finger-lakes-western-ny-new-york"
-    ]
-   },
-   {
-    "fips": "CU",
-    "country": "Cuba",
-    "num_sources": 1452,
-    "num_mentions": 5806,
-    "num_events": 1373,
-    "cameo_roots": {
-     "19": 263,
-     "04": 194,
-     "01": 163,
-     "14": 147,
-     "11": 112
-    },
-    "top_places": [
-     "Havana, Ciudad de La Habana, Cuba",
-     "Cuba",
-     "Bay Of Pigs, Matanzas, Cuba",
-     "Justicia, Santiago de Cuba, Cuba",
-     "Libertad, Ciudad de La Habana, Cuba"
-    ],
-    "keywords": [
-     "cuba",
-     "trump",
-     "attack",
-     "strikes",
-     "havana",
-     "congress",
-     "trumps",
-     "attacks",
-     "cuban",
-     "military",
-     "calls",
-     "formally",
-     "notified",
-     "limited",
-     "measured",
-     "planned",
-     "strike",
-     "bombing",
-     "iran",
-     "donald"
-    ],
-    "sample_urls": [
-     "http://www.reflector.com/news/national/trump-has-formally-notified-congress-of-cuba-strikes-calls-attack-limited-measured-planned/article_b3221022-92a5-5824-a2c3-18382c913282.html",
-     "https://links.org.au/updated-statements-oppose-us-military-attacks-cuba",
-     "https://www.aljazeera.com/news-analysis/2026/12/30/how-are-cubans-reacting-to-the-us-attack-on-havana",
-     "https://thenorthlines.com/trumps-havana-attack-misfires-cuba-set-to-fight-back-with-full-force/",
-     "https://wrp.org.uk/features/cubas-defences-turned-into-pretext-for-us-bombing/"
-    ]
-   },
-   {
-    "fips": "UP",
-    "country": "Ukraine",
-    "num_sources": 1104,
-    "num_mentions": 3559,
-    "num_events": 633,
-    "cameo_roots": {
-     "19": 184,
-     "04": 99,
-     "08": 70,
-     "11": 60,
-     "01": 48
-    },
-    "top_places": [
-     "Kyiv, Kyyiv, Misto, Ukraine",
-     "Chernihiv, Chernihivs'ka Oblast', Ukraine",
-     "Lgov, Chernihivs'ka Oblast', Ukraine",
-     "Ukraine",
-     "Nova Huta, Sums'ka Oblast', Ukraine"
-    ],
-    "keywords": [
-     "ukraine",
-     "ceasefire",
-     "russia",
-     "prisoners",
-     "swap",
-     "hundreds",
-     "begins",
-     "brief",
-     "begin",
-     "prisoner",
-     "exchange",
-     "attacks",
-     "exchanges",
-     "continue",
-     "putin",
-     "russian",
-     "enter",
-     "ukrainian",
-     "strikes",
-     "trump"
-    ],
-    "sample_urls": [
-     "https://www.dumbartonreporter.co.uk/news/national/26856121.ukraine-russia-swap-hundreds-prisoners-brief-ceasefire-begins/",
-     "https://www.runcornandwidnesworld.co.uk/news/national/26856121.ukraine-russia-swap-hundreds-prisoners-brief-ceasefire-begins/",
-     "https://www.thenorthernecho.co.uk/news/national/26856861.russia-ukraine-begin-ceasefire-prisoner-exchanges-continue/",
-     "https://www.watfordobserver.co.uk/news/national/26856861.russia-ukraine-begin-two-day-ceasefire-swap-hundreds-prisoners/",
-     "https://www.newsshopper.co.uk/news/national/26856861.russia-ukraine-begin-two-day-ceasefire-swap-hundreds-prisoners/"
-    ]
-   },
-   {
-    "fips": "RS",
-    "country": "Russia",
-    "num_sources": 1079,
-    "num_mentions": 3693,
-    "num_events": 741,
-    "cameo_roots": {
-     "19": 190,
-     "04": 156,
-     "08": 67,
-     "11": 66,
-     "01": 58
-    },
-    "top_places": [
-     "Moscow, Moskva, Russia",
-     "Kremlin, Moskva, Russia",
-     "Russia",
-     "Kursk, Kurskaya Oblast', Russia",
-     "Kinzhal, Magadanskaya Oblast', Russia"
-    ],
-    "keywords": [
-     "ukraine",
-     "russia",
-     "ceasefire",
-     "swap",
-     "prisoners",
-     "hundreds",
-     "begins",
-     "brief",
-     "begin",
-     "prisoner",
-     "strikes",
-     "trump",
-     "putin",
-     "russian",
-     "cuba",
-     "exchange",
-     "attack",
-     "enter",
-     "missiles",
-     "attacks"
-    ],
-    "sample_urls": [
-     "https://www.dumbartonreporter.co.uk/news/national/26856121.ukraine-russia-swap-hundreds-prisoners-brief-ceasefire-begins/",
-     "https://www.runcornandwidnesworld.co.uk/news/national/26856121.ukraine-russia-swap-hundreds-prisoners-brief-ceasefire-begins/",
-     "https://www.bankingnews.gr/diethni/articles/920202/in-2027-the-war-will-reach-us-germany-and-france-in-shock-terror-over-50-kinzhal-missiles-russias-next-ultimatum-is-zaporizhia%20title=",
-     "https://www.thenorthernecho.co.uk/news/national/26856861.russia-ukraine-begin-ceasefire-prisoner-exchanges-continue/",
-     "https://www.newsshopper.co.uk/news/national/26856861.russia-ukraine-begin-two-day-ceasefire-swap-hundreds-prisoners/"
+     "https://www.newsweek.com/trumps-warnings-on-phase-two-for-cuba-what-hes-said-on-further-strikes-12906874",
+     "https://www.theacorn.com/articles/stormy-december-concludes-wild-weather-year/",
+     "https://www.artnews.com/art-news/news/warhol-forgery-scam-dane-fine-art-lawsuit-leslie-roberts-1234812423/"
     ]
    },
    {
     "fips": "IS",
     "country": "Israel",
-    "num_sources": 948,
-    "num_mentions": 3703,
-    "num_events": 931,
+    "num_sources": 894,
+    "num_mentions": 3114,
+    "num_events": 864,
     "cameo_roots": {
-     "19": 367,
-     "04": 154,
-     "18": 86,
-     "01": 68,
-     "11": 56
+     "19": 303,
+     "04": 178,
+     "18": 67,
+     "01": 61,
+     "14": 51
     },
     "top_places": [
      "Israel",
@@ -238,533 +88,683 @@
      "Gaza City, Israel (general), Israel"
     ],
     "keywords": [
-     "israel",
      "iran",
+     "israel",
+     "gaza",
      "trump",
      "israeli",
      "strikes",
-     "killed",
-     "against",
-     "attacks",
-     "palestinian",
-     "gaza",
      "warns",
-     "netanyahu",
-     "warning",
-     "palestinians",
-     "syria",
+     "palestinian",
+     "attacks",
+     "including",
      "strike",
-     "attack",
-     "drone",
-     "cuba",
-     "hezbollah"
+     "hunger",
+     "children",
+     "killed",
+     "kill",
+     "renewed",
+     "weighs",
+     "detained",
+     "american",
+     "palestinians"
     ],
     "sample_urls": [
      "https://www.theguardian.com/world/2026/dec/31/palestinian-american-goes-on-hunger-strike-in-israeli-detention",
      "https://punchng.com/full-list-al-jazeera-honours-25-staff-killed-in-line-of-duty-since-1996/",
-     "https://www.foxnews.com/media/democrats-heading-conflict-fetterman-foreign-relations-committee-cnn-analyst-warns",
      "https://timesofmalta.com/article/trump-mulling-new-attacks-iran-axios-nyt.1139277",
-     "https://www.aljazeera.com/news/2026/12/31/israel-killed-one-palestinian-every-six-hours-in-2026-btselem-says"
+     "http://www.caribbeanherald.com/news/279536204/iran-fm-araghchi-warns-us-of-prompt-decisive-response-to-any-aggression",
+     "https://www.arabnews.com/world/palestinian-us-citizen-detained-by-israel-begins-hunger-strike-family-says-3018450"
     ]
    },
    {
     "fips": "IR",
     "country": "Iran",
-    "num_sources": 876,
-    "num_mentions": 3165,
-    "num_events": 842,
+    "num_sources": 808,
+    "num_mentions": 2804,
+    "num_events": 768,
     "cameo_roots": {
-     "19": 231,
-     "04": 187,
-     "01": 103,
-     "18": 55,
-     "11": 53
+     "19": 222,
+     "04": 175,
+     "01": 99,
+     "13": 65,
+     "18": 43
     },
     "top_places": [
      "Tehran, Tehran, Iran",
      "Iran",
      "Minab, Sistan va Baluchestan, Iran",
-     "Shahed, Fars, Iran",
-     "Isfahan, Esfahan, Iran"
+     "Gilan, Kerman, Iran",
+     "Bandar Abbas, Hormozgan, Iran"
     ],
     "keywords": [
      "iran",
      "trump",
      "strikes",
-     "israel",
-     "attacks",
-     "attack",
-     "cuba",
      "ready",
-     "against",
      "warns",
-     "trumps",
-     "detail",
-     "resuming",
-     "fresh",
-     "threaten",
-     "threat",
-     "mulling",
-     "mulls",
+     "israel",
+     "weighs",
+     "tehran",
      "renewed",
-     "report"
+     "araghchi",
+     "attacks",
+     "military",
+     "mulls",
+     "against",
+     "fresh",
+     "aggression",
+     "response",
+     "resuming",
+     "loaded",
+     "locked"
     ],
     "sample_urls": [
      "https://www.standard.net.au/story/9415907/iran-ready-for-war-as-trump-mulls-resuming-strikes/",
-     "https://www.aol.co.uk/articles/trump-reportedly-mulling-attacks-iran-022902000.html",
-     "https://foreignpolicy.com/2026/12/30/africa-top-stories-2027-trump-south-africa-sudan-war-kenya-election-sahel-insecurity/",
+     "https://www.algemeiner.com/2026/12/31/synagogues-water-utilities-10-ways-iran-waged-global-shadow-war-2026/",
+     "http://www.caribbeanherald.com/news/279536204/iran-fm-araghchi-warns-us-of-prompt-decisive-response-to-any-aggression",
      "https://www.samaa.tv/2087363155-iran-warns-us-any-fresh-attacks-threaten-entire-region",
-     "https://www.bankingnews.gr/diethni/articles/920156/in-24-hours-nyt-trump-calls-for-harsh-new-strikes-against-iran-israel-on-edge-fears-preemptive-attack"
+     "https://www.newsweek.com/tucker-carlson-accuses-pete-hegseth-of-using-natalie-harp-to-push-iran-war-12902204"
     ]
    },
    {
-    "fips": "UK",
-    "country": "United Kingdom",
-    "num_sources": 797,
-    "num_mentions": 3999,
-    "num_events": 745,
+    "fips": "CU",
+    "country": "Cuba",
+    "num_sources": 740,
+    "num_mentions": 3162,
+    "num_events": 710,
     "cameo_roots": {
-     "19": 172,
-     "04": 111,
-     "01": 79,
-     "05": 76,
-     "18": 62
+     "19": 164,
+     "04": 88,
+     "01": 84,
+     "14": 65,
+     "11": 50
     },
     "top_places": [
-     "London, London, City of, United Kingdom",
-     "United Kingdom",
-     "Cumbria, Cumbria, United Kingdom",
-     "Belfast, Belfast, United Kingdom",
-     "Oxfordshire, Oxfordshire, United Kingdom"
+     "Havana, Ciudad de La Habana, Cuba",
+     "Cuba",
+     "Bay Of Pigs, Matanzas, Cuba",
+     "Justicia, Santiago de Cuba, Cuba",
+     "Gulf Of Mexico, Cuba (general), Cuba"
     ],
     "keywords": [
-     "awarded",
-     "storm",
-     "warning",
-     "police",
-     "eric",
-     "honours",
-     "warns",
-     "drop",
-     "temperatures",
-     "minus",
-     "overnight",
-     "hits",
      "cuba",
-     "kings",
-     "offers",
-     "against",
+     "trump",
+     "strikes",
      "attack",
+     "cuban",
+     "trumps",
+     "warns",
+     "military",
+     "iran",
+     "cold",
+     "havana",
+     "strike",
+     "america",
+     "bombing",
+     "communist",
+     "attacks",
+     "opinion",
+     "congress",
      "family",
-     "revanth",
-     "reddy"
+     "warnings"
     ],
     "sample_urls": [
-     "https://www.somersetcountygazette.co.uk/news/national/26857786.temperatures-drop-minus-8c-overnight-storm-eric-hits/",
-     "https://www.oxfordmail.co.uk/news/26801412.storm-austen-cockroaches---october-december-oxford/",
-     "http://www.britainnews.net/news/279534400/cm-revanth-reddy-offers-sitting-judge-probe-into-oocyte-scandal-warns-ktr-against-targeting-family",
-     "http://www.bignewsnetwork.com/news/279534400/cm-revanth-reddy-offers-sitting-judge-probe-into-oocyte-scandal-warns-ktr-against-targeting-family",
-     "https://www.theguardian.com/society/2026/dec/31/police-issue-warning-as-viral-mog-battles-descend-on-britains-high-streets"
+     "https://www.newsweek.com/trumps-warnings-on-phase-two-for-cuba-what-hes-said-on-further-strikes-12906874",
+     "https://paherald.sk.ca/war-is-not-the-way-prince-albert-man-fears-for-family-in-cuba/",
+     "https://repeatingislands.com/2026/12/31/cuban-artists-respond-to-us-bombing/",
+     "https://www.foxnews.com/politics/trump-turns-sights-cuba-communist-allies-america-invoking-decades-old-cold-war-law",
+     "https://www.freepressjournal.in/analysis/with-the-attack-on-cuba-comrade-trump-has-revived-americas-ugly-americanism"
     ]
    },
    {
     "fips": "IN",
     "country": "India",
-    "num_sources": 774,
-    "num_mentions": 3897,
-    "num_events": 759,
+    "num_sources": 706,
+    "num_mentions": 3375,
+    "num_events": 688,
     "cameo_roots": {
-     "19": 228,
-     "04": 106,
-     "14": 83,
-     "01": 48,
-     "18": 47
+     "19": 168,
+     "04": 109,
+     "01": 72,
+     "14": 51,
+     "18": 39
     },
     "top_places": [
-     "New Delhi, Delhi, India",
-     "India",
      "Delhi, Delhi, India",
-     "Karnataka, Karnataka, India",
-     "Mumbai, Maharashtra, India"
+     "India",
+     "Mumbai, Maharashtra, India",
+     "New Delhi, Delhi, India",
+     "Jammu, Jammu and Kashmir, India"
     ],
     "keywords": [
      "india",
-     "drought",
      "killed",
+     "avalanche",
+     "report",
      "police",
      "mumbai",
-     "tamil",
-     "nadu",
-     "karnataka",
-     "delhi",
-     "report",
-     "bharat",
-     "student",
+     "drought",
+     "court",
+     "seeks",
+     "crore",
+     "gurez",
      "relief",
-     "avalanche",
-     "murder",
-     "protest",
-     "centre",
-     "case",
-     "indias",
-     "kashmir"
+     "karnataka",
+     "village",
+     "maharashtra",
+     "tamil",
+     "bharat",
+     "nadu",
+     "pawar",
+     "sunetra"
     ],
     "sample_urls": [
-     "https://theindianawaaz.com/indias-foreign-policy-2026-a-year-of-diplomatic-storms-strategic-gains-and-global-ambitions/",
+     "http://www.indiagazette.com/news/279536476/devotees-throng-temples-churches-to-offer-prayers-on-new-year-2027",
+     "https://kashmirreader.com/2027/01/01/31-killed-25-missing-as-avalanche-buries-gurez-village/",
      "https://organiser.org/2026/12/31/435663/bharat/tamil-nadu/tamil-nadu-drought-crisis-madras-hc-seeks-status-report-on-farmer-suicides-opposition-slams-tvk-govts-relief-plan/",
-     "https://www.siasat.com/bjp-abvp-protest-across-karnataka-over-ministers-remarks-on-vande-mataram-3611161/",
-     "https://navhindtimes.in/goanews/2026-rewind/",
-     "https://www.freepressjournal.in/mumbai/mumbai-goa-highway-accident-4-tourists-heading-to-goa-for-new-year-celebrations-killed-after-suv-crashes-into-guardrail-near-kankavli"
+     "https://www.christianpost.com/voices/can-you-be-hindu-by-culture-and-worship-jesus-christ.html",
+     "https://www.livemint.com/news/india/jk-avalanche-tragedy-31-killed-over-25-trapped-in-gurez-village-army-iaf-step-up-rescue-operations-11798739170150.html"
     ]
    },
    {
-    "fips": "CH",
-    "country": "China",
-    "num_sources": 468,
-    "num_mentions": 2114,
-    "num_events": 429,
+    "fips": "UK",
+    "country": "United Kingdom",
+    "num_sources": 670,
+    "num_mentions": 3464,
+    "num_events": 612,
     "cameo_roots": {
-     "04": 76,
-     "19": 68,
-     "01": 48,
-     "06": 30,
-     "18": 28
+     "19": 141,
+     "04": 107,
+     "05": 60,
+     "18": 53,
+     "01": 50
     },
     "top_places": [
-     "Beijing, Beijing, China",
-     "China",
-     "Shanghai, Shanghai, China",
-     "Wang Chu, Shaanxi, China",
-     "Guangzhou, Guangdong, China"
+     "United Kingdom",
+     "London, London, City of, United Kingdom",
+     "Cumbria, Cumbria, United Kingdom",
+     "Cambridgeshire, Cambridgeshire, United Kingdom",
+     "Full Sutton, East Riding of Yorkshire, United Kingdom"
     ],
     "keywords": [
-     "trump",
-     "china",
+     "storm",
+     "eric",
+     "awarded",
+     "police",
+     "russell",
      "warning",
-     "america",
-     "north",
-     "jensen",
-     "affair",
-     "silence",
-     "undoing",
-     "huang",
-     "cuba",
-     "chinese",
-     "warn",
-     "ties",
-     "warns",
-     "aseanplus",
-     "hackers",
-     "iran",
-     "military",
-     "taiwan"
+     "cell",
+     "hits",
+     "temperatures",
+     "drop",
+     "minus",
+     "overnight",
+     "attack",
+     "brands",
+     "raided",
+     "honours",
+     "killer",
+     "snow",
+     "kings",
+     "prison"
     ],
     "sample_urls": [
-     "https://www.smh.com.au/world/north-america/the-end-of-the-affair-a-spy-warning-trump-s-silence-and-the-undoing-of-jensen-huang-20261231-p61pfq.html",
-     "https://www.al-monitor.com/originals/2026/12/2026-china-weathered-iran-war-deepened-gulf-military-ties",
-     "https://www.techtimes.com/articles/333164/20261230/china-police-warn-ai-assisted-hackers-broke-finance-software-stole-company-accounts.htm",
-     "https://www.theyeshivaworld.com/news/general/2643083/taiwan-concerns-analysts-warn-president-trumps-cuba-strikes-could-embolden-beijing.html",
-     "https://thenextweb.com/news/trump-nvidia-spy-warning-megaspeed-nyt"
+     "https://www.somersetcountygazette.co.uk/news/national/26857786.temperatures-drop-minus-8c-overnight-storm-eric-hits/",
+     "https://www.aol.co.uk/articles/russell-brands-cell-raided-days-231200000.html",
+     "https://www.birminghammail.co.uk/news/midlands-news/fake-interpol-raid-led-birmingham-35000817",
+     "https://www.irishnews.com/news/northern-ireland/stormonts-long-standing-love-affair-with-agriculture-is-costing-the-earth-OWGH4G3725DYBICQTCVMFNCRXQ/",
+     "https://www.wisbechstandard.co.uk/news/national/26858869.storm-eric-bring-rain-wind-snow-new-years-day/"
     ]
    },
    {
     "fips": "NI",
     "country": "Nigeria",
-    "num_sources": 449,
-    "num_mentions": 2005,
-    "num_events": 449,
+    "num_sources": 666,
+    "num_mentions": 2385,
+    "num_events": 666,
     "cameo_roots": {
-     "19": 96,
-     "18": 76,
-     "01": 42,
-     "05": 37,
-     "04": 32
+     "19": 225,
+     "18": 95,
+     "01": 77,
+     "11": 49,
+     "04": 46
     },
     "top_places": [
-     "Nigeria",
-     "Benue, Nigeria (general), Nigeria",
      "Abuja, Abuja Federal Capital Territory, Nigeria",
-     "Ekiti State, Ekiti, Nigeria",
-     "Otukpo, Cross River, Nigeria"
+     "Borno State, Borno, Nigeria",
+     "Nigeria",
+     "Zamfara State, Zamfara, Nigeria",
+     "Kaduna, Kaduna, Nigeria"
     ],
     "keywords": [
-     "against",
-     "warns",
+     "nigeria",
+     "attacks",
+     "shook",
+     "northern",
+     "atiku",
+     "kwara",
+     "deadly",
      "attack",
-     "killed",
-     "nigerian",
-     "community",
-     "benue",
-     "borno",
-     "fresh",
-     "troops",
-     "kill",
      "christian",
-     "soldiers",
-     "students",
-     "cameroon",
-     "lake",
-     "chad",
-     "terrorists",
-     "police",
-     "army"
+     "governor",
+     "denies",
+     "backing",
+     "against",
+     "claims",
+     "warns",
+     "dismisses",
+     "alliance",
+     "military",
+     "tinubu",
+     "benue"
     ],
     "sample_urls": [
-     "https://dailytrust.com/10-killed-in-fresh-attack-on-benue-community-2/",
-     "https://www.ghanamma.com/2026/12/31/cameroon-reports-12-soldiers-killed-in-lake-chad-region/",
-     "https://www.premiumtimesng.com/news/top-news/935802-over-100-nigerian-students-spend-christmas-new-years-eve-in-kidnappers-dens.html",
-     "https://punchng.com/2027-ekiti-christian-leaders-mobilise-for-tinubus-re-election/",
-     "https://dailytrust.com/4-arrested-over-deadly-attack-at-pdp-rally-in-gombe/"
+     "https://dailypost.ng/2027/01/01/attacks-that-shook-northern-nigeria-in-2026/",
+     "https://dailypost.ng/2027/01/01/ten-deadly-attacks-that-shook-nigeria-in-2026/",
+     "https://punchng.com/kwara-gov-denies-backing-atiku-for-2027/",
+     "https://theeagleonline.com.ng/kwara-governor-dismisses-atiku-adc-alliance-claims/",
+     "https://dailytrust.com/the-attack-on-cuba-and-the-dangers-of-trump-running-wild/"
     ]
    },
    {
-    "fips": "SU",
-    "country": "Sudan",
-    "num_sources": 379,
-    "num_mentions": 1663,
-    "num_events": 376,
+    "fips": "UP",
+    "country": "Ukraine",
+    "num_sources": 605,
+    "num_mentions": 2395,
+    "num_events": 518,
     "cameo_roots": {
-     "19": 178,
-     "01": 54,
-     "11": 43,
-     "05": 17,
-     "13": 15
+     "19": 155,
+     "04": 73,
+     "05": 54,
+     "01": 51,
+     "11": 41
     },
     "top_places": [
-     "Gedaref, Al Qa?arif, Sudan",
-     "Khartoum, Al Khartum, Sudan",
-     "Omdurman, Al Khartum, Sudan",
-     "Sudan",
-     "Gallabat, Al Qa?arif, Sudan"
+     "Kyiv, Kyyiv, Misto, Ukraine",
+     "Ukraine",
+     "Kharkiv, Kharkivs'ka Oblast', Ukraine",
+     "Lgov, Chernihivs'ka Oblast', Ukraine",
+     "Kherson, Khersons'ka Oblast', Ukraine"
     ],
     "keywords": [
-     "sudan",
-     "killed",
-     "jazeera",
-     "cameraman",
-     "drone",
-     "strike",
-     "hotel",
-     "ethiopia",
-     "gedaref",
-     "fears",
-     "conflict",
-     "grow",
-     "eastern",
-     "attack",
-     "widening",
-     "border",
-     "hassan",
-     "business",
-     "wirestory",
-     "wider"
+     "ukraine",
+     "russia",
+     "ceasefire",
+     "prisoners",
+     "swap",
+     "hundreds",
+     "begin",
+     "truce",
+     "attacks",
+     "prisoner",
+     "russian",
+     "exchange",
+     "power",
+     "holiday",
+     "violations",
+     "enter",
+     "threat",
+     "missiles",
+     "ukrainian",
+     "between"
     ],
     "sample_urls": [
-     "https://www.arkansasonline.com/news/2026/dec/31/fears-of-widening-conflict-from-war-in-sudan-grow/",
-     "https://news.az/news/al-jazeera-cameraman-killed-in-drone-strike-on-hot-el-in-sudan",
-     "https://www.ibtimes.co.uk/al-jazeera-cameraman-killed-sudan-hotel-drone-strike-1842112",
-     "https://abcnews.com/Business/wireStory/fears-wider-war-grow-fighting-escalates-sudan-ethiopia-139265118",
-     "https://punchng.com/full-list-al-jazeera-honours-25-staff-killed-in-line-of-duty-since-1996/"
+     "https://www.watfordobserver.co.uk/news/national/26856861.russia-ukraine-begin-two-day-ceasefire-swap-hundreds-prisoners/",
+     "https://www.newsshopper.co.uk/news/national/26856861.russia-ukraine-begin-two-day-ceasefire-swap-hundreds-prisoners/",
+     "https://openthemagazine.com/world/russia-ukraine-war-1400-prisoners-swapped-as-new-year-2027-truce-frays-why-no-peace-deal",
+     "https://www.theguardian.com/world/2026/dec/31/ukraine-new-year-power-outages-threat-attacks-ceasefire-ends",
+     "https://www.bankingnews.gr/diethni/articles/920202/in-2027-the-war-will-reach-us-germany-and-france-in-shock-terror-over-50-kinzhal-missiles-russias-next-ultimatum-is-zaporizhia%20title="
+    ]
+   },
+   {
+    "fips": "RS",
+    "country": "Russia",
+    "num_sources": 600,
+    "num_mentions": 2153,
+    "num_events": 532,
+    "cameo_roots": {
+     "19": 181,
+     "01": 56,
+     "04": 51,
+     "11": 44,
+     "05": 29
+    },
+    "top_places": [
+     "Moscow, Moskva, Russia",
+     "Russia",
+     "Kremlin, Moskva, Russia",
+     "Kursk, Kurskaya Oblast', Russia",
+     "Kinzhal, Magadanskaya Oblast', Russia"
+    ],
+    "keywords": [
+     "russia",
+     "ukraine",
+     "ceasefire",
+     "prisoners",
+     "swap",
+     "hundreds",
+     "begin",
+     "russian",
+     "truce",
+     "germany",
+     "russias",
+     "missiles",
+     "ultimatum",
+     "diethni",
+     "title",
+     "drone",
+     "reach",
+     "france",
+     "shock",
+     "terror"
+    ],
+    "sample_urls": [
+     "https://www.bankingnews.gr/diethni/articles/920202/in-2027-the-war-will-reach-us-germany-and-france-in-shock-terror-over-50-kinzhal-missiles-russias-next-ultimatum-is-zaporizhia%20title=",
+     "https://www.newsshopper.co.uk/news/national/26856861.russia-ukraine-begin-two-day-ceasefire-swap-hundreds-prisoners/",
+     "https://www.worthynews.com/120130-russia-kaliningrad-troop-buildup-ukraine-ceasefire",
+     "https://www.watfordobserver.co.uk/news/national/26856861.russia-ukraine-begin-two-day-ceasefire-swap-hundreds-prisoners/",
+     "https://www.timeslive.co.za/news/world/2027-01-01-ukrainian-refugees-lose-homes-as-russia-reallocates-seized-property/"
     ]
    },
    {
     "fips": "PK",
     "country": "Pakistan",
-    "num_sources": 375,
-    "num_mentions": 1774,
-    "num_events": 345,
+    "num_sources": 552,
+    "num_mentions": 2685,
+    "num_events": 516,
     "cameo_roots": {
-     "19": 132,
-     "01": 43,
-     "18": 34,
-     "08": 23,
-     "05": 20
+     "19": 223,
+     "01": 75,
+     "11": 35,
+     "18": 35,
+     "04": 35
     },
     "top_places": [
+     "Islamabad, Islamabad, Pakistan",
      "Balochistan, Balochistan, Pakistan",
-     "Pakistan",
-     "Lahore, Punjab, Pakistan",
      "South Waziristan, Federally Administered Tribal Areas, Pakistan",
-     "Islamabad, Islamabad, Pakistan"
+     "Pakistan",
+     "Kashmir, North-West Frontier, Pakistan"
     ],
     "keywords": [
      "killed",
      "pakistan",
-     "martyred",
      "soldiers",
      "militants",
-     "operations",
+     "martyred",
+     "balochistan",
      "terrorists",
-     "including",
-     "five",
-     "ispr",
-     "wanted",
-     "past",
-     "commander",
-     "avalanche",
-     "most",
-     "recent",
-     "fighting",
+     "army",
+     "post",
+     "pakistani",
+     "operations",
+     "clashes",
+     "dozens",
+     "attack",
+     "baloch",
+     "target",
+     "rebels",
      "kashmir",
-     "terrorist",
-     "afghan"
+     "noshki",
+     "past"
     ],
     "sample_urls": [
-     "https://tribune.com.pk/story/2648279/five-soldiers-martyred-22-terrorists-including-wanted-commander-killed-in-k-p-operations-ispr",
      "https://www.winnipegfreepress.com/world/2026/12/31/pakistan-says-over-4800-militants-killed-in-past-year-including-22-in-most-recent-fighting",
-     "https://www.samaa.tv/2087363154-22-militants-killed-5-soldiers-martyred-in-kp-operations",
-     "https://en.dailypakistan.com.pk/31-Dec-2026/afghan-taliban-spy-agency-card-recovered-from-terrorist-killed-in-pakistans-d-i-khan",
-     "https://www.christiantoday.com/news/archbishop-of-canterbury-urges-christians-to-stand-in-solidarity-with-persecuted-believers"
-    ]
-   },
-   {
-    "fips": "CA",
-    "country": "Canada",
-    "num_sources": 334,
-    "num_mentions": 1620,
-    "num_events": 327,
-    "cameo_roots": {
-     "19": 80,
-     "01": 50,
-     "04": 49,
-     "18": 26,
-     "02": 24
-    },
-    "top_places": [
-     "Ottawa, Ontario, Canada",
-     "Canada",
-     "Winnipeg, Manitoba, Canada",
-     "Toronto, Ontario, Canada",
-     "Quebec, Quebec, Canada"
-    ],
-    "keywords": [
-     "canada",
-     "trade",
-     "business",
-     "killed",
-     "groups",
-     "manitoba",
-     "must",
-     "watch",
-     "issues",
-     "nurse",
-     "tensions",
-     "relationship",
-     "blew",
-     "ottawa",
-     "ukraine",
-     "your",
-     "mother",
-     "crime",
-     "liberal",
-     "petition"
-    ],
-    "sample_urls": [
-     "https://www.winnipegfreepress.com/business/2026/12/30/manitoba-business-groups-must-watch-issues-2027-trade-war",
-     "https://www.winnipegfreepress.com/business/2026/12/31/from-trade-tensions-to-trade-war-how-the-canada-u-s-relationship-blew-up-in-2026",
-     "https://www.kosovarja-ks.com/en/2026/12/liberal-bardish-chagger-tables-petition-calling-canadas-ukraine-aid/",
-     "https://globalnews.ca/news/12210410/liberal-mp-tabled-constituent-petition-to-end-ukraine-aid/",
-     "https://lethbridgeherald.com/news/national-news/2026/12/31/from-trade-tensions-to-trade-war-how-the-canada-u-s-relationship-blew-up-in-2026/"
+     "https://www.oneindia.com/international/pakistan-dozens-killed-as-baloch-rebels-target-army-post-8305529.html",
+     "https://www.lhrtimes.com/2027/01/01/iran-explosions-bandar-abbas-qeshm-pakistan-foreign-minister-tehran-visit-january-3-2027/",
+     "https://www.aljazeera.com/news/2026/12/31/pakistan-says-23-soldiers-45-fighters-killed-in-two-provinces",
+     "https://www.samaa.tv/2087363154-22-militants-killed-5-soldiers-martyred-in-kp-operations"
     ]
    },
    {
     "fips": "AS",
     "country": "Australia",
-    "num_sources": 301,
-    "num_mentions": 1459,
-    "num_events": 231,
+    "num_sources": 383,
+    "num_mentions": 1968,
+    "num_events": 294,
     "cameo_roots": {
-     "19": 71,
-     "04": 47,
+     "19": 79,
+     "04": 51,
      "01": 30,
-     "02": 13,
-     "18": 12
+     "02": 25,
+     "18": 18
     },
     "top_places": [
-     "Sydney, New South Wales, Australia",
      "Australia",
-     "Adelaide, South Australia, Australia",
-     "Illawarra, Victoria, Australia",
-     "Brisbane, Queensland, Australia"
+     "Sydney, New South Wales, Australia",
+     "Melbourne, Victoria, Australia",
+     "Brisbane, Queensland, Australia",
+     "Perth, Western Australia, Australia"
     ],
     "keywords": [
      "australia",
      "fireworks",
-     "police",
+     "howard",
      "across",
+     "celebrations",
+     "police",
      "spectacular",
      "displays",
      "kick",
-     "celebrations",
+     "cyberattack",
+     "warren",
+     "minister",
+     "cabinet",
      "attack",
      "mission",
-     "howard",
-     "cabinet",
-     "return",
-     "motogp",
-     "site",
-     "alleged",
-     "arson",
-     "tech",
-     "crash",
-     "john"
+     "chemist",
+     "warehouse",
+     "dylan",
+     "warner",
+     "chilstones"
     ],
     "sample_urls": [
      "https://www.thisisoxfordshire.co.uk/news/national/26857414.spectacular-fireworks-displays-kick-off-2027-celebrations-across-world/",
-     "https://www.bluemountainsgazette.com.au/story/9415746/police-return-to-motogp-site-after-alleged-arson-attack/",
-     "https://isp.netscape.com:443/news/world/story/0001/20261231/8c0870b9549ec039b8c807495641ce02",
-     "https://www.dailyliberal.com.au/story/9415588/one-nation-hopefuls-banking-on-coal-to-flip-heartlands/",
-     "https://www.thehindubusinessline.com/info-tech/from-google-to-samsung-tracking-cyberattacks-web-outages/article71875091.ece"
+     "https://world.medianama.com/australia-temporarily-eases-competition-rules-for-cyberattack-responses-excludes-price-agreements/",
+     "https://www.cootamundraherald.com.au/story/9416232/major-police-search-for-man-after-alleged-fatal-assault/",
+     "https://www.portstephensexaminer.com.au/story/9415905/howard-era-minister-lashed-for-mistaken-911-remarks/",
+     "https://www.dailymail.com/news/article-16384487/elly-warren-father-paul-warren-commonwealth-ombudsman-afp-complaint-mozambique.html"
     ]
    },
    {
-    "fips": "MZ",
-    "country": "Mozambique",
-    "num_sources": 300,
-    "num_mentions": 1574,
-    "num_events": 299,
+    "fips": "CA",
+    "country": "Canada",
+    "num_sources": 306,
+    "num_mentions": 1355,
+    "num_events": 287,
     "cameo_roots": {
-     "19": 63,
-     "18": 55,
-     "01": 46,
-     "11": 39,
-     "04": 31
+     "19": 89,
+     "01": 33,
+     "04": 29,
+     "02": 22,
+     "18": 18
     },
     "top_places": [
-     "Cabo Delgado, Cabo Delgado, Mozambique",
-     "Nampula, Nampula, Mozambique",
-     "Niassa, Niassa, Mozambique",
-     "Manlia, Niassa, Mozambique",
-     "Mozambique"
+     "Ottawa, Ontario, Canada",
+     "Canada",
+     "Toronto, Ontario, Canada",
+     "Petrolia, Ontario, Canada",
+     "Oakville, Ontario, Canada"
     ],
     "keywords": [
-     "mozambique",
-     "christians",
-     "beheaded",
-     "condemns",
+     "canada",
+     "trade",
+     "trump",
+     "tariffs",
+     "canadian",
+     "cars",
+     "auto",
+     "business",
+     "nation",
+     "hikes",
+     "reigniting",
+     "warns",
+     "ottawa",
+     "award",
      "attack",
-     "church",
-     "attacks",
-     "remarks",
-     "pope",
-     "least",
-     "cuba",
-     "terror",
-     "bishop",
-     "outrage",
-     "deadly",
-     "beheading",
-     "dozens",
-     "archbishop",
-     "sarah",
-     "mullally"
+     "fire",
+     "nurse",
+     "rotary",
+     "club",
+     "surprises"
     ],
     "sample_urls": [
-     "https://bnonews.com/index.php/2026/12/u-s-condemns-beheading-of-34-christians-in-mozambique/",
-     "https://www.christianpost.com/news/sarah-mullally-stokes-outrage-over-remarks-on-mozambique-martyrs.html",
-     "https://www.theblaze.com/our-only-weapon-now-is-prayer-dozens-of-christians-beheaded-in-mozambique",
-     "https://www.ibtimes.co.uk/pope-leo-cuba-appeal-mozambique-massacre-criticism-1842068",
-     "https://www.illawarramercury.com.au/story/9415727/gunmen-kill-at-least-34-in-mozambique-church-attack/"
+     "https://cnycentral.com/news/nation-world/trump-hikes-tariffs-on-canadian-cars-to-35-reigniting-trade-war",
+     "https://www.theobserver.ca/news/rotary-club-surprises-petrolias-cao-with-paul-harris-fellowship-award/",
+     "https://openthemagazine.com/business/trump-rings-in-2027-by-escalating-us-canada-trade-war-why-could-35-auto-tariffs-hurt-american-carmakers",
+     "https://www.swiftcurrentonline.com/articles/five-escape-caronport-house-fire-as-quick-response-saves-neighbouring-home",
+     "https://www.wellandtribune.ca/business/from-trade-tensions-to-trade-war-how-the-canada-u-s-relationship-blew-up-in-2026/article_3ff9820d-7538-5b2a-8c99-940febbeaf64.html"
+    ]
+   },
+   {
+    "fips": "SU",
+    "country": "Sudan",
+    "num_sources": 288,
+    "num_mentions": 1277,
+    "num_events": 287,
+    "cameo_roots": {
+     "19": 122,
+     "01": 43,
+     "11": 33,
+     "04": 16,
+     "02": 15
+    },
+    "top_places": [
+     "Khartoum, Al Khartum, Sudan",
+     "Gedaref, Al Qa?arif, Sudan",
+     "Sudan",
+     "Gallabat, Al Qa?arif, Sudan",
+     "El Fasher, Shamal Darfur, Sudan"
+    ],
+    "keywords": [
+     "sudan",
+     "killed",
+     "jazeera",
+     "ethiopia",
+     "border",
+     "conflict",
+     "fears",
+     "cameraman",
+     "ethiopian",
+     "attacks",
+     "drone",
+     "strike",
+     "widening",
+     "grow",
+     "wider",
+     "shifts",
+     "mount",
+     "urges",
+     "launched",
+     "eastern"
+    ],
+    "sample_urls": [
+     "https://www.arkansasonline.com/news/2026/dec/31/fears-of-widening-conflict-from-war-in-sudan-grow/",
+     "https://www.aljazeera.com/news/2027/1/1/as-sudan-war-shifts-to-ethiopian-border-fears-of-a-wider-conflict-mount",
+     "https://news.az/news/al-jazeera-cameraman-killed-in-drone-strike-on-hot-el-in-sudan",
+     "https://aa.com.tr/en/africa/sudan-s-burhan-says-attacks-on-eastern-border-launched-from-ethiopian-territory/4177682",
+     "https://punchng.com/full-list-al-jazeera-honours-25-staff-killed-in-line-of-duty-since-1996/"
+    ]
+   },
+   {
+    "fips": "CH",
+    "country": "China",
+    "num_sources": 279,
+    "num_mentions": 1372,
+    "num_events": 275,
+    "cameo_roots": {
+     "19": 52,
+     "01": 40,
+     "04": 33,
+     "18": 27,
+     "05": 22
+    },
+    "top_places": [
+     "China",
+     "Beijing, Beijing, China",
+     "Shenzhen, Guangdong, China",
+     "Zhong Lun, Jiangxi, China",
+     "Peking, Beijing, China"
+    ],
+    "keywords": [
+     "china",
+     "warns",
+     "aseanplus",
+     "taiwan",
+     "chinese",
+     "million",
+     "trump",
+     "chip",
+     "huawei",
+     "supply",
+     "limit",
+     "sales",
+     "chairman",
+     "memory",
+     "cover",
+     "signs",
+     "microsoft",
+     "defense",
+     "pentagon",
+     "part"
+    ],
+    "sample_urls": [
+     "https://www.techtimes.com/articles/333178/20261230/huawei-ai-chip-supply-will-limit-sales-chairman-warns-china-memory-may-cover-800000-2-million.htm",
+     "https://2paragraphs.com/2026/12/trump-signs-taiwan-arms-fast-track-law-after-saying-taiwan-is-part-of-china-defense-analyst-one-step-forward-two-steps-back/",
+     "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/31/chinese-mum-who-funded-daughters-university-degrees-via-sex-work-killed-by-client-over-us15-fee",
+     "https://www.bankingnews.gr/diethni/articles/920223/nightmare-in-2027-out-of-control-robots-hackers-and-mass-unemployment-microsoft-warns-about-alien-intelligence",
+     "https://www.thestar.com.my/aseanplus/aseanplus-news/2027/01/01/thailand-screens-44-million-messages-for-fake-news-in-2026-warns-of-2027-ai-threats"
+    ]
+   },
+   {
+    "fips": "FR",
+    "country": "France",
+    "num_sources": 211,
+    "num_mentions": 1138,
+    "num_events": 162,
+    "cameo_roots": {
+     "19": 44,
+     "01": 19,
+     "04": 17,
+     "07": 14,
+     "05": 11
+    },
+    "top_places": [
+     "Paris, France (general), France",
+     "France",
+     "Vaucluse, Provence-Alpes-Côd'Azur, France",
+     "Saint-Nazaire, Aquitaine, France",
+     "Montoir, Centre, France"
+    ],
+    "keywords": [
+     "france",
+     "church",
+     "fact",
+     "check",
+     "claims",
+     "welsh",
+     "fire",
+     "photos",
+     "including",
+     "cyberattacks",
+     "predict",
+     "droughts",
+     "green",
+     "projects",
+     "making",
+     "difference",
+     "rescues",
+     "stranded",
+     "ship",
+     "drifting"
+    ],
+    "sample_urls": [
+     "https://www.islingtongazette.co.uk/news/national/26857535.fact-check-claims-welsh-church-fire-use-old-photos-including-france/",
+     "https://www.connexionfrance.com/news/can-ai-predict-droughts-green-projects-making-a-difference-in-france/835553",
+     "https://maritime-executive.com/article/france-rescues-stranded-ship-that-was-drifting-toward-offshore-wind-farm",
+     "http://bworldonline.com/world/2026/12/30/803977/trump-pressured-to-justify-cuba-attack-as-us-vows-to-drive-out-communism/",
+     "https://www.digitaljournal.com/article/france-prosecutors-say-suspect-same-hacker-behind-holiday-cyberattacks/"
     ]
    }
   ]
@@ -777,7 +777,7 @@
    "name": "Drought in Aruba, Bolivia, Brazil, Colombia, , Ecuador, Guyana, Panama, Peru, Suriname, Trinidad  and  Tobago, Venezuela",
    "country": "Aruba, Bolivia, Brazil, Colombia, , Ecuador, Guyana, Panama, Peru, Suriname, Trinidad & Tobago, Venezuela",
    "from_date": "2026-04-21",
-   "to_date": "2026-12-29",
+   "to_date": "2026-12-30",
    "severity": "Medium impact for agricultural drought in 3207231 km2",
    "url": "https://www.gdacs.org/report.aspx?eventid=1023877&episodeid=19&eventtype=DR"
   },
@@ -788,7 +788,7 @@
    "name": "Drought in Democratic Republic of Congo, Cameroon, Ethiopia, Kenya, Nigeria, Rwanda, Sudan, South Sudan, Chad, Tanzania, Uganda",
    "country": "Democratic Republic of Congo, Cameroon, Ethiopia, Kenya, Nigeria, Rwanda, Sudan, South Sudan, Chad, Tanzania, Uganda",
    "from_date": "2026-05-21",
-   "to_date": "2026-12-29",
+   "to_date": "2026-12-30",
    "severity": "Medium impact for agricultural drought in 765904 km2",
    "url": "https://www.gdacs.org/report.aspx?eventid=1027450&episodeid=18&eventtype=DR"
   },
@@ -799,7 +799,7 @@
    "name": "Drought in Belize, Costa Rica, Dominican Republic, Guatemala, Honduras, Mexico, Nicaragua, Panama, El Salvador",
    "country": "Belize, Costa Rica, Dominican Republic, Guatemala, Honduras, Mexico, Nicaragua, Panama, El Salvador",
    "from_date": "2026-05-21",
-   "to_date": "2026-12-29",
+   "to_date": "2026-12-30",
    "severity": "Medium impact for agricultural drought in 303811 km2",
    "url": "https://www.gdacs.org/report.aspx?eventid=1027449&episodeid=19&eventtype=DR"
   },
@@ -810,7 +810,7 @@
    "name": "Drought in Brunei, Indonesia, Cambodia, Laos, Malaysia, Papua New Guinea, Philippines, Vietnam",
    "country": "Brunei, Indonesia, Cambodia, Laos, Malaysia, Papua New Guinea, Philippines, Vietnam",
    "from_date": "2026-03-21",
-   "to_date": "2026-12-29",
+   "to_date": "2026-12-30",
    "severity": "Medium impact for agricultural drought in 860054 km2",
    "url": "https://www.gdacs.org/report.aspx?eventid=1018545&episodeid=25&eventtype=DR"
   },
@@ -831,223 +831,51 @@
   "note": "Wikipedia text is CC BY-SA 4.0. Use only to understand events; write prayer lines in our own words.",
   "in_the_news": [
    {
-    "text": "The United States launches airstrikes against targets in Havana, Cuba.",
+    "text": "The United States launches airstrikes against targets in Havana, Cuba .",
     "links": [
      "2026 United States attack on Cuba",
      "Havana"
     ]
    },
    {
-    "text": "Flooding in Kinshasa, Democratic Republic of the Congo, leaves 115 people dead.",
+    "text": "At least 52 people are killed in a series of Christmas holiday crowd crushes across Nigeria.",
+    "links": [
+     "2026 Christmas and holiday season Nigeria crowd crushes"
+    ]
+   },
+   {
+    "text": "A crowd crush at a concert in Yaoundé, Cameroon, leaves 21 people dead.",
+    "links": [
+     "2026 Yaoundé crowd crush",
+     "Yaoundé"
+    ]
+   },
+   {
+    "text": "Flooding in Kinshasa, Democratic Republic of the Congo, leaves 123 people dead.",
     "links": [
      "2026 Kinshasa floods",
      "Kinshasa"
-    ]
-   },
-   {
-    "text": "Catherine Pollard of Guyana is appointed as caretaker secretary-general of the United Nations following a stalemate in the Security Council.",
-    "links": [
-     "2026–27 United Nations Secretary-General selection",
-     "Catherine Pollard",
-     "Secretary-General of the United Nations",
-     "United Nations Security Council"
-    ]
-   },
-   {
-    "text": "American actor and filmmaker Clint Eastwood dies at the age of 96.",
-    "links": [
-     "Clint Eastwood"
     ]
    }
   ],
   "current_events": [
    {
-    "date": "2026-12-30",
-    "page": "Portal:Current_events/2026_December_30",
-    "items": [
-     {
-      "section": "Armed conflicts and attacks",
-      "topic": "Yemeni civil war / 2026 Yemen offensives",
-      "text": "Houthi–Saudi conflict The Saudi-led coalition intercepts two drones and two cruise missiles fired by the Houthis towards Saudi Arabia. (Middle East Monitor)",
-      "links": [
-       "Houthi–Saudi conflict",
-       "Saudi-led intervention in the Yemeni civil war",
-       "Cruise missiles",
-       "Houthis",
-       "Saudi Arabia"
-      ]
-     },
-     {
-      "section": "Armed conflicts and attacks",
-      "topic": "Yemeni civil war / 2026 Yemen offensives",
-      "text": "Siege of Taiz Multiple civilians are killed or wounded in Taiz, Yemen, by a ballistic missile fired by the Houthis. (Arab News)",
-      "links": [
-       "Siege of Taiz",
-       "Taiz",
-       "Yemen",
-       "Ballistic missile"
-      ]
-     },
-     {
-      "section": "Armed conflicts and attacks",
-      "topic": "Russo-Ukrainian war / Attacks in Russia during the Russo-Ukrainian war",
-      "text": "Kursk Oblast governor Alexander Khinshtein reports at least 18 deaths and over 40 injuries from a Ukrainian strike in Lgov, Russia. (The Kyiv Independent)",
-      "links": [
-       "Kursk Oblast",
-       "Governor of Kursk Oblast",
-       "Alexander Khinshtein",
-       "Armed Forces of Ukraine",
-       "Lgov, Kursk Oblast",
-       "Russia"
-      ]
-     },
-     {
-      "section": "Armed conflicts and attacks",
-      "topic": "Russo-Ukrainian war / Kharkiv strikes, Kryvyi Rih strikes, Kyiv strikes, Odesa strikes, Russian strikes against Ukrainian infrastructure",
-      "text": "Ukrainian regional authorities report that Russian attacks have killed at least eight civilians, injured dozens more, and disrupted utilities in Kharkiv, Kryvyi Rih, Kyiv, and Odesa. (CNN)",
-      "links": [
-       "Ukraine",
-       "Local government in Ukraine",
-       "Russian Armed Forces",
-       "Energy in Ukraine",
-       "Kharkiv",
-       "Kryvyi Rih"
-      ]
-     },
-     {
-      "section": "Armed conflicts and attacks",
-      "topic": "Russo-Ukrainian war / Prisoners of war in the Russo-Ukrainian war",
-      "text": "Russia and Ukraine exchange 350 prisoners of war each along the Belarus–Ukraine border, completing the first stage of a two-day exchange involving a total of 1,400 prisoners. (Xinhua)",
-      "links": [
-       "Prisoners of war",
-       "Belarus–Ukraine border"
-      ]
-     },
-     {
-      "section": "Business and economy",
-      "topic": "Energy crisis in Venezuela, Turkey–Venezuela relations / Zulia energy collapse",
-      "text": "The Filiz Sultan barge carrying the first of two floating power plants from the Turkish Karpowership energy company arrives in Lake Maracaibo in Zulia, Venezuela, to help ease daily blackouts, including major nationwide events in 2019 and 2024. It will start supplying energy to the Venezuelan national grid in one week. (Turkish Minute) (Bloomberg News)",
-      "links": [
-       "Barge",
-       "Powership",
-       "Power plant",
-       "Energy in Turkey",
-       "Karpowership",
-       "Lake Maracaibo"
-      ]
-     },
-     {
-      "section": "Disasters and accidents",
-      "topic": "2026 Kinshasa floods",
-      "text": "The death toll from the floods rises to 123, with eight people still missing. (Radio Okapi in French)",
-      "links": []
-     },
-     {
-      "section": "Disasters and accidents",
-      "topic": "",
-      "text": "Six people are killed and 14 others are injured after a roof of a building housing factory workers collapsed in Sheikhupura, Pakistan. (Dawn)",
-      "links": [
-       "Sheikhupura",
-       "Pakistan"
-      ]
-     },
-     {
-      "section": "Disasters and accidents",
-      "topic": "",
-      "text": "At least two people are killed and three others are injured when an Ecuadorian Air Force Beechcraft Super King Air overshoots the runway and crashes into a building. (Gulf News)",
-      "links": [
-       "Ecuadorian Air Force",
-       "Beechcraft Super King Air"
-      ]
-     },
-     {
-      "section": "Disasters and accidents",
-      "topic": "",
-      "text": "One person is killed and another is trapped after an unlicensed coal mine collapses in Zonguldak, Turkey. (Xinhua)",
-      "links": [
-       "Illegal mining",
-       "Coal in Turkey",
-       "Zonguldak",
-       "Turkey"
-      ]
-     },
-     {
-      "section": "Health and environment",
-      "topic": "",
-      "text": "The European Union's regulation on deforestation takes effect for large and medium-sized companies, prohibiting trade in specified commodities sourced from land deforested after December 31, 2020. (AFP) (Mongabay)",
-      "links": [
-       "European Union",
-       "EU Regulation on Deforestation-free products",
-       "Small and medium enterprises",
-       "Economy of the European Union",
-       "Deforested"
-      ]
-     },
-     {
-      "section": "Law and crime",
-      "topic": "2022 Greek surveillance scandal",
-      "text": "The Greek government prohibits ministers and deputy ministers from testifying in an appeals trial concerning its alleged use of Predator spyware to monitor dozens of individuals, citing national security concerns. The government denies using the software. (AFP via RFI)",
-      "links": [
-       "Greece",
-       "Government of Greece",
-       "Cabinet of Greece",
-       "Judiciary of Greece",
-       "Predator (spyware)",
-       "Spyware"
-      ]
-     },
-     {
-      "section": "Law and crime",
-      "topic": "2026 Binance hack",
-      "text": "The South Korean intelligence service reports that North Korea obtained an unprecedented US$7 billion in cryptocurrency through cyberattacks against foreign companies in 2026, including the alleged theft of $6 billion from Binance, to circumvent international sanctions. (AFP)",
-      "links": [
-       "South Korea",
-       "National Intelligence Service (South Korea)",
-       "North Korea",
-       "US$",
-       "Cryptocurrency",
-       "Cyberattack"
-      ]
-     },
-     {
-      "section": "Law and crime",
-      "topic": "2026 Leverkusen building collapse",
-      "text": "The bodies of the last people reported missing after a four-story building collapsed two days ago in Leverkusen, North Rhine-Westphalia, Germany, are found under debris, bringing the final death toll to eight. A resident is suspected of causing an explosion before the collapse. (Euronews)",
-      "links": [
-       "Leverkusen",
-       "North Rhine-Westphalia",
-       "Germany"
-      ]
-     },
-     {
-      "section": "Law and crime",
-      "topic": "Odebrecht case",
-      "text": "A Panamanian court sentences former president Ricardo Martinelli in absentia to ten years in prison and imposes an US$11 million fine for money laundering involving Brazilian construction company Odebrecht. Martinelli resides in Colombia under political asylum. (AFP)",
-      "links": [
-       "Panama",
-       "President of Panama",
-       "Ricardo Martinelli",
-       "Trial in absentia",
-       "Penal system of Panama",
-       "US$"
-      ]
-     },
-     {
-      "section": "Law and crime",
-      "topic": "",
-      "text": "Three people are killed and five others are injured during unrest at a Seyi Vibez concert in Lagos, Nigeria. Police have launched a manhunt for the singer. (The Punch)",
-      "links": [
-       "Seyi Vibez",
-       "Lagos",
-       "Nigeria"
-      ]
-     }
-    ]
-   },
-   {
     "date": "2026-12-31",
     "page": "Portal:Current_events/2026_December_31",
     "items": [
+     {
+      "section": "Armed conflicts and attacks",
+      "topic": "Yemeni civil war / Red Sea crisis, Houthi–Saudi conflict",
+      "text": "The Saudi-led coalition and Yemen's internationally-recognized government announce that the Houthis have started laying naval mines in the southern Red Sea, and that the coalition's naval forces disarmed 26 mines along international shipping routes, while the Yemeni Navy found four mines washed ashore in the Midi district. (Reuters)",
+      "links": [
+       "Saudi-led intervention in the Yemeni civil war",
+       "Yemen",
+       "Presidential Leadership Council",
+       "Houthis",
+       "Naval mines",
+       "Red Sea"
+      ]
+     },
      {
       "section": "Armed conflicts and attacks",
       "topic": "Sudanese civil war",
@@ -1056,6 +884,42 @@
        "Al Jazeera",
        "Gedaref",
        "Sudan"
+      ]
+     },
+     {
+      "section": "Armed conflicts and attacks",
+      "topic": "2026 Lebanese protests",
+      "text": "At least 35 protesters and several Lebanese Armed Forces soldiers are injured in clashes with Hezbollah supporters in Beirut, Lebanon. (Xinhua)",
+      "links": [
+       "Lebanese Armed Forces",
+       "Hezbollah",
+       "Beirut",
+       "Lebanon"
+      ]
+     },
+     {
+      "section": "Business and economy",
+      "topic": "Economic policy of the second Trump administration / 2025–present Canada–United States trade war, Tariffs in the second Trump administration",
+      "text": "United States president Donald Trump orders an increase from 25% to 35% in tariffs on vehicle and automotive part imports from Canada, including non-U.S. components of goods covered by the United States–Mexico–Canada Agreement. (AFP)",
+      "links": [
+       "United States",
+       "President of the United States",
+       "Donald Trump",
+       "Tariff",
+       "Automotive industry in Canada",
+       "List of imports of the United States"
+      ]
+     },
+     {
+      "section": "Business and economy",
+      "topic": "Economic policy of the second Trump administration / Rwanda–United States relations, South Africa–United States relations",
+      "text": "U.S. president Trump issues a proclamation terminating Rwanda's and South Africa's preferential trade benefits under the African Growth and Opportunity Act, effective January 1, 2027, citing their alleged failure to meet the program's eligibility requirements. (AFP)",
+      "links": [
+       "Presidential proclamation",
+       "Rwanda",
+       "South Africa",
+       "Preferential trading area",
+       "African Growth and Opportunity Act"
       ]
      },
      {
@@ -1074,7 +938,7 @@
      {
       "section": "Disasters and accidents",
       "topic": "2026 Gurez avalanche",
-      "text": "At least 65 people are killed and dozens are reported missing after an avalanche struck yesterday in Gurez, Jammu and Kashmir, India. (Al Jazeera) (DW)",
+      "text": "At least 65 people are killed and dozens are reported missing after an avalanche struck in the past days in Gurez, Jammu and Kashmir, India. (Al Jazeera) (DW)",
       "links": [
        "Avalanche",
        "Gurez",
@@ -1091,6 +955,78 @@
        "Erzurum Province",
        "Turkey"
       ]
+     },
+     {
+      "section": "Disasters and accidents",
+      "topic": "",
+      "text": "Twelve people are killed and several others are injured after a traffic collision on the R36 in Limpopo, South Africa. (Independent Online)",
+      "links": [
+       "R36 (South Africa)",
+       "Limpopo",
+       "South Africa"
+      ]
+     },
+     {
+      "section": "Disasters and accidents",
+      "topic": "",
+      "text": "One person is killed and ten others are injured after a structural collapse at a bar in Salvador, Bahia, Brazil. (g1)",
+      "links": [
+       "Salvador, Bahia",
+       "Bahia",
+       "Brazil"
+      ]
+     },
+     {
+      "section": "Law and crime",
+      "topic": "2026 United States attack on Cuba",
+      "text": "The Council for a Democratic Transition in Cuba reports that authorities transferred opposition activist Manuel Cuesta Morúa from detention to house arrest and impose a fine over alleged incitement following a United States airstrike in Havana. (AFP via France 24)",
+      "links": [
+       "Cuban dissident movement",
+       "Cuba",
+       "Government of Cuba",
+       "Manuel Cuesta Morúa",
+       "House arrest",
+       "Incitement"
+      ]
+     }
+    ]
+   },
+   {
+    "date": "2027-01-01",
+    "page": "Portal:Current_events/2027_January_1",
+    "items": [
+     {
+      "section": "Health and environment",
+      "topic": "Smoking in the United Kingdom",
+      "text": "The Tobacco and Vapes Act 2026 enters into force in the United Kingdom, banning the sale of cigarettes and tobacco products to anyone born in 2009 or later. (AFP via Radio New Zealand)",
+      "links": [
+       "Tobacco and Vapes Act 2026",
+       "United Kingdom",
+       "Generational smoking ban",
+       "Cigarette",
+       "Tobacco"
+      ]
+     },
+     {
+      "section": "International relations",
+      "topic": "Malaysia–Singapore relations",
+      "text": "The exemption of Singaporean citizens from the Malaysia Digital Arrival Card ends, requiring them to fill out an online form before crossing the Malaysia–Singapore border. (The Straits Times)",
+      "links": [
+       "Singapore",
+       "Malaysia Digital Arrival Card",
+       "Malaysia–Singapore border"
+      ]
+     },
+     {
+      "section": "Law and crime",
+      "topic": "",
+      "text": "One person is killed and two others are injured in a stabbing attack in Slough, Berkshire, England. Two men are arrested in connection. (The Independent)",
+      "links": [
+       "Stabbing",
+       "Slough",
+       "Berkshire",
+       "England"
+      ]
      }
     ]
    }
@@ -1098,16 +1034,30 @@
  },
  "morning_star": [
   {
+   "title": "Christian Beaten for Converting at Christmas Service in Uganda",
+   "published_utc": "2026-12-31T17:52:59Z",
+   "summary": "NAIROBI, Kenya (Morning Star News) – A Muslim in Uganda who accepted Christ on Christmas Day is at risk of losing his sight after his brothers severely beat him the same day, sources said. Latifu Kivuga, 26, was recovering at a private clinic from multiple injuries to his face after three Muslim brothers beat him upon […] The post Christian Beaten for Converting at Christmas Service in Uganda appe",
+   "categories": [
+    "Breaking News",
+    "apostasy",
+    "evangelism",
+    "persecution",
+    "islam",
+    "Christianity"
+   ],
+   "url": "https://morningstarnews.org/2026/12/christian-beaten-for-converting-at-christmas-service-in-uganda/"
+  },
+  {
    "title": "Attack Leaves Pastor in Uganda with Broken Leg",
    "published_utc": "2026-12-26T14:17:15Z",
    "summary": "NAIROBI, Kenya (Morning Star News) – The Muslim brother of a pastor in eastern Uganda led three men to attack the convert from Islam for trying to construct a church building on family land, sources said. Pastor Ahamada Hasakya was hospitalized at Ebenezer Clinic in Mbale City with a broken leg after the Dec. 15 attack in […] The post Attack Leaves Pastor in Uganda with Broken Leg appeared first o",
    "categories": [
     "Breaking News",
+    "apostasy",
+    "evangelism",
+    "eastern Uganda",
     "persecution",
-    "islam",
-    "Christianity",
-    "religious freedom",
-    "apostasy"
+    "islam"
    ],
    "url": "https://morningstarnews.org/2026/12/attack-leaves-pastor-in-uganda-with-broken-leg-in-uganda/"
   }
